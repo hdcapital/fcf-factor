@@ -129,24 +129,24 @@ Previous signal: `none`
 
 | Metric | Value |
 |---|---|
-| NAV | 100.9287 |
+| NAV | 99.8778 |
 | Inception date | 2026-10-14 |
-| As at | 2026-11-27 |
-| Since-inception return | 0.93% |
-| Return since last rebalance | 0.40% |
-| Latest daily return | 0.50% |
+| As at | 2026-12-01 |
+| Since-inception return | -0.12% |
+| Return since last rebalance | -0.64% |
+| Latest daily return | -0.64% |
 | Holdings | 6 |
 | Turnover at last rebalance | 50.00% |
-| Sessions recorded | 32 |
+| Sessions recorded | 34 |
 
 ### Current positions (drifted weights)
 
 | Ticker | Target weight | Drifted weight | Entry price | Last price |
 |---|---|---|---|---|
-| SPK.NZ | 16.67% | 17.79% | 1.9400 | 2.0900 |
-| WIN.NZ | 16.67% | 17.51% | 1.1600 | 1.2300 |
-| FCG.NZ | 16.67% | 16.86% | 5.2000 | 5.3100 |
-| LIC.NZ | 16.67% | 16.22% | 1.1200 | 1.1000 |
-| CMO.NZ | 16.67% | 16.07% | 7.3800 | 7.1800 |
-| MHJ.NZ | 16.67% | 15.55% | 0.4300 | 0.4050 |
+| SPK.NZ | 16.67% | 18.24% | 1.9400 | 2.1200 |
+| FCG.NZ | 16.67% | 16.98% | 5.2000 | 5.2900 |
+| WIN.NZ | 16.67% | 16.69% | 1.1600 | 1.1600 |
+| LIC.NZ | 16.67% | 16.54% | 1.1200 | 1.1100 |
+| CMO.NZ | 16.67% | 16.23% | 7.3800 | 7.1800 |
+| MHJ.NZ | 16.67% | 15.33% | 0.4300 | 0.3950 |
 
