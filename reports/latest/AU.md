@@ -4,70 +4,72 @@ _Signal generated after market close. Forward-test execution occurs at the next 
 
 - Methodology version: `1.1.3`
 - Configuration hash: `4b3c6ad7e1b16be340e583aeccabb258e994e03ef840d298a3702373c8e73aa6`
-- Latest signal: **2026-10-13** (2026 Q4)
-- Signal generated at: `2026-10-13T22:25:29+00:00`
+- Latest signal: **2026-12-04** (2026 Q4)
+- Signal generated at: `2026-12-05T15:25:00+00:00`
 - Data provider: `yahoo`
 
 ## Universe and coverage
 
 | Stage | Count |
 |---|---|
-| Raw universe | 1712 |
-| Provider metadata resolved | 1712 |
-| Passed security-type / sector filters | 1587 |
-| Above US$50,000,000 market cap | 631 |
-| Fully eligible (financial data complete) | 270 |
-| FCF-yield shortlist | 51 |
-| Selected | 34 |
+| Raw universe | 1708 |
+| Provider metadata resolved | 1708 |
+| Passed security-type / sector filters | 1583 |
+| Above US$50,000,000 market cap | 593 |
+| Fully eligible (financial data complete) | 282 |
+| FCF-yield shortlist | 53 |
+| Selected | 36 |
 
-Metadata coverage: 100.00% - financial-data coverage of market-cap-qualified names: 42.79%
+Metadata coverage: 100.00% - financial-data coverage of market-cap-qualified names: 47.55%
 
 ## Latest picks
 
 | Ticker | Company | Sector | Mkt cap (USD) | FCF yield | Growth score | Weight |
 |---|---|---|---|---|---|---|
-| AEL.AX | Amplitude Energy Limited | Energy | 371.8m | 13.15% | 0.076 | 3.00% |
-| AX1.AX | Accent Group Limited | Consumer Cyclical | 275.1m | 17.59% | -0.559 | 3.00% |
-| BOL.AX | Boom Logistics Limited | Industrials | 62.5m | 25.54% | -0.151 | 3.00% |
-| CAA.AX | Capral Limited | Basic Materials | 132.8m | 16.13% | -0.456 | 3.00% |
-| DGL.AX | DGL Group Limited | Basic Materials | 50.8m | 14.01% | -0.248 | 3.00% |
-| EDU.AX | EDU Holdings Limited | Consumer Defensive | 80.4m | 24.69% | 2.230 | 3.00% |
-| FEX.AX | Fenix Resources Limited | Basic Materials | 113.1m | 15.77% | 0.521 | 3.00% |
-| FML.AX | Focus Minerals Limited | Basic Materials | 353.3m | 19.88% | 2.756 | 3.00% |
-| FRI.AX | Finbar Group Limited | Real Estate | 131.2m | 30.53% | 0.786 | 3.00% |
-| FWD.AX | Fleetwood Limited | Industrials | 144.8m | 35.60% | -0.236 | 3.00% |
-| GDF.AX | Garda Property Group | Real Estate | 153.5m | 28.29% | 0.115 | 3.00% |
-| HLO.AX | Helloworld Travel Limited | Consumer Cyclical | 155.5m | 24.84% | 1.506 | 3.00% |
-| IPH.AX | IPH Limited | Industrials | 634.9m | 12.74% | -0.107 | 3.00% |
-| JIN.AX | Jumbo Interactive Limited | Consumer Cyclical | 262.6m | 20.66% | -0.064 | 3.00% |
-| MLG.AX | MLG Oz Limited | Basic Materials | 86.8m | 20.13% | 0.415 | 3.00% |
-| NXL.AX | Nuix Limited | Technology | 388.8m | 13.75% | 0.832 | 3.00% |
-| OCA.AX | Oceania Healthcare Limited | Healthcare | 272.0m | 13.20% | -0.464 | 3.00% |
-| PMV.AX | Premier Investments Limited | Consumer Cyclical | 1,387.7m | 12.61% | -0.472 | 3.00% |
-| REG.AX | Regis Healthcare Limited | Healthcare | 927.5m | 34.61% | 0.722 | 3.00% |
-| RRL.AX | Regis Resources Limited | Basic Materials | 3,725.6m | 18.99% | 0.894 | 3.00% |
-| SRV.AX | Servcorp Limited | Real Estate | 391.3m | 20.47% | -0.263 | 3.00% |
-| THL.AX | Tourism Holdings Limited | Consumer Cyclical | 348.1m | 12.58% | -0.172 | 3.00% |
-| UOS.AX | United Overseas Australia Ltd | Real Estate | 801.9m | 18.01% | 0.311 | 3.00% |
-| WAF.AX | West African Resources Limited | Basic Materials | 2,935.2m | 17.05% | 0.840 | 3.00% |
-| WGX.AX | Westgold Resources Limited | Basic Materials | 3,356.8m | 12.54% | 1.287 | 3.00% |
-| SKT.AX | SKY Network Television Limited | Communication Services | 279.5m | 12.25% | -0.422 | 2.96% |
-| CUV.AX | Clinuvel Pharmaceuticals Limited | Healthcare | 274.0m | 18.16% | -0.428 | 2.96% |
-| KGN.AX | Kogan.com Ltd | Consumer Cyclical | 218.2m | 13.11% | -0.388 | 2.93% |
-| SEG.AX | Sports Entertainment Group Limited | Communication Services | 60.0m | 27.27% | 0.086 | 2.93% |
-| ANG.AX | Austin Engineering Limited | Industrials | 67.5m | 20.85% | -0.326 | 2.91% |
-| MXI.AX | MaxiPARTS Limited | Consumer Cyclical | 72.2m | 16.67% | -0.046 | 2.78% |
-| AR1.AX | Austral Resources Australia Ltd | Basic Materials | 118.7m | 13.89% | 0.561 | 2.68% |
-| SSG.AX | Shaver Shop Group Limited | Consumer Cyclical | 118.1m | 13.05% | -0.545 | 2.60% |
-| ATG.AX | Articore Group Limited | Consumer Cyclical | 77.0m | 15.27% | 0.617 | 2.25% |
+| ACL.AX | Australian Clinical Labs Limited | Healthcare | 425.0m | 16.19% | -0.466 | 3.00% |
+| AEL.AX | Amplitude Energy Limited | Energy | 338.7m | 12.65% | 0.084 | 3.00% |
+| AIS.AX | Aeris Resources Limited | Basic Materials | 321.2m | 19.92% | 0.813 | 3.00% |
+| BOL.AX | Boom Logistics Limited | Industrials | 50.7m | 27.26% | -0.160 | 3.00% |
+| CAA.AX | Capral Limited | Basic Materials | 136.5m | 17.02% | -0.489 | 3.00% |
+| CUV.AX | Clinuvel Pharmaceuticals Limited | Healthcare | 256.4m | 25.80% | -0.454 | 3.00% |
+| DPM.AX | DPM Metals Inc. | Basic Materials | 7,260.9m | 12.24% | 0.585 | 3.00% |
+| EVO.AX | Embark Early Education Limited | Consumer Defensive | 56.3m | 31.16% | 0.266 | 3.00% |
+| FWD.AX | Fleetwood Limited | Industrials | 124.3m | 28.32% | -0.252 | 3.00% |
+| GGP.AX | Greatland Resources Limited | Basic Materials | 4,639.5m | 15.59% | 2.517 | 3.00% |
+| GNP.AX | GenusPlus Group Ltd | Industrials | 1,136.4m | 14.75% | 0.984 | 3.00% |
+| IPH.AX | IPH Limited | Industrials | 569.9m | 12.52% | -0.108 | 3.00% |
+| LAU.AX | Lindsay Australia Limited | Industrials | 166.8m | 12.27% | -0.094 | 3.00% |
+| MLG.AX | MLG Oz Limited | Basic Materials | 78.1m | 18.55% | 0.203 | 3.00% |
+| MMI.AX | Metro Mining Limited | Basic Materials | 194.2m | 16.57% | 1.633 | 3.00% |
+| MTO.AX | MotorCycle Holdings Limited | Consumer Cyclical | 111.1m | 22.25% | -0.173 | 3.00% |
+| ORE.AX | Orezone Gold Corporation | Basic Materials | 1,278.8m | 13.41% | 1.330 | 3.00% |
+| REG.AX | Regis Healthcare Limited | Healthcare | 952.2m | 18.89% | 0.799 | 3.00% |
+| RRL.AX | Regis Resources Limited | Basic Materials | 3,372.8m | 22.47% | 0.961 | 3.00% |
+| SKT.AX | SKY Network Television Limited | Communication Services | 284.4m | 16.01% | -0.453 | 3.00% |
+| SRV.AX | Servcorp Limited | Real Estate | 352.4m | 19.67% | -0.133 | 3.00% |
+| TUA.AX | Tuas Limited | Communication Services | 538.1m | 26.63% | 0.639 | 3.00% |
+| UNI.AX | Universal Store Holdings Limited | Consumer Cyclical | 341.1m | 13.29% | -0.134 | 3.00% |
+| UOS.AX | United Overseas Australia Ltd | Real Estate | 675.2m | 19.55% | 0.342 | 3.00% |
+| VGN.AX | Virgin Australia Holdings Limited | Industrials | 1,368.7m | 11.94% | 0.114 | 3.00% |
+| MXI.AX | MaxiPARTS Limited | Consumer Cyclical | 81.6m | 17.55% | -0.048 | 2.71% |
+| EDU.AX | EDU Holdings Limited | Consumer Defensive | 77.5m | 22.14% | 2.403 | 2.68% |
+| ANG.AX | Austin Engineering Limited | Industrials | 69.8m | 15.44% | -0.343 | 2.46% |
+| NZK.AX | New Zealand King Salmon Investments Limi | Consumer Defensive | 79.8m | 20.73% | 0.888 | 2.45% |
+| VLS.AX | Vita Life Sciences Limited | Healthcare | 94.5m | 15.39% | -0.101 | 2.35% |
+| ATG.AX | Articore Group Limited | Consumer Cyclical | 67.5m | 24.66% | 0.619 | 2.32% |
+| AIH.AX | Advanced Innergy Holdings Limited | Industrials | 119.6m | 12.04% | 1.041 | 2.17% |
+| HPG.AX | hipages Group Holdings Limited | Technology | 64.7m | 16.83% | 0.342 | 2.11% |
+| FEX.AX | Fenix Resources Limited | Basic Materials | 96.4m | 11.89% | 0.586 | 2.06% |
+| SEG.AX | Sports Entertainment Group Limited | Communication Services | 51.0m | 14.13% | 0.094 | 1.96% |
+| AHC.AX | Austco Healthcare Limited | Healthcare | 65.4m | 12.68% | 0.773 | 1.72% |
 
 ## Changes versus the previous rebalance
 
-Previous signal: `none`
+Previous signal: `2026-10-13`
 
-- **Additions (34):** `AEL.AX`, `ANG.AX`, `AR1.AX`, `ATG.AX`, `AX1.AX`, `BOL.AX`, `CAA.AX`, `CUV.AX`, `DGL.AX`, `EDU.AX`, `FEX.AX`, `FML.AX`, `FRI.AX`, `FWD.AX`, `GDF.AX`, `HLO.AX`, `IPH.AX`, `JIN.AX`, `KGN.AX`, `MLG.AX`, `MXI.AX`, `NXL.AX`, `OCA.AX`, `PMV.AX`, `REG.AX`, `RRL.AX`, `SEG.AX`, `SKT.AX`, `SRV.AX`, `SSG.AX`, `THL.AX`, `UOS.AX`, `WAF.AX`, `WGX.AX`
-- **Removals (0):** _none_
-- **Retained (0):** _none_
+- **Additions (18):** `ACL.AX`, `AHC.AX`, `AIH.AX`, `AIS.AX`, `DPM.AX`, `EVO.AX`, `GGP.AX`, `GNP.AX`, `HPG.AX`, `LAU.AX`, `MMI.AX`, `MTO.AX`, `NZK.AX`, `ORE.AX`, `TUA.AX`, `UNI.AX`, `VGN.AX`, `VLS.AX`
+- **Removals (16):** `AR1.AX`, `AX1.AX`, `DGL.AX`, `FML.AX`, `FRI.AX`, `GDF.AX`, `HLO.AX`, `JIN.AX`, `KGN.AX`, `NXL.AX`, `OCA.AX`, `PMV.AX`, `SSG.AX`, `THL.AX`, `WAF.AX`, `WGX.AX`
+- **Retained (18):** `AEL.AX`, `ANG.AX`, `ATG.AX`, `BOL.AX`, `CAA.AX`, `CUV.AX`, `EDU.AX`, `FEX.AX`, `FWD.AX`, `IPH.AX`, `MLG.AX`, `MXI.AX`, `REG.AX`, `RRL.AX`, `SEG.AX`, `SKT.AX`, `SRV.AX`, `UOS.AX`
 
 ## Distributions (selected names)
 
@@ -75,91 +77,90 @@ Previous signal: `none`
 
 | Min | P25 | Median | P75 | Max |
 |---|---|---|---|---|
-| 12.25% | 13.34% | 17.32% | 20.80% | 35.60% |
+| 11.89% | 13.38% | 16.70% | 21.08% | 31.16% |
 
 | Bucket | Count |
 |---|---|
-| 0.123 to 0.169 | 16 |
-| 0.169 to 0.216 | 10 |
-| 0.216 to 0.263 | 3 |
-| 0.263 to 0.309 | 3 |
-| 0.309 to 0.356 | 2 |
+| 0.119 to 0.157 | 15 |
+| 0.157 to 0.196 | 9 |
+| 0.196 to 0.235 | 6 |
+| 0.235 to 0.273 | 4 |
+| 0.273 to 0.312 | 2 |
 
 ### Growth score
 
 | Min | P25 | Median | P75 | Max |
 |---|---|---|---|---|
-| -0.559 | -0.310 | 0.015 | 0.696 | 2.756 |
+| -0.489 | -0.133 | 0.235 | 0.802 | 2.517 |
 
 | Bucket | Count |
 |---|---|
-| -0.559 to 0.104 | 19 |
-| 0.104 to 0.767 | 7 |
-| 0.767 to 1.43 | 5 |
-| 1.43 to 2.09 | 1 |
-| 2.09 to 2.76 | 2 |
+| -0.489 to 0.112 | 16 |
+| 0.112 to 0.713 | 9 |
+| 0.713 to 1.31 | 7 |
+| 1.31 to 1.92 | 2 |
+| 1.92 to 2.52 | 2 |
 
 ### Sector weights
 
 | Sector | Weight |
 |---|---|
-| Basic Materials | 26.68% |
-| Consumer Cyclical | 25.56% |
-| Real Estate | 12.00% |
-| Industrials | 11.91% |
-| Healthcare | 8.96% |
-| Communication Services | 5.89% |
-| Consumer Defensive | 3.00% |
+| Basic Materials | 26.06% |
+| Industrials | 22.64% |
+| Healthcare | 13.07% |
+| Consumer Cyclical | 11.03% |
+| Consumer Defensive | 8.13% |
+| Communication Services | 7.96% |
+| Real Estate | 6.00% |
 | Energy | 3.00% |
-| Technology | 3.00% |
+| Technology | 2.11% |
 
 ## Exclusion reasons
 
 | Reason | Count |
 |---|---|
-| below_min_market_cap | 938 |
-| insufficient_annual_history | 183 |
+| below_min_market_cap | 972 |
+| insufficient_annual_history | 162 |
 | excluded_sector | 103 |
-| ttm_ebitda_not_positive | 94 |
-| expected_fcf_not_positive | 64 |
+| ttm_ebitda_not_positive | 85 |
+| expected_fcf_not_positive | 57 |
 | excluded_industry | 18 |
 | market_cap_unavailable | 18 |
-| nci_present_share_unknown | 7 |
-| ttm_fcf_unavailable | 7 |
 | quote_type | 4 |
-| ttm_revenue_unavailable | 3 |
 | fx_rate_unavailable | 2 |
-| no_secondary_trend_available | 1 |
+| ttm_fcf_unavailable | 2 |
+| ttm_revenue_unavailable | 2 |
+| provider_ev_basis_unverifiable | 1 |
 
 ## Data-quality flags raised
 
 | Flag | Count |
 |---|---|
-| ebitda_ttm_from_provider | 418 |
-| fcf_ttm_from_provider_fcf_field | 416 |
-| revenue_ttm_from_provider | 410 |
-| preferred_stock_assumed_zero | 263 |
-| reporting_currency_differs | 129 |
-| nci_adjusted | 89 |
-| annual_history_below_preferred | 78 |
-| lease_inclusion_assumed | 59 |
-| stale_statements | 57 |
-| growth_clamped_high | 56 |
-| nci_share_negative_floored | 24 |
-| lease_liabilities_not_reported | 18 |
-| growth_clamped_low | 13 |
-| revenue_ttm_from_latest_fy | 11 |
-| nci_adjusted_from_book | 8 |
-| provider_returned_no_statements | 8 |
-| statement_date_unknown | 8 |
+| ebitda_ttm_from_provider | 400 |
+| fcf_ttm_from_latest_fy | 398 |
+| revenue_ttm_from_provider | 390 |
+| fcf_per_share_trend_unavailable | 281 |
+| preferred_stock_assumed_zero | 275 |
+| reporting_currency_differs | 126 |
+| nci_adjusted | 111 |
+| growth_clamped_high | 62 |
+| lease_inclusion_assumed | 58 |
+| nci_loss_years_excluded | 31 |
+| nci_share_negative_floored | 28 |
+| annual_history_below_preferred | 24 |
+| lease_liabilities_not_reported | 16 |
+| revenue_ttm_from_latest_fy | 14 |
+| growth_clamped_low | 7 |
+| stale_statements | 7 |
+| ttm_quarter_window_unusable | 6 |
 | ebitda_ttm_from_latest_fy | 5 |
 | ev_from_provider_fallback | 5 |
-| cash_unavailable | 4 |
-| total_debt_unavailable | 4 |
-| ttm_quarter_window_unusable | 4 |
+| total_debt_unavailable | 5 |
+| ttm_revenue_provider_rejected | 5 |
+| provider_returned_no_statements | 4 |
+| statement_date_unknown | 4 |
+| cash_unavailable | 3 |
 | market_cap_discrepancy | 3 |
-| growth_from_yoy_only | 2 |
-| provider_ev_implausible | 2 |
 
 ## Forward-test performance
 
@@ -213,4 +214,6 @@ Previous signal: `none`
 | SSG.AX | 2.60% | 2.11% | 1.3100 | 1.0850 |
 | AR1.AX | 2.68% | 2.05% | 0.0640 | 0.0500 |
 | ATG.AX | 2.25% | 1.94% | 0.3800 | 0.3350 |
+
+Pending signal awaiting execution: `2026-12-04`
 

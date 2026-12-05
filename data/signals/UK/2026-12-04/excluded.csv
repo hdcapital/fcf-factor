@@ -1,0 +1,705 @@
+yahoo_symbol,exchange_symbol,name,stage,reasons
+1947.L,1947,1947 Oil & Gas plc,expected_fcf,expected_fcf_not_positive
+1SN.L,1SN,First Tin Plc,financial_data,ttm_ebitda_not_positive
+4BB.L,4BB,4basebio PLC,financial_data,ttm_ebitda_not_positive
+80M.L,80M,80 Mile Plc,market_cap,below_min_market_cap:45678510
+88E.L,88E,88 Energy Limited,market_cap,below_min_market_cap:15013472
+AAU.L,AAU,Ariana Resources plc,market_cap,below_min_market_cap:48843953
+ABDN.L,ABDN,Aberdeen Group Plc,identity,excluded_sector:Financial Services
+ABDX.L,ABDX,Abingdon Health Plc,market_cap,below_min_market_cap:49358809
+AC8.L,AC8,Acceler8 Ventures plc,identity,excluded_sector:Financial Services
+ACG.L,ACG,ACG Metals Limited,expected_fcf,expected_fcf_not_positive
+ACRM.L,ACRM,Acuity RM Group Plc Ord,market_cap,below_min_market_cap:5809622
+ADF.L,ADF,Facilities by ADF plc,market_cap,below_min_market_cap:10370564
+ADM.L,ADM,Admiral Group plc,identity,excluded_sector:Financial Services
+ADME.L,ADME,ADM Energy plc,market_cap,below_min_market_cap:778910
+AEG.L,AEG,Active Energy Group Plc,market_cap,below_min_market_cap:6084188
+AEO.L,AEO,Aeorema Communications plc,market_cap,below_min_market_cap:13639127
+AET.L,AET,Afentra plc,expected_fcf,expected_fcf_not_positive
+AEX.L,AEX,Aminex PLC,financial_data,ttm_ebitda_not_positive
+AFP.L,AFP,African Pioneer PLC,market_cap,below_min_market_cap:10925134
+AGI.L,AGI,Potentially AI PLC,market_cap,below_min_market_cap:19847453
+AGY.L,AGY,Allergy Therapeutics plc,financial_data,ttm_ebitda_not_positive
+AIBG.L,AIBG,AIB Group plc,identity,excluded_sector:Financial Services
+AIEA.L,AIEA,AIREA plc,market_cap,below_min_market_cap:13668571
+AIQ.L,AIQ,AIQ Limited,market_cap,below_min_market_cap:6297557
+AJB.L,AJB,AJ Bell plc,identity,excluded_sector:Financial Services
+AKN.L,AKN,Arkadian Strategic Metals Plc,market_cap,below_min_market_cap:1572043
+ALL.L,ALL,Atlantic Lithium Limited,financial_data,ttm_ebitda_not_positive
+ALNA.L,ALNA,Alina Holdings Plc,market_cap,below_min_market_cap:3384332
+ALRT.L,ALRT,Defence Holdings PLC,market_cap,below_min_market_cap:25656572
+ALT.L,ALT,Altitude Group plc,market_cap,below_min_market_cap:19013249
+AMG.L,AMG,Atlas Metals Group plc,market_cap,below_min_market_cap:1204961
+AMGO.L,AMGO,Amigo Resources PLC,market_cap,below_min_market_cap:45658548
+AMIF.L,AMIF,Amicorp FS (UK) plc,identity,excluded_sector:Financial Services
+AML.L,AML,Aston Martin Lagonda Global Holdings plc,expected_fcf,expected_fcf_not_positive
+AMOI.L,AMOI,Anemoi International Limited,market_cap,below_min_market_cap:2748829
+AMP.L,AMP,AMPEAK ENERGY LIMITED,market_cap,below_min_market_cap:15114641
+AMRQ.L,AMRQ,Amaroq Ltd.,expected_fcf,forward_growth_unavailable
+ANG.L,ANG,Angling Direct PLC,market_cap,below_min_market_cap:42809578
+ANGS.L,ANGS,Angus Energy plc,market_cap,below_min_market_cap:17140296
+ANIC.L,ANIC,Agronomics Limited,identity,excluded_sector:Financial Services
+ANTO.L,ANTO,Antofagasta plc,expected_fcf,expected_fcf_not_positive
+AOTI.L,AOTI,"AOTI, Inc.",expected_fcf,expected_fcf_not_positive
+APTA.L,APTA,Aptamer Group PLC,market_cap,below_min_market_cap:13939591
+ARBB.L,ARBB,Arbuthnot Banking Group PLC,identity,excluded_sector:Financial Services
+ARBN.L,ARBN,Arbuthnot Banking Group PLC,identity,excluded_sector:Financial Services
+ARC.L,ARC,Arcontech Group plc,market_cap,below_min_market_cap:13524355
+ARCM.L,ARCM,Arc Minerals Limited,market_cap,below_min_market_cap:13553467
+AREC.L,AREC,Arecor Therapeutics plc,market_cap,below_min_market_cap:41702554
+ARK.L,ARK,Arkle Resources PLC,market_cap,below_min_market_cap:9541398
+ARS.L,ARS,Asiamet Resources Limited,market_cap,below_min_market_cap:8332185
+ART.L,ART,The Artisanal Spirits Company plc,market_cap,below_min_market_cap:20196833
+ASAI.L,ASAI,ASA International Group PLC,identity,excluded_sector:Financial Services
+ASC.L,ASC,ASOS Plc,financial_data,ttm_ebitda_not_positive
+ASHM.L,ASHM,Ashmore Group Plc,identity,excluded_sector:Financial Services
+ASIA.L,ASIA,Asia Strategic Holdings Limited,market_cap,below_min_market_cap:13987672
+ASPL.L,ASPL,Aseana Properties Limited,market_cap,below_min_market_cap:21723936
+AST.L,AST,Ascent Resources Plc,market_cap,below_min_market_cap:5030718
+ATM.L,ATM,Andrada Mining Limited,expected_fcf,expected_fcf_not_positive
+ATN.L,ATN,Aterian plc,market_cap,below_min_market_cap:5164277
+ATOM.L,ATOM,Atome Plc,market_cap,below_min_market_cap:13684404
+AURA.L,AURA,Aura Energy Limited,market_cap,below_min_market_cap:49469781
+AURR.L,AURR,Aurrigo International plc,financial_data,ttm_ebitda_not_positive
+AUTG.L,AUTG,Autins Group plc,market_cap,below_min_market_cap:5238795
+AV.L,AV.,Aviva plc,identity,excluded_sector:Financial Services
+AVCT.L,AVCT,Avacta Group Plc,financial_data,ttm_ebitda_not_positive
+AXL.L,AXL,Arrow Exploration Corp.,expected_fcf,expected_fcf_not_positive
+AYM.L,AYM,Anglesey Mining plc,market_cap,below_min_market_cap:4993501
+B90.L,B90,B90 Holdings PLC,market_cap,below_min_market_cap:10859477
+BANK.L,BANK,Fiinu Plc,identity,excluded_sector:Financial Services
+BARC.L,BARC,Barclays PLC,identity,excluded_sector:Financial Services
+BCE.L,BCE,Beacon Energy plc,market_cap,below_min_market_cap:4449506
+BEM.L,BEM,Beowulf Mining plc,market_cap,below_min_market_cap:4469836
+BEZ.L,BEZ,Beazley PLC,identity,excluded_sector:Financial Services
+BGEO.L,BGEO,Lion Finance Group PLC,identity,excluded_sector:Financial Services
+BGO.L,BGO,Bango PLC,expected_fcf,expected_fcf_not_positive
+BHL.L,BHL,Bradda Head Lithium Limited,market_cap,below_min_market_cap:6652007
+BIRD.L,BIRD,Blackbird plc,market_cap,below_min_market_cap:23351635
+BLND.L,BLND,British Land Company PLC,identity,excluded_industry:reit
+BLOE.L,BLOE,Block Energy Plc,market_cap,below_min_market_cap:16198024
+BLU.L,BLU,Blue Star Capital plc,identity,excluded_sector:Financial Services
+BMIN.L,BMIN,Botswana Minerals plc,market_cap,below_min_market_cap:3977005
+BMT.L,BMT,Braime Group PLC,market_cap,below_min_market_cap:25961237
+BMTO.L,BMTO,Braime Group PLC,market_cap,below_min_market_cap:40142104
+BMV.L,BMV,Bluebird Mining Ventures Ltd,market_cap,below_min_market_cap:1234107
+BOOM.L,BOOM,Audioboom Group plc,expected_fcf,expected_fcf_not_positive
+BOOT.L,BOOT,Henry Boot PLC,expected_fcf,expected_fcf_not_positive
+BOR.L,BOR,Borders & Southern Petroleum plc,financial_data,ttm_ebitda_not_positive
+BOW.L,BOW,Bow Street Group plc,market_cap,below_min_market_cap:9235547
+BPM.L,BPM,B.P. Marsh & Partners PLC,identity,excluded_sector:Financial Services
+BPT.L,BPT,Bridgepoint Group plc,identity,excluded_sector:Financial Services
+BRES.L,BRES,Blencowe Resources Plc,market_cap,below_min_market_cap:35421966
+BRK.L,BRK,Brooks Macdonald Group plc,identity,excluded_sector:Financial Services
+BSFA.L,BSFA,BSF Enterprise Plc,market_cap,below_min_market_cap:2640202
+BTC.L,BTC,London BTC Company Limited,identity,excluded_sector:Financial Services
+BUC.L,BUC,Built Cybernetics plc,market_cap,below_min_market_cap:14161289
+BUCE.L,BUCE,Buccaneer Energy plc.,market_cap,below_min_market_cap:3199724
+BUR.L,BUR,Burford Capital Limited,identity,excluded_sector:Financial Services
+BVC.L,BVC,BATM Advanced Communications Ltd.,market_cap,below_min_market_cap:39949199
+BVS.L,BVS,Bravura Solutions Limited,market_cap,market_cap_unavailable
+BYG.L,BYG,Big Yellow Group Plc,identity,excluded_industry:reit
+BZT.L,BZT,Bezant Resources Plc,market_cap,below_min_market_cap:29244721
+CABA.L,CABA,CAB PAYMENTS HOLDINGS PLC,identity,quote_type:NONE
+CABB.L,CABB,CAB PAYMENTS HOLDINGS PLC,identity,quote_type:NONE
+CABP.L,CABP,CAB Payments Holdings plc,identity,excluded_sector:Financial Services
+CAD.L,CAD,Cadogan Energy Solutions PLC,market_cap,below_min_market_cap:13024320
+CAGL.L,CAGL,Coastal Africa Group Limited,market_cap,market_cap_unavailable
+CAM.L,CAM,Camellia Plc,expected_fcf,expected_fcf_not_positive
+CAR.L,CAR,Carclo plc,market_cap,below_min_market_cap:47912651
+CASP.L,CASP,Caspian Sunrise plc,market_cap,below_min_market_cap:28260029
+CAV.L,CAV,Cavendish plc,identity,excluded_sector:Financial Services
+CBG.L,CBG,Close Brothers Group plc,identity,excluded_sector:Financial Services
+CCP.L,CCP,Celtic plc,financial_data,ttm_ebitda_not_positive
+CDFF.L,CDFF,Cardiff Property Plc,market_cap,below_min_market_cap:35206389
+CDGP.L,CDGP,Chapel Down Group Plc,expected_fcf,expected_fcf_not_positive
+CDL.L,CDL,Cloudbreak Discovery Plc,market_cap,below_min_market_cap:7900891
+CEPS.L,CEPS,CEPS PLC,market_cap,below_min_market_cap:10346705
+CFYN.L,CFYN,Caffyns plc,market_cap,below_min_market_cap:17147308
+CGEO.L,CGEO,Georgia Capital PLC,identity,excluded_sector:Financial Services
+CGI.L,CGI,Canadian General Investments Ord,financial_data,ttm_fcf_unavailable
+CGNR.L,CGNR,Conroy Gold and Natural Resources plc,market_cap,below_min_market_cap:6355187
+CGO.L,CGO,Contango Holdings plc,market_cap,below_min_market_cap:7125159
+CHAR.L,CHAR,Chariot Limited,financial_data,ttm_ebitda_not_positive
+CHF.L,CHF,Chesterfield Resources plc,market_cap,below_min_market_cap:1398578
+CHG.L,CHG,Chemring Group PLC,expected_fcf,expected_fcf_not_positive
+CHH.L,CHH,Churchill China plc,market_cap,below_min_market_cap:42778707
+CHL.L,CHL,Cloudfield Holdings Limited,identity,excluded_sector:Financial Services
+CHLL.L,CHLL,Chill Brands Group PLC,market_cap,below_min_market_cap:745817
+CHP.L,CHP,Caledonian Holdings PLC,identity,excluded_sector:Financial Services
+CHRY.L,CHRY,Chrysalis Investments Limited,identity,excluded_sector:Financial Services
+CHSS.L,CHSS,World Chess PLC,market_cap,below_min_market_cap:7771615
+CINH.L,CINH,Cindrigo Holdings Limited,identity,excluded_sector:Financial Services
+CIZ.L,CIZ,Cizzle Biotechnology Holdings Plc,market_cap,below_min_market_cap:6383428
+CKT.L,CKT,Checkit plc,market_cap,below_min_market_cap:17505212
+CLA.L,CLA,Celsius Resources Limited,market_cap,below_min_market_cap:8458941
+CLBS.L,CLBS,Celebrus Technologies plc,market_cap,below_min_market_cap:27032349
+CLBX.L,CLBX,CelLBxHealth plc,market_cap,below_min_market_cap:8103901
+CLCO.L,CLCO,CloudCoCo Group plc,market_cap,below_min_market_cap:2850074
+CLI.L,CLI,CLS Holdings plc,identity,excluded_industry:reit
+CLIG.L,CLIG,City of London Investment Group Plc,identity,excluded_sector:Financial Services
+CLON.L,CLON,Clontarf Energy plc,market_cap,below_min_market_cap:1540378
+CLX.L,CLX,Calnex Solutions plc,expected_fcf,expected_fcf_not_positive
+CMCX.L,CMCX,CMC Markets Plc,identity,excluded_sector:Financial Services
+CMET.L,CMET,Capital Metals plc,market_cap,below_min_market_cap:20760560
+CML.L,CML,CML Microsystems plc,financial_data,ttm_ebitda_not_positive
+CMRS.L,CMRS,Critical Mineral Resources PLC,market_cap,below_min_market_cap:12651339
+CMX.L,CMX,Catalyst Media Group plc,market_cap,below_min_market_cap:12271365
+CNS.L,CNS,Corero Network Security plc,expected_fcf,expected_fcf_not_positive
+CNSL.L,CNSL,Cambridge Nutritional Sciences plc,market_cap,below_min_market_cap:4473568
+COBR.L,COBR,Cobra Resources plc,market_cap,below_min_market_cap:49756159
+CODE.L,CODE,Northcoders Group PLC,market_cap,below_min_market_cap:1973626
+COG.L,COG,Cambridge Cognition Holdings Plc,market_cap,below_min_market_cap:18897623
+COIL.L,COIL,Coiled Therapeutics plc,market_cap,below_min_market_cap:38735824
+COM.L,COM,Comptoir Group PLC,market_cap,below_min_market_cap:6759501
+COPC.L,COPC,Coppa Collective plc,market_cap,below_min_market_cap:26100414
+COR.L,COR,Corpus Resources Plc,market_cap,below_min_market_cap:1048725
+CORA.L,CORA,Cora Gold Limited,financial_data,ttm_ebitda_not_positive
+CORO.L,CORO,Coro Energy plc,market_cap,below_min_market_cap:5150170
+CPH2.L,CPH2,Clean Power Hydrogen plc,market_cap,below_min_market_cap:13516676
+CPI.L,CPI,Capita plc,expected_fcf,expected_fcf_not_positive
+CPX.L,CPX,CAP-XX Limited,market_cap,below_min_market_cap:9625797
+CRCL.L,CRCL,Corcel Plc,financial_data,ttm_ebitda_not_positive
+CRDA.L,CRDA,Croda International Plc,market_cap,market_cap_unavailable
+CRE.L,CRE,Conduit Holdings Limited,identity,excluded_sector:Financial Services
+CREO.L,CREO,Creo Medical Group PLC,financial_data,ttm_ebitda_not_positive
+CRS.L,CRS,Crystal Amber Fund Limited,identity,excluded_sector:Financial Services
+CRST.L,CRST,Crest Nicholson Holdings plc,expected_fcf,expected_fcf_not_positive
+CRTA.L,CRTA,Cirata plc,market_cap,below_min_market_cap:15721950
+CRTM.L,CRTM,Critical Metals Plc,financial_data,ttm_ebitda_not_positive
+CRTX.L,CRTX,CRISM Therapeutics Corporation,market_cap,below_min_market_cap:7746170
+CRU.L,CRU,Coral Products PLC,market_cap,below_min_market_cap:2476257
+CSC.L,CSC,Chesterfield Special Cylinders Holdings Plc,market_cap,below_min_market_cap:16544568
+CSN.L,CSN,Chesnara plc,identity,excluded_sector:Financial Services
+CSSG.L,CSSG,Croma Security Solutions Group plc,market_cap,below_min_market_cap:16592957
+CTA.L,CTA,CT Automotive Group plc,market_cap,below_min_market_cap:10258197
+CTAI.L,CTAI,Catenai PLC,market_cap,below_min_market_cap:883078
+CTL.L,CTL,CleanTech Lithium Plc,market_cap,below_min_market_cap:27226255
+CWR.L,CWR,Ceres Power Holdings plc,financial_data,ttm_ebitda_not_positive
+CYKL.L,CYKL,Cykel AI PLC,market_cap,below_min_market_cap:1306509
+DBOX.L,DBOX,Digitalbox plc,market_cap,below_min_market_cap:6345228
+DCI.L,DCI,DCI Advisors Limited,market_cap,below_min_market_cap:49262676
+DEBS.L,DEBS,boohoo group plc,expected_fcf,expected_fcf_not_positive
+DFCH.L,DFCH,Distribution Finance Capital Holdings plc,identity,excluded_sector:Financial Services
+DFI.L,DFI,DFI Retail Group Holdings Limited,market_cap,market_cap_unavailable
+DFIB.L,DFIB,DFI Retail Group Holdings Limited,identity,quote_type:MUTUALFUND
+DFIJ.L,DFIJ,DFI Retail Group Holdings Limited,identity,quote_type:MUTUALFUND
+DIAL.L,DIAL,Diales Group Plc,market_cap,below_min_market_cap:20538489
+DIS.L,DIS,Distil Plc,market_cap,below_min_market_cap:1582189
+DKL.L,DKL,Dekel Agri-Vision plc,market_cap,below_min_market_cap:5301470
+DLN.L,DLN,Derwent London Plc,identity,excluded_industry:reit
+DNM.L,DNM,Dianomi PLC,market_cap,below_min_market_cap:25696214
+DSG.L,DSG,Dillistone Group Plc,market_cap,below_min_market_cap:8924849
+DSW.L,DSW,DSW Capital plc,market_cap,below_min_market_cap:13522560
+DUKE.L,DUKE,Duke Capital Limited,identity,excluded_sector:Financial Services
+DVT.L,DVT,daVictus plc,market_cap,below_min_market_cap:735647
+DXRX.L,DXRX,Diaceutics PLC,expected_fcf,expected_fcf_not_positive
+EAAS.L,EAAS,eEnergy Group Plc,market_cap,below_min_market_cap:11203974
+EARN.L,EARN,EARNZ plc,market_cap,below_min_market_cap:27346103
+EBQ.L,EBQ,Ebiquity plc,market_cap,below_min_market_cap:17070466
+ECO.L,ECO,Eco (Atlantic) Oil & Gas Ltd.,financial_data,ttm_ebitda_not_positive
+ECOB.L,ECOB,Eco Buildings Group plc,market_cap,below_min_market_cap:15940640
+ECOR.L,ECOR,Ecora Royalties PLC,expected_fcf,expected_fcf_not_positive
+ECR.L,ECR,ECR Minerals plc,market_cap,below_min_market_cap:5381884
+EDEN.L,EDEN,Eden BioSolutions plc,market_cap,below_min_market_cap:27603039
+EDX.L,EDX,EDX Medical Group Plc,market_cap,below_min_market_cap:34956852
+EEE.L,EEE,Empire Metals Limited,financial_data,ttm_ebitda_not_positive
+EGT.L,EGT,European Green Transition plc,market_cap,below_min_market_cap:30588683
+ELEG.L,ELEG,Electric Guitar PLC,identity,excluded_sector:Financial Services
+EME.L,EME,Empyrean Energy Plc,market_cap,below_min_market_cap:3843710
+EMG.L,EMG,Man Group Plc,identity,excluded_sector:Financial Services
+EMH.L,EMH,European Metals Holdings Limited,market_cap,below_min_market_cap:17003869
+EML.L,EML,Emmerson PLC,market_cap,below_min_market_cap:19720736
+EMR.L,EMR,Empresaria Group plc,market_cap,below_min_market_cap:27029849
+EMVC.L,EMVC,EMV Capital plc,identity,excluded_sector:Financial Services
+ENET.L,ENET,Ethernity Networks Ltd.,market_cap,below_min_market_cap:2347547
+ENSI.L,ENSI,EnSilica plc,expected_fcf,expected_fcf_not_positive
+ENW.L,ENW,Enwell Energy plc,financial_data,ttm_ebitda_not_positive
+EOG.L,EOG,Europa Oil & Gas (Holdings) plc,market_cap,below_min_market_cap:23901600
+EPP.L,EPP,EnergyPathways plc,market_cap,below_min_market_cap:14266609
+ESO.L,ESO,EPE Special Opportunities Limited,identity,excluded_sector:Financial Services
+EST.L,EST,East Star Resources Plc,financial_data,ttm_ebitda_not_positive
+EUA.L,EUA,Eurasia Mining Plc,expected_fcf,expected_fcf_not_positive
+EVOK.L,EVOK,Evoke plc,other,nci_present_share_unknown
+EVPL.L,EVPL,everplay group plc,expected_fcf,expected_fcf_not_positive
+EVR.L,EVR,EVRAZ PLC,identity,symbol_unresolved
+EVST.L,EVST,Everest Global Plc,market_cap,below_min_market_cap:551875
+EXR.L,EXR,ENGAGE XR HOLDINGS PLC,identity,symbol_unresolved
+FAB.L,FAB,Fusion Antibodies plc,market_cap,below_min_market_cap:7302413
+FADL.L,FADL,"Fadel Partners, Inc.",market_cap,below_min_market_cap:11276418
+FAR.L,FAR,Ferro-Alloy Resources Limited,market_cap,below_min_market_cap:19105384
+FARN.L,FARN,Faron Pharmaceuticals Oy,financial_data,ttm_ebitda_not_positive
+FCH.L,FCH,Funding Circle Holdings plc,identity,excluded_sector:Financial Services
+FCM.L,FCM,First Class Metals PLC,market_cap,below_min_market_cap:12756936
+FDBK.L,FDBK,Feedback plc,market_cap,below_min_market_cap:2187160
+FDR.L,FDR,First Development Resources Plc,market_cap,below_min_market_cap:1985219
+FEVR.L,FEVR,Fevertree Drinks PLC,financial_data,ttm_fcf_unavailable
+FIH.L,FIH,FIH group plc,market_cap,below_min_market_cap:24755397
+FIN.L,FIN,Finseta Plc,market_cap,below_min_market_cap:7259597
+FIPP.L,FIPP,Frontier IP Group Plc,identity,excluded_sector:Financial Services
+FKE.L,FKE,Fiske plc,identity,excluded_sector:Financial Services
+FLK.L,FLK,Fletcher King Plc,market_cap,below_min_market_cap:4187233
+FLO.L,FLO,Flowtech Fluidpower plc,market_cap,below_min_market_cap:43291387
+FMET.L,FMET,Fulcrum Metals plc,market_cap,below_min_market_cap:13369557
+FORF.L,FORF,FORTIS FRONTIER PLC,identity,symbol_unresolved
+FORG.L,FORG,Forgent plc,market_cap,below_min_market_cap:5669218
+FOX.L,FOX,Focus Xplore Plc,market_cap,below_min_market_cap:999217
+FPO.L,FPO,First Property Group plc,market_cap,below_min_market_cap:31149682
+FRES.L,FRES,Fresnillo plc,market_cap,market_cap_unavailable
+FRG.L,FRG,Firering Strategic Minerals Plc,market_cap,below_min_market_cap:4196673
+FRP.L,FRP,FRP Advisory Group plc,identity,excluded_sector:Financial Services
+FSG.L,FSG,Foresight Group Holdings Limited,identity,excluded_sector:Financial Services
+FUM.L,FUM,Futura Medical plc,market_cap,below_min_market_cap:4900987
+FXPO.L,FXPO,Ferrexpo plc,financial_data,ttm_ebitda_not_positive
+G4M.L,G4M,Gear4music (Holdings) plc,market_cap,below_min_market_cap:39510608
+GAL.L,GAL,Galantas Gold Corporation,financial_data,ttm_ebitda_not_positive
+GANA.L,GANA,Gana Media Group PLC,market_cap,below_min_market_cap:12665417
+GCM.L,GCM,GCM Resources Plc,market_cap,below_min_market_cap:33230386
+GDP.L,GDP,Goldplat PLC,market_cap,below_min_market_cap:41205033
+GDR.L,GDR,genedrive plc,market_cap,below_min_market_cap:21493129
+GELN.L,GELN,Gelion plc,financial_data,ttm_ebitda_not_positive
+GEM.L,GEM,Gemfields Group Limited,expected_fcf,expected_fcf_not_positive
+GEMD.L,GEMD,Gem Diamonds Limited,market_cap,below_min_market_cap:16339527
+GEMR.L,GEMR,Gem Resources Plc,market_cap,below_min_market_cap:4679218
+GENF.L,GENF,Genflow Biosciences plc,market_cap,below_min_market_cap:11562925
+GENI.L,GENI,GENinCode Plc,market_cap,below_min_market_cap:4637794
+GEO.L,GEO,Geo Exploration Limited,market_cap,below_min_market_cap:5554591
+GETB.L,GETB,GetBusy plc,financial_data,ttm_ebitda_not_positive
+GEX.L,GEX,Georgina Energy PLC,market_cap,below_min_market_cap:25203687
+GFIN.L,GFIN,Gfinity plc,market_cap,below_min_market_cap:4047188
+GLR.L,GLR,Galileo Resources Plc,market_cap,below_min_market_cap:9891726
+GMET.L,GMET,Guardian Metal Resources PLC,financial_data,ttm_ebitda_not_positive
+GNIP.L,GNIP,GenIP plc,market_cap,below_min_market_cap:918120
+GPE.L,GPE,Great Portland Estates Plc,identity,excluded_industry:reit
+GR1T.L,GR1T,Grit Real Estate Income Group Limited,market_cap,below_min_market_cap:41431750
+GRL.L,GRL,Goldstone Resources Limited,market_cap,below_min_market_cap:10424344
+GROC.L,GROC,GreenRoc Strategic Materials Plc,market_cap,below_min_market_cap:10851104
+GRP.L,GRP,Greencoat Renewables,financial_data,ttm_fcf_unavailable
+GSCU.L,GSCU,Great Southern Copper PLC,market_cap,below_min_market_cap:16469470
+GST.L,GST,GSTechnologies Ltd.,market_cap,below_min_market_cap:6330849
+GTC.L,GTC,Getech Group plc,market_cap,below_min_market_cap:7828102
+GUN.L,GUN,Gunsynd Plc,identity,excluded_sector:Financial Services
+GVMH.L,GVMH,Grand Vision Media Holdings Plc,market_cap,below_min_market_cap:1872658
+GWI.L,GWI,Globalworth Real Estate Investments Limited,financial_data,ttm_fcf_unavailable
+GWMO.L,GWMO,Great Western Mining Corporation PLC,market_cap,below_min_market_cap:15739558
+HALO.L,HALO,Halo Minerals PLC,market_cap,below_min_market_cap:9172191
+HAMA.L,HAMA,Hamak Strategy Limited,market_cap,below_min_market_cap:3913097
+HAYD.L,HAYD,Haydale plc,market_cap,market_cap_unavailable
+HCM.L,HCM,HUTCHMED (China) Limited,financial_data,ttm_ebitda_not_positive
+HE1.L,HE1,Helium One Global Limited,market_cap,below_min_market_cap:40293698
+HEAD.L,HEAD,Headlam Group PLC,market_cap,below_min_market_cap:10929751
+HELD.L,HELD,Hellenic Dynamics Plc,market_cap,below_min_market_cap:1809534
+HEMO.L,HEMO,Hemogenyx Pharmaceuticals Plc,financial_data,ttm_ebitda_not_positive
+HERC.L,HERC,Hercules Plc,market_cap,below_min_market_cap:33435383
+HEX.L,HEX,Helix Exploration PLC,financial_data,insufficient_annual_history:2
+HID.L,HID,HIDONG ESTATE PLC,identity,symbol_unresolved
+HKLB.L,HKLB,Hongkong Land Holdings Limited,financial_data,insufficient_annual_history:0
+HKLJ.L,HKLJ,Hongkong Land Holdings Limited,market_cap,market_cap_unavailable
+HLMA.L,HLMA,Halma plc,market_cap,market_cap_unavailable
+HMI.L,HMI,Harvest Minerals Limited,market_cap,below_min_market_cap:1232459
+HMSO.L,HMSO,Hammerson Plc,identity,excluded_industry:reit
+HPOW.L,HPOW,H-Power plc,financial_data,ttm_ebitda_not_positive
+HREE.L,HREE,Harena Rare Earths Plc,market_cap,below_min_market_cap:24958732
+HSBA.L,HSBA,HSBC Holdings plc,identity,excluded_sector:Financial Services
+HSD.L,HSD,Hansard Global plc,identity,excluded_sector:Financial Services
+HSM.L,HSM,Samuel Heath & Sons plc,market_cap,below_min_market_cap:7229090
+HSX.L,HSX,Hiscox Ltd,identity,excluded_sector:Financial Services
+HUD.L,HUD,Huddled Group Plc,market_cap,below_min_market_cap:5060076
+HUI.L,HUI,Hydrogen Utopia International PLC,market_cap,below_min_market_cap:9980021
+HUW.L,HUW,Helios Underwriting plc,identity,excluded_sector:Financial Services
+HVO.L,HVO,hVIVO plc,market_cap,below_min_market_cap:47306044
+HVT.L,HVT,The Heavitree Brewery PLC,market_cap,below_min_market_cap:17823149
+HVTA.L,HVTA,The Heavitree Brewery PLC,market_cap,below_min_market_cap:14066589
+HWG.L,HWG,Harworth Group PLC,financial_data,ttm_ebitda_not_positive
+HWGA.L,HWGA,HARWORTH GROUP PLC,identity,quote_type:NONE
+IBAI.L,IBAI,Imaging Biometrics Ltd.,market_cap,below_min_market_cap:3518667
+IBST.L,IBST,Ibstock plc,expected_fcf,expected_fcf_not_positive
+ICFG.L,ICFG,ICFG Limited,identity,excluded_sector:Financial Services
+ICG.L,ICG,ICG plc,identity,excluded_sector:Financial Services
+IDHC.L,IDHC,Integrated Diagnostics Holdings plc,market_cap,fx_rate_unavailable:EGP
+IES.L,IES,Invinity Energy Systems plc,financial_data,ttm_ebitda_not_positive
+IFRX.L,IFRX,iFOREX Financial Trading Holdings Ltd.,identity,excluded_sector:Financial Services
+IGE.L,IGE,Image Scan Holdings Plc,market_cap,below_min_market_cap:5500729
+IGG.L,IGG,IG Group Holdings plc,identity,excluded_sector:Financial Services
+IGR.L,IGR,IG Design Group plc,expected_fcf,expected_fcf_not_positive
+IHC.L,IHC,Inspiration Healthcare Group plc,market_cap,below_min_market_cap:18891552
+IHP.L,IHP,IntegraFin Holdings plc,identity,excluded_sector:Financial Services
+IKA.L,IKA,Ilika plc,market_cap,below_min_market_cap:45145470
+IMC.L,IMC,IMC Exploration Group Public Limited Company,market_cap,below_min_market_cap:9362947
+IMM.L,IMM,ImmuPharma plc,market_cap,below_min_market_cap:19457607
+INAC.L,INAC,InvestAcc Group Limited,identity,excluded_sector:Financial Services
+ING.L,ING,Ingenta plc,market_cap,below_min_market_cap:9953840
+INSG.L,INSG,Insig AI PLC,market_cap,below_min_market_cap:14734852
+INVP.L,INVP,Investec Group,identity,excluded_sector:Financial Services
+IOM.L,IOM,iomart Group plc,market_cap,below_min_market_cap:15760177
+IPO.L,IPO,IP Group Plc,identity,excluded_sector:Financial Services
+IPX.L,IPX,Impax Asset Management Group Plc,identity,excluded_sector:Financial Services
+IQE.L,IQE,IQE plc,financial_data,ttm_ebitda_not_positive
+IRON.L,IRON,Ironveld Plc,market_cap,below_min_market_cap:2041736
+ITIM.L,ITIM,Itim Group Plc,market_cap,below_min_market_cap:7331910
+ITM.L,ITM,ITM Power Plc,financial_data,ttm_ebitda_not_positive
+ITRK.L,ITRK,Intertek Group plc,market_cap,market_cap_unavailable
+ITX.L,ITX,Itaconix plc,market_cap,below_min_market_cap:32348785
+IXI.L,IXI,IXICO plc,market_cap,below_min_market_cap:40458255
+JAN.L,JAN,Jangada Mines Plc,market_cap,below_min_market_cap:6119104
+JARB.L,JARB,Jardine Matheson Holdings Limited,financial_data,insufficient_annual_history:0
+JARJ.L,JARJ,JARDINE MATHESON HOLDINGS LD,identity,quote_type:NONE
+JEL.L,JEL,Jersey Electricity plc,expected_fcf,expected_fcf_not_positive
+JIM.L,JIM,Jarvis Securities plc,identity,excluded_sector:Financial Services
+JLP.L,JLP,Jubilee Metals Group PLC,financial_data,ttm_ebitda_not_positive
+JOG.L,JOG,Jersey Oil and Gas Plc,market_cap,below_min_market_cap:37485218
+JSE.L,JSE,Jadestone Energy plc,expected_fcf,expected_fcf_not_positive
+JUP.L,JUP,Jupiter Fund Management Plc,identity,excluded_sector:Financial Services
+KAV.L,KAV,Kavango Resources Plc,market_cap,below_min_market_cap:35462998
+KDNC.L,KDNC,Cadence Minerals Plc,market_cap,below_min_market_cap:24332590
+KDR.L,KDR,Karelian Diamond Resources Plc,market_cap,below_min_market_cap:1655517
+KEFI.L,KEFI,KEFI Gold and Copper Plc,financial_data,ttm_ebitda_not_positive
+KEN.L,KEN,Kendrick Resources PLC,market_cap,below_min_market_cap:19962553
+KLSO.L,KLSO,Kelso Group Holdings Plc,identity,excluded_sector:Financial Services
+KMK.L,KMK,Kromek Group plc,market_cap,below_min_market_cap:47155495
+KMR.L,KMR,Kenmare Resources plc,expected_fcf,expected_fcf_not_positive
+KNB.L,KNB,Kanabo Group Plc,market_cap,below_min_market_cap:1844983
+KOD.L,KOD,Kodal Minerals Plc,financial_data,ttm_ebitda_not_positive
+KP2.L,KP2,Kore Potash plc,financial_data,ttm_ebitda_not_positive
+KR1.L,KR1,KR1 Plc,identity,excluded_sector:Financial Services
+KRM.L,KRM,KRM22 Plc,identity,excluded_sector:Financial Services
+KRPZ.L,KRPZ,Kropz plc,market_cap,below_min_market_cap:9056400
+KRS.L,KRS,Keras Resources PLC,market_cap,below_min_market_cap:3762870
+KZG.L,KZG,Kazera Global plc,identity,excluded_sector:Financial Services
+LAND.L,LAND,Land Securities Group Plc,identity,excluded_industry:reit
+LDG.L,LDG,Logistics Development Group plc,financial_data,ttm_fcf_unavailable
+LEND.L,LEND,Sancus Lending Group Limited,identity,excluded_sector:Financial Services
+LEX.L,LEX,Lexington Gold Ltd,market_cap,below_min_market_cap:10215838
+LGEN.L,LGEN,Legal & General Group Plc,identity,excluded_sector:Financial Services
+LINV.L,LINV,LendInvest plc,identity,excluded_sector:Financial Services
+LIO.L,LIO,Liontrust Asset Management PLC,identity,excluded_sector:Financial Services
+LIT.L,LIT,Litigation Capital Management Limited,identity,excluded_sector:Financial Services
+LIV.L,LIV,Livermore Investments Group Limited,identity,excluded_sector:Financial Services
+LLOY.L,LLOY,Lloyds Banking Group plc,identity,excluded_sector:Financial Services
+LMP.L,LMP,LondonMetric Property Plc,identity,excluded_industry:reit
+LND.L,LND,Landore Resources Limited,market_cap,below_min_market_cap:7482174
+LORD.L,LORD,Lords Group Trading plc,market_cap,below_min_market_cap:10024038
+LPA.L,LPA,LPA Group Plc,market_cap,below_min_market_cap:14733524
+LRE.L,LRE,Lancashire Holdings Limited,identity,excluded_sector:Financial Services
+LRES.L,LRES,Lansdowne Resources Plc,market_cap,below_min_market_cap:1967449
+LSEG.L,LSEG,London Stock Exchange Group plc,identity,excluded_sector:Financial Services
+LST.L,LST,Light Science Technologies Holdings Plc,market_cap,below_min_market_cap:10526761
+LTHM.L,LTHM,James Latham plc,expected_fcf,expected_fcf_not_positive
+MAB1.L,MAB1,Mortgage Advice Bureau (Holdings) plc,identity,excluded_sector:Financial Services
+MAC.L,MAC,Marechale Capital Plc,identity,excluded_sector:Financial Services
+MAFL.L,MAFL,Mineral & Financial Investments Limited,identity,excluded_sector:Financial Services
+MAI.L,MAI,Maintel Holdings Plc,market_cap,below_min_market_cap:12871728
+MANO.L,MANO,Manolete Partners Plc,market_cap,below_min_market_cap:20531272
+MATD.L,MATD,Petro Matad Limited,market_cap,below_min_market_cap:19280662
+MBO.L,MBO,MobilityOne Limited,market_cap,below_min_market_cap:7235804
+MCG.L,MCG,Mobico Group Plc,other,nci_present_share_unknown
+MDH.L,MDH,Mendell Helium plc,market_cap,below_min_market_cap:12336095
+MDZ.L,MDZ,MediaZest plc,market_cap,below_min_market_cap:1931516
+MERC.L,MERC,Mercia Asset Management PLC,identity,excluded_sector:Financial Services
+MET.L,MET,Metir plc,market_cap,below_min_market_cap:3025191
+MET1.L,MET1,Metals One PLC,market_cap,below_min_market_cap:18583932
+MEX.L,MEX,Tortilla Mexican Grill plc,market_cap,below_min_market_cap:38128980
+MFAI.L,MFAI,Mindflair Plc,identity,excluded_sector:Financial Services
+MFX.L,MFX,Manx Financial Group PLC,identity,excluded_sector:Financial Services
+MILA.L,MILA,Mila Resources Plc,identity,excluded_sector:Financial Services
+MIND.L,MIND,Mind Gym plc,market_cap,market_cap_unavailable
+MIRI.L,MIRI,Mirriad Advertising PLC,market_cap,below_min_market_cap:531255
+MKA.L,MKA,Mkango Magnetic Materials Limited,financial_data,ttm_ebitda_not_positive
+MLHL.L,MLHL,Malibu Life Holdings Limited,identity,excluded_sector:Financial Services
+MLVN.L,MLVN,Malvern International Plc,market_cap,below_min_market_cap:3471899
+MNG.L,MNG,M&G plc,identity,excluded_sector:Financial Services
+MNO.L,MNO,Meridian Mining Plc,financial_data,ttm_ebitda_not_positive
+MNTL.L,MNTL,Mantle Resilience Plc,market_cap,below_min_market_cap:8783698
+MOH.L,MOH,MOH Nippon Plc,identity,excluded_sector:Financial Services
+MOTR.L,MOTR,Motorpoint Group Plc,expected_fcf,expected_fcf_not_positive
+MPAC.L,MPAC,Mpac Group plc,expected_fcf,expected_fcf_not_positive
+MPAL.L,MPAL,MedPal AI PLC,market_cap,below_min_market_cap:38683017
+MPL.L,MPL,Mercantile Ports & Logistics Limited,market_cap,below_min_market_cap:3580405
+MRK.L,MRK,Marks Electrical Group PLC,expected_fcf,expected_fcf_not_positive
+MSLH.L,MSLH,Marshalls plc,market_cap,market_cap_unavailable
+MTC.L,MTC,Mothercare plc,market_cap,below_min_market_cap:1242766
+MTLN.L,MTLN,Metlen Energy & Metals PLC,expected_fcf,expected_fcf_not_positive
+MTRO.L,MTRO,Metro Bank Holdings PLC,identity,excluded_sector:Financial Services
+MTVW.L,MTVW,Mountview Estates P.L.C.,financial_data,ttm_fcf_unavailable
+MUL.L,MUL,Mulberry Group plc,financial_data,ttm_ebitda_not_positive
+MYX.L,MYX,MYCELX Technologies Corporation,market_cap,below_min_market_cap:14531228
+N91.L,N91,Ninety One Group,identity,excluded_sector:Financial Services
+NAH.L,NAH,NAHL Group Plc,market_cap,below_min_market_cap:27647960
+NANO.L,NANO,Nanoco Group plc,market_cap,below_min_market_cap:6075937
+NAR.L,NAR,Northamber plc,market_cap,below_min_market_cap:8437124
+NARF.L,NARF,Narf Industries Plc,market_cap,below_min_market_cap:3631303
+NBB.L,NBB,Norman Broadbent plc,market_cap,below_min_market_cap:7619157
+NCYT.L,NCYT,Novacyt S.A.,market_cap,below_min_market_cap:32229891
+NEO.L,NEO,Neo Energy Metals Plc,market_cap,below_min_market_cap:18841552
+NEWS.L,NEWS,Pathos Communications PLC,market_cap,below_min_market_cap:33711070
+NEXS.L,NEXS,Nexus Infrastructure plc,market_cap,below_min_market_cap:9605233
+NFM.L,NFM,New Frontier Minerals Limited,market_cap,below_min_market_cap:5634599
+NFX.L,NFX,Nuformix plc,market_cap,below_min_market_cap:2537811
+NG.L,NG.,National Grid plc,expected_fcf,expected_fcf_not_positive
+NOG.L,NOG,Nostrum Oil & Gas PLC,market_cap,below_min_market_cap:160402
+NTBR.L,NTBR,Northern Bear PLC,market_cap,below_min_market_cap:22569237
+NTVO.L,NTVO,Nativo Resources plc,market_cap,below_min_market_cap:4311892
+NWG.L,NWG,NatWest Group plc,identity,excluded_sector:Financial Services
+NWT.L,NWT,Newmark Security plc,market_cap,below_min_market_cap:17689873
+NXQ.L,NXQ,Nexteq plc,market_cap,below_min_market_cap:24412097
+OBD.L,OBD,Oxford BioDynamics Plc,market_cap,below_min_market_cap:17862892
+OBI.L,OBI,Ondine Biomedical Inc.,financial_data,ttm_ebitda_not_positive
+OCDO.L,OCDO,Ocado Group plc,expected_fcf,expected_fcf_not_positive
+OMI.L,OMI,Orosur Mining Inc.,financial_data,ttm_ebitda_not_positive
+OMIP.L,OMIP,One Media iP Group Plc,market_cap,below_min_market_cap:16944633
+ONDO.L,ONDO,Ondo InsurTech Plc,market_cap,below_min_market_cap:18059603
+ONT.L,ONT,Oxford Nanopore Technologies plc,financial_data,ttm_ebitda_not_positive
+OPTI.L,OPTI,OptiBiotix Health Plc,market_cap,below_min_market_cap:6362010
+ORCA.L,ORCA,Orcadian Energy Plc,market_cap,below_min_market_cap:11967500
+ORCH.L,ORCH,Orchard Funding Group plc,identity,excluded_sector:Financial Services
+ORCP.L,ORCP,Oracle Power PLC,market_cap,below_min_market_cap:6931500
+ORNT.L,ORNT,Orient Telecoms Plc,market_cap,below_min_market_cap:648290
+ORR.L,ORR,Oriole Resources PLC,market_cap,below_min_market_cap:11745502
+OSB.L,OSB,OSB Group Plc,identity,excluded_sector:Financial Services
+OXB.L,OXB,Oxford Biomedica plc,financial_data,ttm_ebitda_not_positive
+PACS.L,PACS,PACSCo Limited,market_cap,below_min_market_cap:395811
+PAG.L,PAG,Paragon Banking Group PLC,identity,excluded_sector:Financial Services
+PALM.L,PALM,Panther Metals PLC,market_cap,below_min_market_cap:21302568
+PAM.L,PAM,Potter & Moore Plc,market_cap,below_min_market_cap:18658736
+PANR.L,PANR,Pantheon Resources Plc,financial_data,ttm_ebitda_not_positive
+PAT.L,PAT,Panthera Resources PLC,financial_data,ttm_ebitda_not_positive
+PBEE.L,PBEE,PensionBee Group plc,identity,excluded_sector:Financial Services
+PCA.L,PCA,Palace Capital Plc,identity,excluded_industry:reit
+PCH.L,PCH,Pacific Global Holdings Plc,identity,excluded_sector:Financial Services
+PCIP.L,PCIP,PCI-PAL PLC,financial_data,ttm_ebitda_not_positive
+PDL.L,PDL,Petra Diamonds Limited,market_cap,below_min_market_cap:10575859
+PEB.L,PEB,Pebble Beach Systems Group plc,market_cap,below_min_market_cap:45916365
+PEEL.L,PEEL,Peel Hunt Limited,identity,excluded_sector:Financial Services
+PEG.L,PEG,Petards Group plc,market_cap,below_min_market_cap:6690257
+PEN.L,PEN,Pennant International Group plc,market_cap,below_min_market_cap:19762171
+PET.L,PET,Petrel Resources Plc,market_cap,below_min_market_cap:2962028
+PGH.L,PGH,Personal Group Holdings Plc,identity,excluded_sector:Financial Services
+PHE.L,PHE,PowerHouse Energy Group Plc,market_cap,below_min_market_cap:11621108
+PHP.L,PHP,Primary Health Properties Plc,identity,excluded_industry:reit
+PHSC.L,PHSC,PHSC plc,market_cap,below_min_market_cap:833121
+PINE.L,PINE,Pinewood Technologies Group PLC,financial_data,ttm_ebitda_not_positive
+PIP.L,PIP,PipeHawk plc,market_cap,below_min_market_cap:541448
+PLAZ.L,PLAZ,Plaza Centers N.V.,market_cap,below_min_market_cap:1288881
+PLSR.L,PLSR,Pulsar Helium Inc.,financial_data,ttm_ebitda_not_positive
+PLUS.L,PLUS,Plus500 Ltd.,identity,excluded_sector:Financial Services
+PMG.L,PMG,The Parkmead Group plc,market_cap,below_min_market_cap:29043020
+PMI.L,PMI,Premier Miton Group plc,identity,excluded_sector:Financial Services
+PMP.L,PMP,Portmeirion Group PLC,market_cap,below_min_market_cap:29275424
+PNN.L,PNN,Pennon Group Plc,expected_fcf,expected_fcf_not_positive
+POLB.L,POLB,Poolbeg Pharma PLC,financial_data,ttm_ebitda_not_positive
+POLN.L,POLN,Pollen Street Group Limited,identity,excluded_sector:Financial Services
+POLR.L,POLR,Polar Capital Holdings Plc,identity,excluded_sector:Financial Services
+POS.L,POS,Plexus Holdings plc,market_cap,below_min_market_cap:5597702
+POW.L,POW,Power Metal Resources plc,market_cap,below_min_market_cap:14977879
+PPHC.L,PPHC,"Public Policy Holding Company, Inc.",financial_data,ttm_ebitda_not_positive
+PPP.L,PPP,Pennpetro Energy Plc,market_cap,below_min_market_cap:13905250
+PR1.L,PR1,Pri0r1ty Intelligence Group PLC,market_cap,below_min_market_cap:2499914
+PRD.L,PRD,Predator Oil & Gas Holdings Plc,market_cap,below_min_market_cap:11457375
+PRE.L,PRE,Pensana Plc,financial_data,ttm_ebitda_not_positive
+PREM.L,PREM,Premier African Minerals Limited,market_cap,below_min_market_cap:4039855
+PRM.L,PRM,Proteome Sciences plc,market_cap,below_min_market_cap:4206370
+PRO.L,PRO,ProService Building Services Marketplace Plc,market_cap,below_min_market_cap:28033542
+PRTC.L,PRTC,PureTech Health plc,financial_data,ttm_ebitda_not_positive
+PRU.L,PRU,Prudential plc,identity,excluded_sector:Financial Services
+PSN.L,PSN,Persimmon Plc,expected_fcf,expected_fcf_not_positive
+PULS.L,PULS,Pulsar Group plc,market_cap,below_min_market_cap:19338850
+PXC.L,PXC,Phoenix Copper Limited,market_cap,below_min_market_cap:3769445
+PXEN.L,PXEN,Prospex Energy Plc,market_cap,below_min_market_cap:20810591
+PXS.L,PXS,Provexis plc,market_cap,below_min_market_cap:18021686
+PYC.L,PYC,Physiomics Plc,market_cap,below_min_market_cap:2513959
+QBT.L,QBT,Quantum Blockchain Technologies Plc,identity,excluded_sector:Financial Services
+QDE.L,QDE,Quantum Data Energy PLC,market_cap,below_min_market_cap:5499180
+QED.L,QED,Quadrise Plc,market_cap,below_min_market_cap:47754105
+QHE.L,QHE,Quantum Helium Limited,market_cap,below_min_market_cap:5427614
+QLT.L,QLT,Quilter plc,identity,excluded_sector:Financial Services
+QUBE.L,QUBE,Quantum Base Holdings PLC,market_cap,below_min_market_cap:12032762
+RAT.L,RAT,Rathbones Group Plc,identity,excluded_sector:Financial Services
+RBD.L,RBD,Reabold Resources Plc,market_cap,below_min_market_cap:9494999
+RBN.L,RBN,Robinson plc,market_cap,below_min_market_cap:27152718
+RBW.L,RBW,Rainbow Rare Earths Limited,financial_data,ttm_ebitda_not_positive
+RCFX.L,RCFX,RC Fornax Plc,market_cap,below_min_market_cap:4789298
+RCGH.L,RCGH,RC365 Holding plc,market_cap,below_min_market_cap:11003708
+RDT.L,RDT,Rosslyn Data Technologies plc,market_cap,below_min_market_cap:1528705
+REAT.L,REAT,REACT Group PLC,market_cap,below_min_market_cap:12565166
+REC.L,REC,Record plc,identity,excluded_sector:Financial Services
+RENX.L,RENX,Renalytix Plc,market_cap,below_min_market_cap:45203801
+REVB.L,REVB,Revolution Beauty Group plc,market_cap,below_min_market_cap:47361605
+RGG.L,RGG,RentGuarantor Holdings PLC,financial_data,ttm_ebitda_not_positive
+RHR.L,RHR,Richmond Hill Resources Plc,market_cap,below_min_market_cap:8871115
+RIFT.L,RIFT,Rift Helium plc,market_cap,below_min_market_cap:10000735
+RKH.L,RKH,Rockhopper Exploration plc,financial_data,ttm_ebitda_not_positive
+RLE.L,RLE,Real Estate Investors Plc,identity,excluded_industry:reit
+RM.L,RM.,RM plc,expected_fcf,expected_fcf_not_positive
+RMR.L,RMR,Rome Resources Plc,market_cap,below_min_market_cap:14751544
+ROAD.L,ROAD,Roadside Real Estate plc,financial_data,ttm_ebitda_not_positive
+ROCK.L,ROCK,Rockfire Resources plc,market_cap,below_min_market_cap:17004337
+ROSE.L,ROSE,Rosebank Industries plc,identity,excluded_sector:Financial Services
+RPI.L,RPI,Raspberry Pi Holdings plc,expected_fcf,expected_fcf_not_positive
+RRR.L,RRR,Red Rock Resources Plc,market_cap,below_min_market_cap:1795734
+RTC.L,RTC,RTC Group plc,market_cap,below_min_market_cap:15046903
+RUA.L,RUA,RUA Life Sciences plc,market_cap,below_min_market_cap:17300207
+RVRB.L,RVRB,River Global Plc,identity,excluded_sector:Financial Services
+RVRG.L,RVRG,River Global Plc,identity,excluded_sector:Financial Services
+RWA.L,RWA,Robert Walters plc,financial_data,ttm_ebitda_not_positive
+SAFE.L,SAFE,Safestore Holdings Plc,identity,excluded_industry:reit
+SAL.L,SAL,SpaceandPeople plc,market_cap,below_min_market_cap:3924040
+SALT.L,SALT,MicroSalt plc,market_cap,below_min_market_cap:14268055
+SAR.L,SAR,Sareum Holdings plc,market_cap,below_min_market_cap:30798643
+SATS.L,SATS,SATSUMA TECHNOLOGY PLC,identity,symbol_unresolved
+SAV.L,SAV,Savannah Resources Plc,financial_data,ttm_ebitda_not_positive
+SBAR.L,SBAR,Sundae Bar AI PLC,market_cap,below_min_market_cap:21801496
+SBRE.L,SBRE,Sabre Insurance Group plc,identity,excluded_sector:Financial Services
+SBTX.L,SBTX,SkinBioTherapeutics plc,market_cap,below_min_market_cap:12601230
+SCGL.L,SCGL,Sealand Capital Galaxy Limited,market_cap,below_min_market_cap:40943748
+SCLP.L,SCLP,Scancell Holdings plc,financial_data,ttm_ebitda_not_positive
+SDLF.L,SDLF,Standard Life plc,identity,excluded_sector:Financial Services
+SDR.L,SDR,Schroders PLC,identity,excluded_sector:Financial Services
+SEA.L,SEA,Seascape Energy Asia plc,financial_data,ttm_ebitda_not_positive
+SEE.L,SEE,Seeing Machines Limited,financial_data,ttm_ebitda_not_positive
+SEED.L,SEED,Seed Innovations Limited,identity,excluded_sector:Financial Services
+SEEN.L,SEEN,SEEEN plc,market_cap,below_min_market_cap:11238451
+SEFA.L,SEFA,Shefa Gems Ltd,market_cap,market_cap_unavailable
+SEI.L,SEI,Sintana Energy Inc.,financial_data,ttm_fcf_unavailable
+SELK.L,SELK,Selkirk Group Plc,identity,excluded_sector:Financial Services
+SGRO.L,SGRO,SEGRO Plc,identity,excluded_industry:reit
+SHAW.L,SHAW,Shawbrook Group PLC,identity,excluded_sector:Financial Services
+SHC.L,SHC,Shaftesbury Capital PLC,identity,excluded_industry:reit
+SHOE.L,SHOE,Shoe Zone plc,market_cap,below_min_market_cap:42252871
+SHR.L,SHR,Shaires Holdings Ltd,identity,excluded_sector:Financial Services
+SIHL.L,SIHL,Symphony International Holdings Limited,identity,excluded_sector:Financial Services
+SKA.L,SKA,Shuka Minerals Plc,market_cap,below_min_market_cap:6485998
+SKL.L,SKL,Skillcast Group plc,market_cap,below_min_market_cap:48277638
+SMJ.L,SMJ,J. Smart & Co. (Contractors) PLC,financial_data,ttm_ebitda_not_positive
+SML.L,SML,Strategic Minerals Plc,financial_data,ttm_ebitda_not_positive
+SNDA.L,SNDA,Sunda Energy Plc,market_cap,below_min_market_cap:12547849
+SNT.L,SNT,Sabien Technology Group Plc,market_cap,below_min_market_cap:1234056
+SNX.L,SNX,Synectics plc,market_cap,below_min_market_cap:41897121
+SORT.L,SORT,Sorted Group Holdings Plc,market_cap,below_min_market_cap:891493
+SOS.L,SOS,Sosandar Plc,market_cap,below_min_market_cap:25354728
+SOU.L,SOU,Sound Energy plc,market_cap,below_min_market_cap:3267632
+SOUC.L,SOUC,Southern Energy Corp.,market_cap,below_min_market_cap:14246360
+SPEC.L,SPEC,INSPECS Group plc,expected_fcf,expected_fcf_not_positive
+SPSC.L,SPSC,Spectra Systems Corporation,market_cap,below_min_market_cap:1067358
+SRES.L,SRES,Sunrise Resources plc,market_cap,below_min_market_cap:2089030
+SRVL.L,SRVL,Serval Resources Plc,market_cap,below_min_market_cap:15687873
+SSE.L,SSE,SSE plc,expected_fcf,expected_fcf_not_positive
+SSTY.L,SSTY,Safestay plc,market_cap,below_min_market_cap:5051635
+STAN.L,STAN,Standard Chartered PLC,identity,excluded_sector:Financial Services
+STAR.L,STAR,Star Energy Group Plc,market_cap,below_min_market_cap:43198643
+STB.L,STB,Secure Trust Bank PLC,identity,excluded_sector:Financial Services
+STG.L,STG,Strip Tinning Holdings plc,market_cap,below_min_market_cap:5316811
+STJ.L,STJ,St. James's Place plc,identity,excluded_sector:Financial Services
+STVG.L,STVG,STV Group plc,financial_data,ttm_ebitda_not_positive
+STX.L,STX,Shield Therapeutics plc,market_cap,below_min_market_cap:43176707
+SUN.L,SUN,Surgical Innovations Group plc,market_cap,below_min_market_cap:7861558
+SUS.L,SUS,S&U plc,identity,excluded_sector:Financial Services
+SVML.L,SVML,Sovereign Metals Limited,financial_data,insufficient_annual_history:0
+SVNS.L,SVNS,Solvonis Therapeutics plc,market_cap,below_min_market_cap:7501287
+SVT.L,SVT,Severn Trent PLC,expected_fcf,expected_fcf_not_positive
+SWC.L,SWC,The Smarter Web Company Plc,expected_fcf,forward_growth_unavailable
+SWG.L,SWG,Shearwater Group plc,market_cap,below_min_market_cap:22926486
+SWT.L,SWT,Switch Metals Plc,market_cap,below_min_market_cap:6215467
+SYM.L,SYM,Symphony Environmental Technologies plc,market_cap,below_min_market_cap:19154046
+SYME.L,SYME,Supply@ME Capital plc,market_cap,below_min_market_cap:2418190
+SYN.L,SYN,Synergia Energy Ltd,market_cap,below_min_market_cap:1413299
+SYS.L,SYS,SysGroup plc,market_cap,below_min_market_cap:33652472
+SYSA.L,SYSA,SYSTEM1 GROUP PLC,identity,quote_type:NONE
+SYSB.L,SYSB,SYSTEM1 GROUP PLC,identity,quote_type:NONE
+TAM.L,TAM,Tatton Asset Management plc,identity,excluded_sector:Financial Services
+TAN.L,TAN,Tanfield Group PLC,identity,excluded_sector:Financial Services
+TAND.L,TAND,Tan Delta Systems plc,market_cap,below_min_market_cap:18038692
+TAP.L,TAP,Tap Global Group Plc,market_cap,below_min_market_cap:7240842
+TAPH.L,TAPH,Tapir Holdings Ltd.,identity,excluded_sector:Financial Services
+TAR.L,TAR,Talon Resources plc,identity,excluded_sector:Financial Services
+TBCG.L,TBCG,TBC Bank Group PLC,identity,excluded_sector:Financial Services
+TBLD.L,TBLD,"tinyBuild, Inc.",market_cap,below_min_market_cap:47167699
+TBTG.L,TBTG,The Beauty Tech Group plc,financial_data,insufficient_annual_history:2
+TCAP.L,TCAP,TP ICAP Group PLC,identity,excluded_sector:Financial Services
+TCF.L,TCF,Theracryf Plc,market_cap,below_min_market_cap:5491092
+TEAM.L,TEAM,TEAM plc,identity,excluded_sector:Financial Services
+TEK.L,TEK,Tekcapital plc,identity,excluded_sector:Financial Services
+TERA.L,TERA,NeoTerra Group Plc,market_cap,below_min_market_cap:8343911
+TERN.L,TERN,Tern Plc,identity,excluded_sector:Financial Services
+TGP.L,TGP,Tekmar Group plc,market_cap,below_min_market_cap:21297683
+TGR.L,TGR,Total Graphite plc,market_cap,below_min_market_cap:7343495
+THAL.L,THAL,Thalassa Holdings Limited,market_cap,below_min_market_cap:5182949
+THAT.L,THAT,Thalia Therapeutics Plc,market_cap,below_min_market_cap:12087407
+THR.L,THR,Thor Energy Plc,market_cap,below_min_market_cap:5676178
+THRU.L,THRU,Thruvision Group plc,market_cap,below_min_market_cap:7269905
+THS.L,THS,Tharisa plc,expected_fcf,expected_fcf_not_positive
+TIA.L,TIA,Tialis Essential IT PLC,market_cap,below_min_market_cap:15782614
+TIDE.L,TIDE,Crimson Tide plc,market_cap,below_min_market_cap:8524832
+TIME.L,TIME,Time Finance plc,identity,excluded_sector:Financial Services
+TIN.L,TIN,Cornish Metals plc,financial_data,ttm_ebitda_not_positive
+TLM.L,TLM,Talisman Metals PLC,market_cap,below_min_market_cap:5781407
+TMG.L,TMG,The Mission Group plc,market_cap,below_min_market_cap:32303606
+TMI.L,TMI,Taylor Maritime Limited,financial_data,ttm_ebitda_not_positive
+TMIP.L,TMIP,Taylor Maritime Limited,market_cap,below_min_market_cap:22755335
+TMO.L,TMO,Time Out Group plc,market_cap,below_min_market_cap:42353198
+TND.L,TND,Tandem Group plc,market_cap,below_min_market_cap:11804343
+TNE.L,TNE,Technologies New Energy plc,identity,excluded_sector:Financial Services
+TOM.L,TOM,TomCo Energy Plc,market_cap,below_min_market_cap:2123936
+TON.L,TON,Titon Holdings Plc,market_cap,below_min_market_cap:16408013
+TOO.L,TOO,Tooru Ord,market_cap,below_min_market_cap:2698128
+TOWN.L,TOWN,Town Centre Securities Plc,identity,excluded_industry:reit
+TRAC.L,TRAC,t42 IoT Tracking Solutions PLC,market_cap,below_min_market_cap:1327931
+TRAF.L,TRAF,Trafalgar Minerals Plc,market_cap,below_min_market_cap:6115344
+TRLS.L,TRLS,TRELLUS HEALTH PLC,identity,symbol_unresolved
+TRP.L,TRP,Tower Resources plc,market_cap,below_min_market_cap:8034016
+TRT.L,TRT,Transense Technologies plc,market_cap,below_min_market_cap:9965564
+TRU.L,TRU,TruFin plc,identity,excluded_sector:Financial Services
+TRUE.L,TRUE,Truetide plc,identity,excluded_sector:Financial Services
+TST.L,TST,Touchstar plc,market_cap,below_min_market_cap:7516866
+TTG.L,TTG,TT Electronics plc,financial_data,ttm_ebitda_not_positive
+TUN.L,TUN,Tungsten West PLC,financial_data,ttm_ebitda_not_positive
+TUNE.L,TUNE,Focusrite plc,expected_fcf,expected_fcf_not_positive
+TXP.L,TXP,Touchstone Exploration Inc.,market_cap,below_min_market_cap:40609166
+TYM.L,TYM,Tertiary Minerals plc,market_cap,below_min_market_cap:6891611
+UFO.L,UFO,Alien Metals Limited,market_cap,below_min_market_cap:6892605
+UJO.L,UJO,Union Jack Oil plc,market_cap,below_min_market_cap:2565463
+UKEN.L,UKEN,UK Energy Group PLC,market_cap,below_min_market_cap:1977535
+UKR.L,UKR,Ukrproduct Group Limited,market_cap,below_min_market_cap:2571963
+UMR.L,UMR,Unicorn Mineral Resources Public Limited Company,market_cap,below_min_market_cap:3575592
+UOG.L,UOG,United Oil & Gas Plc,market_cap,below_min_market_cap:11270433
+UPL.L,UPL,Upland Resources Limited,financial_data,ttm_ebitda_not_positive
+URU.L,URU,URU Metals Limited,market_cap,below_min_market_cap:5240128
+UTG.L,UTG,Unite Group PLC,identity,excluded_industry:reit
+UU.L,UU.,United Utilities Group PLC,expected_fcf,expected_fcf_not_positive
+VAL.L,VAL,ValiRx plc,market_cap,below_min_market_cap:2311031
+VANQ.L,VANQ,Vanquis Banking Group plc,identity,excluded_sector:Financial Services
+VAST.L,VAST,Vast Resources PLC,financial_data,ttm_ebitda_not_positive
+VCP.L,VCP,Victoria PLC,market_cap,below_min_market_cap:46552591
+VEL.L,VEL,Velocity Composites plc,market_cap,below_min_market_cap:7442735
+VID.L,VID,Videndum Plc,financial_data,ttm_ebitda_not_positive
+VINO.L,VINO,Virgin Wines UK PLC,market_cap,below_min_market_cap:15113260
+VNET.L,VNET,Vianet Group plc,market_cap,below_min_market_cap:27641617
+VOX.L,VOX,Vox Valor Capital Limited,identity,excluded_sector:Financial Services
+VRCI.L,VRCI,Verici Dx plc,market_cap,below_min_market_cap:14684968
+VSVS.L,VSVS,Vesuvius plc,market_cap,market_cap_unavailable
+VUL.L,VUL,VULCAN TWO GROUP PLC,identity,symbol_unresolved
+WGP.L,WGP,WORLDLINK GROUP PLC,identity,symbol_unresolved
+WINK.L,WINK,M Winkworth PLC,market_cap,below_min_market_cap:30545530
+WJG.L,WJG,Watkin Jones Plc,market_cap,below_min_market_cap:46570966
+WKP.L,WKP,Workspace Group Plc,identity,excluded_industry:reit
+WKS.L,WKS,Winking Studios Limited,financial_data,ttm_ebitda_not_positive
+WNX.L,WNX,Wellnex Life Limited,market_cap,below_min_market_cap:4024115
+WPHO.L,WPHO,Windar Photonics PLC,market_cap,below_min_market_cap:6831985
+WRN.L,WRN,WORTHINGTON GROUP PLC,identity,symbol_unresolved
+WSBN.L,WSBN,Wishbone Gold Plc,market_cap,below_min_market_cap:11357153
+WSP.L,WSP,Wynnstay Properties Plc,market_cap,below_min_market_cap:32691139
+WTE.L,WTE,Westmount Energy Limited,market_cap,below_min_market_cap:4389194
+XAR.L,XAR,Xaar plc,expected_fcf,expected_fcf_not_positive
+XPF.L,XPF,XP Factory Plc,market_cap,below_min_market_cap:34163112
+XSG.L,XSG,Xeros Technology Group plc,market_cap,below_min_market_cap:12850918
+XTR.L,XTR,Xtract Resources Plc,market_cap,below_min_market_cap:11796416
+YCA.L,YCA,Yellow Cake plc,financial_data,ttm_fcf_unavailable
+ZAM.L,ZAM,Zambeef Products PLC,market_cap,below_min_market_cap:37117526
+ZED.L,ZED,Zenova Group Plc,market_cap,below_min_market_cap:987379
+ZEG.L,ZEG,Zegona Communications plc,expected_fcf,forward_growth_unavailable
+ZEN.L,ZEN,Zenith Energy Ltd.,financial_data,ttm_ebitda_not_positive
+ZIG.L,ZIG,Zigup Plc,expected_fcf,expected_fcf_not_positive
+ZIN.L,ZIN,Zinc Media Group plc,market_cap,below_min_market_cap:14097399
+ZIOC.L,ZIOC,Zanaga Iron Ore Company Limited,market_cap,below_min_market_cap:27628410
+ZOO.L,ZOO,ZOO Digital Group plc,market_cap,below_min_market_cap:17219958
+ZOYO.L,ZOYO,Zoyo Limited,financial_data,ttm_fcf_unavailable
+ZPHR.L,ZPHR,Zephyr Energy plc,expected_fcf,expected_fcf_not_positive

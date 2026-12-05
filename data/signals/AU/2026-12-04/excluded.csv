@@ -1,0 +1,1427 @@
+yahoo_symbol,exchange_symbol,name,stage,reasons
+10X.AX,10X,Exultant Mining Limited,market_cap,below_min_market_cap:2364594
+14D.AX,14D,1414 Degrees Limited,market_cap,below_min_market_cap:12057586
+1AD.AX,1AD,AdAlta Limited,market_cap,below_min_market_cap:4230992
+1AE.AX,1AE,Aurora Energy Metals Limited,market_cap,below_min_market_cap:3184089
+1AI.AX,1AI,Algorae Pharmaceuticals Limited,market_cap,below_min_market_cap:13353338
+1CG.AX,1CG,One Click Group Limited,market_cap,market_cap_unavailable
+1MC.AX,1MC,Morella Corporation Limited,market_cap,below_min_market_cap:5818744
+1TT.AX,1TT,Thrive Tribe Technologies Limited,market_cap,below_min_market_cap:252603
+29M.AX,29M,29Metals Limited,expected_fcf,expected_fcf_not_positive
+3DA.AX,3DA,Amaero Inc.,financial_data,ttm_ebitda_not_positive
+3DP.AX,3DP,Pointerra Limited,market_cap,below_min_market_cap:14770383
+49M.AX,49M,49 Metals Limited,market_cap,below_min_market_cap:4603606
+4DS.AX,4DS,4DS Memory Limited,market_cap,below_min_market_cap:9142735
+4DX.AX,4DX,4DMedical Limited,financial_data,ttm_ebitda_not_positive
+5GG.AX,5GG,Pentanet Limited,market_cap,below_min_market_cap:3708661
+5GN.AX,5GN,5G Networks Limited,market_cap,below_min_market_cap:14784336
+6KA.AX,6KA,"6K Additive, Inc.",financial_data,ttm_ebitda_not_positive
+88E.AX,88E,88 Energy Limited,market_cap,below_min_market_cap:14901345
+8CO.AX,8CO,8common Limited,market_cap,below_min_market_cap:3837241
+8IH.AX,8IH,8I Holdings Limited,market_cap,below_min_market_cap:2751535
+A11.AX,A11,Atlantic Lithium Limited,financial_data,ttm_ebitda_not_positive
+A1M.AX,A1M,AIC Mines Limited,expected_fcf,expected_fcf_not_positive
+A3D.AX,A3D,Aurora Labs Limited,market_cap,below_min_market_cap:23597640
+A4N.AX,A4N,Alpha HPA Limited,financial_data,ttm_ebitda_not_positive
+A8G.AX,A8G,Australasian Metals Limited,market_cap,below_min_market_cap:8041075
+AA2.AX,AA2,Ariana Resources plc,market_cap,below_min_market_cap:44303436
+AAC.AX,AAC,Australian Agricultural Company Limited,financial_data,ttm_ebitda_not_positive
+AAJ.AX,AAJ,Aruma Resources Limited,market_cap,below_min_market_cap:3060525
+AAL.AX,AAL,Alfabs Australia Limited,market_cap,below_min_market_cap:47254026
+AAM.AX,AAM,AuMEGA Metals Ltd,market_cap,below_min_market_cap:24928209
+AAP.AX,AAP,Australian Agricultural Projects Ltd,market_cap,below_min_market_cap:14322721
+AAR.AX,AAR,Astral Resources NL,financial_data,insufficient_annual_history:0
+AAU.AX,AAU,Antilles Gold Limited,market_cap,below_min_market_cap:12436776
+ABE.AX,ABE,Australian Bond Exchange Holdings Limited,identity,excluded_sector:Financial Services
+ABG.AX,ABG,Abacus Group,identity,excluded_industry:reit
+ABR.AX,ABR,Albright Metals Ltd,market_cap,below_min_market_cap:3069920
+ABV.AX,ABV,Advanced Braking Technology Limited,market_cap,below_min_market_cap:36693873
+ABX.AX,ABX,ABx Group Limited,market_cap,below_min_market_cap:6031332
+ABY.AX,ABY,Adore Beauty Group Limited,market_cap,below_min_market_cap:9591332
+ACE.AX,ACE,Acusensus Limited,expected_fcf,expected_fcf_not_positive
+ACF.AX,ACF,Acrow Limited,expected_fcf,expected_fcf_not_positive
+ACM.AX,ACM,Australian Critical Minerals Limited,market_cap,below_min_market_cap:1679191
+ACP.AX,ACP,Audalia Resources Limited,market_cap,below_min_market_cap:12708770
+ACR.AX,ACR,Acrux Limited,market_cap,below_min_market_cap:4041672
+ACS.AX,ACS,Accent Resources NL,financial_data,insufficient_annual_history:0
+ACU.AX,ACU,Acumentis Group Limited,market_cap,below_min_market_cap:12921525
+ACW.AX,ACW,Actinogen Medical Limited,market_cap,below_min_market_cap:28034413
+AD1.AX,AD1,AdNeo Limited,market_cap,below_min_market_cap:3290342
+AD8.AX,AD8,Audinate Group Limited,financial_data,ttm_ebitda_not_positive
+ADA.AX,ADA,Adaven Limited,market_cap,below_min_market_cap:16731247
+ADC.AX,ADC,ACDC Metals Limited,market_cap,below_min_market_cap:3165022
+ADD.AX,ADD,Adavale Resources Limited,market_cap,below_min_market_cap:10269261
+ADN.AX,ADN,Andromeda Metals Limited,market_cap,below_min_market_cap:16931869
+ADO.AX,ADO,AnteoTech Limited,market_cap,below_min_market_cap:32278517
+ADR.AX,ADR,Adherium Limited,market_cap,below_min_market_cap:2168901
+ADS.AX,ADS,Adslot Limited,market_cap,below_min_market_cap:3969654
+ADX.AX,ADX,ADX Energy Ltd,market_cap,below_min_market_cap:8904762
+ADY.AX,ADY,Admiralty Resources NL,market_cap,below_min_market_cap:10390462
+AEE.AX,AEE,Aura Energy Limited,market_cap,below_min_market_cap:47575316
+AEF.AX,AEF,Australian Ethical Investment Limited,identity,excluded_sector:Financial Services
+AEG.AX,AEG,Aland Equity Group Limited,identity,excluded_sector:Financial Services
+AEI.AX,AEI,Aeris Environmental Ltd,market_cap,below_min_market_cap:8379144
+AEM.AX,AEM,Advanced Engineered Materials Ltd,financial_data,insufficient_annual_history:2
+AEU.AX,AEU,Atomic Eagle Limited,financial_data,insufficient_annual_history:1
+AEV.AX,AEV,Avenira Limited,market_cap,below_min_market_cap:44702398
+AFA.AX,AFA,ASF Group Limited,identity,excluded_sector:Financial Services
+AFG.AX,AFG,Australian Finance Group Limited,identity,excluded_sector:Financial Services
+AFL.AX,AFL,AF Legal Group Limited,market_cap,below_min_market_cap:7328944
+AFP.AX,AFP,AFT Pharmaceuticals Limited,expected_fcf,expected_fcf_not_positive
+AGC.AX,AGC,Australian Gold and Copper Limited,market_cap,below_min_market_cap:22926454
+AGD.AX,AGD,Austral Gold Limited,market_cap,below_min_market_cap:43120496
+AGE.AX,AGE,Alligator Energy Limited,financial_data,insufficient_annual_history:0
+AGI.AX,AGI,Ainsworth Game Technology Limited,expected_fcf,expected_fcf_not_positive
+AGL.AX,AGL,AGL Energy Limited,expected_fcf,expected_fcf_not_positive
+AGN.AX,AGN,Argenica Therapeutics Limited,market_cap,below_min_market_cap:6937204
+AGR.AX,AGR,Aguia Resources Limited,market_cap,below_min_market_cap:9483749
+AGT.AX,AGT,Arbitr Group Limited,market_cap,below_min_market_cap:4661040
+AGY.AX,AGY,Argosy Minerals Limited,market_cap,below_min_market_cap:25932031
+AHE.AX,AHE,Adheris Health Limited,market_cap,below_min_market_cap:5462167
+AHF.AX,AHF,Australian Dairy Nutritionals Limited,market_cap,below_min_market_cap:8945725
+AHK.AX,AHK,Ark Mines Limited,market_cap,below_min_market_cap:13815923
+AHN.AX,AHN,Athena Resources Limited,market_cap,below_min_market_cap:5171497
+AI1.AX,AI1,Adisyn Ltd,financial_data,ttm_ebitda_not_positive
+AIA.AX,AIA,Auckland International Airport Limited,expected_fcf,expected_fcf_not_positive
+AIM.AX,AIM,Ai-Media Technologies Limited,market_cap,below_min_market_cap:31243786
+AIV.AX,AIV,ActivEX Limited,market_cap,below_min_market_cap:4116378
+AIZ.AX,AIZ,Air New Zealand Limited,expected_fcf,expected_fcf_not_positive
+AJL.AX,AJL,AJ Lucas Group Limited,market_cap,below_min_market_cap:7248313
+AJX.AX,AJX,Alexium International Group Limited,market_cap,below_min_market_cap:12577500
+AKA.AX,AKA,Aureka Limited,market_cap,below_min_market_cap:25672108
+AKG.AX,AKG,Academies Australasia Group Limited,market_cap,below_min_market_cap:6723628
+AKM.AX,AKM,Aspire Mining Limited,financial_data,insufficient_annual_history:0
+AKN.AX,AKN,AuKing Mining Limited,market_cap,below_min_market_cap:11313193
+AKO.AX,AKO,AKORA Resources Limited,market_cap,below_min_market_cap:11310723
+AL3.AX,AL3,AML3D Limited,market_cap,below_min_market_cap:41468559
+ALA.AX,ALA,Arovella Therapeutics Limited,market_cap,below_min_market_cap:38214494
+ALB.AX,ALB,Albion Resources Limited,market_cap,below_min_market_cap:5011656
+ALK.AX,ALK,Alkane Resources Ltd,market_cap,market_cap_unavailable
+ALM.AX,ALM,Alma Metals Limited,market_cap,below_min_market_cap:10411610
+ALR.AX,ALR,Altair Minerals Limited,financial_data,insufficient_annual_history:0
+ALU.AX,ALU,Alurion Resources Limited,financial_data,insufficient_annual_history:0
+ALV.AX,ALV,Alvo Minerals Limited,market_cap,below_min_market_cap:18955551
+ALY.AX,ALY,Alchemy Resources Limited,market_cap,below_min_market_cap:4694717
+AM3.AX,AM3,Amara Minerals Limited,market_cap,below_min_market_cap:6152385
+AM5.AX,AM5,Antares Metals Limited,market_cap,below_min_market_cap:2766737
+AM7.AX,AM7,Arcadia Minerals Limited,market_cap,below_min_market_cap:6974891
+AMD.AX,AMD,Arrow Minerals Limited,market_cap,below_min_market_cap:26804236
+AMK.AX,AMK,Almasar Minerals Limited,market_cap,below_min_market_cap:15114594
+AMN.AX,AMN,Agrimin Limited,market_cap,below_min_market_cap:7960888
+AMO.AX,AMO,Ambertech Limited,market_cap,below_min_market_cap:4335439
+AMP.AX,AMP,AMP Limited,identity,excluded_sector:Financial Services
+AMS.AX,AMS,Atomos Limited,market_cap,below_min_market_cap:6865223
+AMU.AX,AMU,American Uranium Limited,market_cap,below_min_market_cap:3946484
+AMX.AX,AMX,Aerometrex Limited,market_cap,below_min_market_cap:27213467
+AN1.AX,AN1,Anagenics Limited,market_cap,below_min_market_cap:4581460
+ANO.AX,ANO,Advance ZincTek Limited,market_cap,below_min_market_cap:24968348
+ANR.AX,ANR,Anatara Lifesciences Ltd,market_cap,below_min_market_cap:1458227
+ANT.AX,ANT,Antimony Resources Limited,market_cap,below_min_market_cap:7487880
+ANX.AX,ANX,Anax Metals Limited,market_cap,below_min_market_cap:28707608
+ANZ.AX,ANZ,ANZ Group Holdings Limited,identity,excluded_sector:Financial Services
+AOA.AX,AOA,Ausmon Resources Limited,market_cap,below_min_market_cap:939484
+AOK.AX,AOK,Australian Oil Company Limited,market_cap,below_min_market_cap:3202133
+AON.AX,AON,Apollo Minerals Limited,market_cap,below_min_market_cap:31532010
+APC.AX,APC,APC Minerals Limited,market_cap,below_min_market_cap:4351378
+APL.AX,APL,Associate Global Partners Limited,identity,excluded_sector:Financial Services
+APX.AX,APX,Appen Limited,financial_data,ttm_ebitda_not_positive
+AQ1.AX,AQ1,AQYR Ltd,market_cap,below_min_market_cap:4668752
+AQC.AX,AQC,Australian Pacific Coal Limited,market_cap,below_min_market_cap:2767917
+AQD.AX,AQD,AusQuest Limited,market_cap,below_min_market_cap:28280588
+AQN.AX,AQN,Aquirian Limited,market_cap,below_min_market_cap:27470972
+AQX.AX,AQX,Alice Queen Limited,market_cap,below_min_market_cap:6113238
+AQZ.AX,AQZ,Alliance Aviation Services Limited,expected_fcf,expected_fcf_not_positive
+AR1.AX,AR1,Austral Resources Australia Ltd,expected_fcf,expected_fcf_not_positive
+AR3.AX,AR3,Australian Rare Earths Limited,market_cap,below_min_market_cap:13874211
+AR9.AX,AR9,archTIS Limited,market_cap,below_min_market_cap:25945308
+ARA.AX,ARA,Ariadne Australia Limited,identity,excluded_sector:Financial Services
+ARC.AX,ARC,ARC Funds Limited,identity,excluded_sector:Financial Services
+ARD.AX,ARD,Argent Minerals Limited,market_cap,below_min_market_cap:16615041
+ARI.AX,ARI,Arika Resources Limited,market_cap,below_min_market_cap:27027174
+ARL.AX,ARL,Ardea Resources Limited,market_cap,below_min_market_cap:47027845
+ARN.AX,ARN,Aldoro Resources Limited,market_cap,below_min_market_cap:46152561
+ARO.AX,ARO,Altoro Metals Limited,market_cap,below_min_market_cap:4968664
+ARR.AX,ARR,American Rare Earths Limited,financial_data,insufficient_annual_history:0
+ART.AX,ART,Airtasker Limited,financial_data,ttm_ebitda_not_positive
+ARU.AX,ARU,Arafura Rare Earths Limited,financial_data,insufficient_annual_history:0
+ARV.AX,ARV,Artemis Resources Limited,market_cap,below_min_market_cap:15284681
+AS1.AX,AS1,Asara Resources Limited,financial_data,insufficient_annual_history:0
+ASB.AX,ASB,Austal Limited,financial_data,ttm_ebitda_not_positive
+ASH.AX,ASH,Ashley Services Group Limited,market_cap,below_min_market_cap:20548563
+ASL.AX,ASL,Andean Silver Limited,financial_data,insufficient_annual_history:0
+ASN.AX,ASN,Anson Resources Limited,market_cap,below_min_market_cap:35287498
+ASP.AX,ASP,Aspermont Limited,market_cap,below_min_market_cap:9291375
+ASQ.AX,ASQ,Australian Silica Quartz Group Ltd.,market_cap,below_min_market_cap:3590414
+ASV.AX,ASV,Asset Vision Co Limited,market_cap,below_min_market_cap:23807532
+ASX.AX,ASX,ASX Limited,identity,excluded_sector:Financial Services
+AT1.AX,AT1,Atomo Diagnostics Limited,market_cap,market_cap_unavailable
+AT4.AX,AT4,American Tungsten and Antimony Ltd,financial_data,insufficient_annual_history:0
+ATC.AX,ATC,Altech Batteries Limited,market_cap,below_min_market_cap:1757808
+ATH.AX,ATH,Alterity Therapeutics Limited,market_cap,below_min_market_cap:33948688
+ATM.AX,ATM,PT Antam (Persero) Tbk,market_cap,fx_rate_unavailable:IDR
+ATP.AX,ATP,Atlas Pearls Limited,market_cap,below_min_market_cap:20529522
+ATR.AX,ATR,Astron Limited,financial_data,ttm_ebitda_not_positive
+ATS.AX,ATS,Australis Oil & Gas Limited,market_cap,below_min_market_cap:28542524
+ATT.AX,ATT,Altitude Minerals Ltd,market_cap,below_min_market_cap:1959791
+ATV.AX,ATV,ActivePort Group Ltd,market_cap,below_min_market_cap:6996293
+ATX.AX,ATX,Amplia Therapeutics Limited,market_cap,below_min_market_cap:24678462
+AU1.AX,AU1,The Agency Group Australia Limited,market_cap,below_min_market_cap:6368988
+AUA.AX,AUA,Audeara Limited,market_cap,below_min_market_cap:2162655
+AUB.AX,AUB,AUB Group Limited,identity,excluded_sector:Financial Services
+AUC.AX,AUC,Ausgold Limited,financial_data,insufficient_annual_history:0
+AUE.AX,AUE,Aurum Resources Limited,financial_data,insufficient_annual_history:0
+AUG.AX,AUG,Augustus Minerals Ltd,market_cap,below_min_market_cap:5134961
+AUQ.AX,AUQ,Alara Resources Limited,market_cap,below_min_market_cap:30411947
+AUR.AX,AUR,Auris Minerals Limited,market_cap,below_min_market_cap:8473564
+AUV.AX,AUV,Auravelle Metals Limited,market_cap,below_min_market_cap:2433827
+AUZ.AX,AUZ,Australian Mines Limited,market_cap,below_min_market_cap:45546850
+AV1.AX,AV1,Adveritas Limited,market_cap,below_min_market_cap:31337548
+AVA.AX,AVA,AVA Risk Group Limited,market_cap,below_min_market_cap:8052003
+AVD.AX,AVD,AVADA Group Limited,market_cap,below_min_market_cap:3859665
+AVE.AX,AVE,Avecho Biotechnology Limited,market_cap,below_min_market_cap:27990638
+AVG.AX,AVG,Australian Vintage Ltd,market_cap,below_min_market_cap:16056544
+AVH.AX,AVH,"AVITA Medical, Inc.",financial_data,ttm_ebitda_not_positive
+AVL.AX,AVL,Australian Vanadium Limited,market_cap,below_min_market_cap:45250122
+AVM.AX,AVM,Advance Metals Limited,market_cap,below_min_market_cap:11854338
+AVR.AX,AVR,Anteris Technologies Global Corp.,financial_data,ttm_ebitda_not_positive
+AVW.AX,AVW,Avira Resources Limited,market_cap,below_min_market_cap:1893440
+AW1.AX,AW1,American West Metals Limited,market_cap,below_min_market_cap:16195943
+AWJ.AX,AWJ,Auric Mining Limited,market_cap,below_min_market_cap:30329666
+AXE.AX,AXE,Archer Materials Limited,market_cap,below_min_market_cap:37447811
+AXI.AX,AXI,Axtec Limited,market_cap,below_min_market_cap:3401547
+AXL.AX,AXL,Axel REE Limited,market_cap,below_min_market_cap:7184654
+AXM.AX,AXM,Altrica Advanced Materials Limited,market_cap,below_min_market_cap:8871878
+AXN.AX,AXN,Alliance Nickel Limited,market_cap,below_min_market_cap:14761517
+AXP.AX,AXP,AXP Energy Limited,market_cap,below_min_market_cap:1100612
+AXQ.AX,AXQ,"Aura Consolidated Group, Inc.",financial_data,insufficient_annual_history:2
+AXR.AX,AXR,Axiant Resources Limited,market_cap,below_min_market_cap:5729716
+AYA.AX,AYA,Artrya Limited,financial_data,insufficient_annual_history:2
+AYM.AX,AYM,Australia United Mining Limited,market_cap,below_min_market_cap:2426999
+AYT.AX,AYT,Austin Metals Limited,market_cap,below_min_market_cap:2887501
+AZ9.AX,AZ9,Azzuro Resources PLC,market_cap,below_min_market_cap:10796053
+AZI.AX,AZI,Altamin Limited,market_cap,below_min_market_cap:13129887
+AZY.AX,AZY,Antipa Minerals Limited,financial_data,insufficient_annual_history:0
+B4P.AX,B4P,Beforepay Group Limited,market_cap,below_min_market_cap:38593206
+BAK.AX,BAK,Barkly Rare Earths Limited,market_cap,below_min_market_cap:8026541
+BAS.AX,BAS,Bass Oil Limited,market_cap,below_min_market_cap:12088736
+BB1.AX,BB1,BlinkLab Limited,financial_data,insufficient_annual_history:0
+BBC.AX,BBC,BNK Banking Corporation Limited,identity,excluded_sector:Financial Services
+BBT.AX,BBT,Betr Entertainment Limited,financial_data,ttm_ebitda_not_positive
+BC8.AX,BC8,Black Cat Syndicate Limited,expected_fcf,expected_fcf_not_positive
+BCA.AX,BCA,Black Canyon Limited,market_cap,below_min_market_cap:27667366
+BCC.AX,BCC,Beam Communications Holdings Limited,market_cap,below_min_market_cap:1878242
+BCI.AX,BCI,BCI Minerals Limited,financial_data,insufficient_annual_history:2
+BCK.AX,BCK,Brockman Mining Limited,financial_data,ttm_ebitda_not_positive
+BCM.AX,BCM,Brazilian Critical Minerals Limited,financial_data,insufficient_annual_history:0
+BCN.AX,BCN,Beacon Minerals Limited,expected_fcf,expected_fcf_not_positive
+BDM.AX,BDM,Burgundy Diamond Mines Limited,market_cap,below_min_market_cap:15917371
+BDX.AX,BDX,BCAL Diagnostics Limited,market_cap,below_min_market_cap:15841910
+BEN.AX,BEN,Bendigo and Adelaide Bank Limited,identity,excluded_sector:Financial Services
+BEO.AX,BEO,Beonic Limited,market_cap,below_min_market_cap:5904463
+BEZ.AX,BEZ,Besra Gold Inc.,market_cap,below_min_market_cap:27535625
+BFG.AX,BFG,Bell Financial Group Limited,identity,excluded_sector:Financial Services
+BFL.AX,BFL,BSP Financial Group Limited,identity,excluded_sector:Financial Services
+BGD.AX,BGD,Barton Gold Holdings Limited,financial_data,insufficient_annual_history:0
+BGE.AX,BGE,Bridge SaaS Limited,market_cap,below_min_market_cap:921374
+BGT.AX,BGT,Bio-Gene Technology Limited,market_cap,below_min_market_cap:4327526
+BH6.AX,BH6,Broken Hill Gold Ltd.,financial_data,insufficient_annual_history:1
+BHI.AX,BHI,BLUE HORZN FPO [BHI],market_cap,market_cap_unavailable
+BHL.AX,BHL,Black Horse Mining Limited,market_cap,below_min_market_cap:7663873
+BHM.AX,BHM,Broken Hill Mines Limited,financial_data,insufficient_annual_history:1
+BIM.AX,BIM,Bindi Metals Limited,market_cap,below_min_market_cap:3032607
+BIT.AX,BIT,Biotron Limited,market_cap,below_min_market_cap:3668605
+BJY.AX,BJY,Barrenjoey Group Limited,identity,excluded_sector:Financial Services
+BKB.AX,BKB,Black Bear Minerals Limited,market_cap,below_min_market_cap:37701468
+BKT.AX,BKT,Black Rock Mining Limited,market_cap,below_min_market_cap:16977613
+BKY.AX,BKY,Berkeley Energia Limited,financial_data,ttm_ebitda_not_positive
+BLG.AX,BLG,BluGlass Limited,market_cap,below_min_market_cap:20333865
+BLS.AX,BLS,BLS Pharmaceuticals Limited,expected_fcf,expected_fcf_not_positive
+BLU.AX,BLU,Blue Energy Limited,market_cap,below_min_market_cap:7934599
+BM1.AX,BM1,Ballard Mining Limited,financial_data,insufficient_annual_history:0
+BM8.AX,BM8,Battery Age Minerals Ltd,market_cap,below_min_market_cap:4813461
+BMC.AX,BMC,BMC Minerals Limited,financial_data,insufficient_annual_history:0
+BMH.AX,BMH,Baumart Holdings Limited,market_cap,below_min_market_cap:2098369
+BML.AX,BML,Boab Metals Limited,financial_data,ttm_ebitda_not_positive
+BMM.AX,BMM,Bayan Mining and Minerals Limited,market_cap,below_min_market_cap:3578505
+BMN.AX,BMN,Bannerman Energy Ltd,financial_data,insufficient_annual_history:0
+BMR.AX,BMR,Ballymore Resources Limited,market_cap,below_min_market_cap:16530281
+BMT.AX,BMT,Beamtree Holdings Limited,market_cap,below_min_market_cap:13615636
+BNL.AX,BNL,Blue Star Helium Limited,market_cap,below_min_market_cap:5024806
+BNR.AX,BNR,Bulletin Resources Limited,market_cap,below_min_market_cap:5220995
+BNZ.AX,BNZ,Benz Mining Corp.,financial_data,ttm_ebitda_not_positive
+BOA.AX,BOA,BOA Resources Limited,market_cap,below_min_market_cap:30390027
+BOC.AX,BOC,Bougainville Copper Limited,market_cap,below_min_market_cap:38299566
+BOE.AX,BOE,Boss Energy Limited,financial_data,insufficient_annual_history:2
+BOQ.AX,BOQ,Bank of Queensland Limited,identity,excluded_sector:Financial Services
+BOT.AX,BOT,Botanix Pharmaceuticals Limited,market_cap,below_min_market_cap:20014082
+BPG.AX,BPG,Black Pearl Group Limited,market_cap,below_min_market_cap:4718992
+BPH.AX,BPH,BPH Energy Limited,identity,excluded_sector:Financial Services
+BPM.AX,BPM,BPM Minerals Limited,market_cap,below_min_market_cap:11869809
+BPP.AX,BPP,Babylon Pump & Power Limited,market_cap,below_min_market_cap:9422835
+BPT.AX,BPT,Beach Energy Limited,market_cap,market_cap_unavailable
+BRE.AX,BRE,Brazilian Rare Earths Limited,financial_data,insufficient_annual_history:0
+BRK.AX,BRK,Brookside Energy Limited,market_cap,below_min_market_cap:19936776
+BRL.AX,BRL,Bathurst Resources Limited,financial_data,ttm_ebitda_not_positive
+BRN.AX,BRN,BrainChip Holdings Ltd,financial_data,ttm_ebitda_not_positive
+BRU.AX,BRU,Buru Energy Limited,market_cap,below_min_market_cap:14316760
+BRY.AX,BRY,Barys Resources Limited,market_cap,below_min_market_cap:1671782
+BSA.AX,BSA,BSA Limited,market_cap,below_min_market_cap:8990414
+BSL.AX,BSL,BlueScope Steel Limited,market_cap,market_cap_unavailable
+BSN.AX,BSN,Basin Energy Limited,market_cap,below_min_market_cap:2789490
+BSR.AX,BSR,Bison Resources Limited,market_cap,below_min_market_cap:13089436
+BST.AX,BST,Boresight Ltd,market_cap,market_cap_unavailable
+BSX.AX,BSX,Blackstone Minerals Limited,market_cap,below_min_market_cap:27212750
+BTE.AX,BTE,Botala Energy Limited,market_cap,below_min_market_cap:10099071
+BTI.AX,BTI,Bailador Technology Investments Limited,identity,excluded_sector:Financial Services
+BTL.AX,BTL,Beetaloo Energy Australia Limited,financial_data,ttm_ebitda_not_positive
+BTM.AX,BTM,Breakthrough Minerals Limited,market_cap,below_min_market_cap:8985030
+BTN.AX,BTN,Butn Limited,identity,excluded_sector:Financial Services
+BTR.AX,BTR,Brightstar Resources Limited,financial_data,insufficient_annual_history:2
+BUB.AX,BUB,Bubs Australia Limited,market_cap,below_min_market_cap:47161750
+BUR.AX,BUR,Burley Minerals Ltd,market_cap,below_min_market_cap:3006465
+BUS.AX,BUS,Bubalus Resources Limited,market_cap,below_min_market_cap:5695891
+BUX.AX,BUX,Buxton Resources Limited,market_cap,below_min_market_cap:4573961
+BUY.AX,BUY,Bounty Oil & Gas NL,market_cap,below_min_market_cap:7160425
+BVR.AX,BVR,Bellavista Resources Limited,market_cap,below_min_market_cap:29158796
+BWF.AX,BWF,BlackWall Limited,identity,excluded_sector:Financial Services
+BWP.AX,BWP,BWP Trust,identity,excluded_industry:reit
+BYD.AX,BYD,Beyond Discovery Limited,market_cap,below_min_market_cap:18720729
+C29.AX,C29,C29 Metals Limited,market_cap,below_min_market_cap:8376948
+C79.AX,C79,Chrysos Corporation Limited,expected_fcf,expected_fcf_not_positive
+C7A.AX,C7A,Clara Resources Australia Ltd,market_cap,below_min_market_cap:3441137
+CAE.AX,CAE,Cannindah Resources Limited,market_cap,below_min_market_cap:17914896
+CAF.AX,CAF,Centrepoint Alliance Limited,identity,excluded_sector:Financial Services
+CAN.AX,CAN,Cann Group Limited,market_cap,below_min_market_cap:5468234
+CAQ.AX,CAQ,CAQ Holdings Limited,market_cap,below_min_market_cap:4254528
+CAT.AX,CAT,Catapult Sports Ltd,financial_data,ttm_ebitda_not_positive
+CAV.AX,CAV,Carnavale Resources Limited,market_cap,below_min_market_cap:15074425
+CAY.AX,CAY,Canyon Resources Limited,market_cap,below_min_market_cap:25803599
+CAZ.AX,CAZ,Cazaly Resources Limited,market_cap,below_min_market_cap:5431000
+CBA.AX,CBA,Commonwealth Bank of Australia,identity,excluded_sector:Financial Services
+CBE.AX,CBE,Cobre Limited,financial_data,insufficient_annual_history:0
+CBL.AX,CBL,Control Bionics Limited,market_cap,below_min_market_cap:13259295
+CBO.AX,CBO,Cobram Estate Olives Limited,expected_fcf,expected_fcf_not_positive
+CBY.AX,CBY,Canterbury Resources Limited,market_cap,below_min_market_cap:5226505
+CC5.AX,CC5,Clever Culture Systems Limited,market_cap,below_min_market_cap:25191483
+CC9.AX,CC9,Chariot Resources Ltd,market_cap,below_min_market_cap:5741711
+CCA.AX,CCA,Change Financial Limited,market_cap,below_min_market_cap:20462583
+CCE.AX,CCE,Carnegie Clean Energy Limited,market_cap,below_min_market_cap:47840838
+CCG.AX,CCG,Comms Group Limited,market_cap,below_min_market_cap:29529197
+CCL.AX,CCL,Cuscal Limited,financial_data,insufficient_annual_history:2
+CCM.AX,CCM,Cadoux Limited,market_cap,below_min_market_cap:6517059
+CCO.AX,CCO,The Calmer Co International Limited,market_cap,below_min_market_cap:3516243
+CCP.AX,CCP,Credit Corp Group Limited,identity,excluded_sector:Financial Services
+CCR.AX,CCR,Credit Clear Limited,market_cap,below_min_market_cap:39816860
+CCX.AX,CCX,City Chic Collective Limited,market_cap,below_min_market_cap:10400073
+CDE.AX,CDE,Codeifai Limited,market_cap,below_min_market_cap:2370045
+CDR.AX,CDR,Codrus Minerals Limited,market_cap,below_min_market_cap:10958091
+CEH.AX,CEH,Coast Entertainment Holdings Limited,expected_fcf,expected_fcf_not_positive
+CEL.AX,CEL,Challenger Gold Limited,financial_data,insufficient_annual_history:0
+CF1.AX,CF1,Complii FinTech Solutions Ltd,market_cap,below_min_market_cap:10096157
+CG1.AX,CG1,Carbonxt Group Limited,market_cap,below_min_market_cap:22618672
+CGF.AX,CGF,Challenger Limited,identity,excluded_sector:Financial Services
+CGO.AX,CGO,CPT Global Limited,market_cap,below_min_market_cap:2483379
+CGR.AX,CGR,CGN Resources Limited,market_cap,below_min_market_cap:3565029
+CHC.AX,CHC,Charter Hall Group,identity,excluded_industry:reit
+CHL.AX,CHL,Camplify Holdings Limited,market_cap,below_min_market_cap:16516562
+CHM.AX,CHM,Chimeric Therapeutics Limited,market_cap,below_min_market_cap:291349
+CHN.AX,CHN,Chalice Mining Limited,financial_data,insufficient_annual_history:2
+CHR.AX,CHR,Charger Metals NL,market_cap,below_min_market_cap:3197032
+CHW.AX,CHW,Chilwa Minerals Limited,market_cap,below_min_market_cap:27640327
+CIW.AX,CIW,Clime Investment Management Limited,identity,excluded_sector:Financial Services
+CKA.AX,CKA,Cokal Limited,market_cap,below_min_market_cap:22028068
+CLA.AX,CLA,Celsius Resources Limited,market_cap,below_min_market_cap:9820929
+CLG.AX,CLG,Close the Loop Ltd,market_cap,below_min_market_cap:18790332
+CMA.AX,CMA,Carma Limited,financial_data,ttm_ebitda_not_positive
+CMB.AX,CMB,Cambium Bio Limited,market_cap,below_min_market_cap:9320039
+CMD.AX,CMD,Cassius Mining Limited,market_cap,below_min_market_cap:10808036
+CMG.AX,CMG,Critical Minerals Group Limited,market_cap,below_min_market_cap:4891704
+CML.AX,CML,Connected Minerals Limited,financial_data,insufficient_annual_history:1
+CMO.AX,CMO,Cosmo Metals Limited,market_cap,below_min_market_cap:3469671
+CMP.AX,CMP,Compumedics Limited,market_cap,below_min_market_cap:27627745
+CMW.AX,CMW,Cromwell Property Group,identity,excluded_industry:reit
+CMX.AX,CMX,ChemX Materials Limited,market_cap,below_min_market_cap:22092864
+CND.AX,CND,Condor Energy Limited,market_cap,below_min_market_cap:9671395
+CNI.AX,CNI,Centuria Capital Group,identity,excluded_industry:reit
+CNJ.AX,CNJ,Conico Ltd,market_cap,below_min_market_cap:2576344
+CNQ.AX,CNQ,Clean TeQ Water Limited,market_cap,below_min_market_cap:26095598
+COB.AX,COB,Cobalt Blue Holdings Limited,market_cap,below_min_market_cap:20118659
+COD.AX,COD,Coda Minerals Limited,market_cap,below_min_market_cap:24748214
+COG.AX,COG,COG Financial Services Limited,identity,excluded_sector:Financial Services
+COI.AX,COI,Comet Ridge Limited,financial_data,insufficient_annual_history:0
+COS.AX,COS,COSOL Limited,market_cap,below_min_market_cap:17978347
+COV.AX,COV,Cleo Diagnostics Ltd,market_cap,below_min_market_cap:22036473
+COY.AX,COY,Coppermoly Limited,market_cap,below_min_market_cap:1743923
+CP8.AX,CP8,Canadian Phosphate Limited,market_cap,below_min_market_cap:33491531
+CPM.AX,CPM,Cooper Metals Limited,market_cap,below_min_market_cap:7100066
+CPN.AX,CPN,Caspin Resources Limited,market_cap,below_min_market_cap:19716466
+CPO.AX,CPO,Culpeo Minerals Limited,market_cap,below_min_market_cap:5252513
+CPU.AX,CPU,Computershare Limited,identity,excluded_sector:Financial Services
+CPV.AX,CPV,ClearVue Technologies Limited,market_cap,below_min_market_cap:16094986
+CQT.AX,CQT,CONNEQT Health Limited,market_cap,below_min_market_cap:4016363
+CR1.AX,CR1,Constellation Resources Limited,market_cap,below_min_market_cap:8471491
+CR3.AX,CR3,Core Energy Minerals Ltd,market_cap,below_min_market_cap:3261686
+CRB.AX,CRB,Carbine Resources Limited,market_cap,below_min_market_cap:5494639
+CRD.AX,CRD,Conrad Asia Energy Ltd.,financial_data,insufficient_annual_history:1
+CRI.AX,CRI,Critica Limited,market_cap,below_min_market_cap:35928941
+CRN.AX,CRN,Coronado Global Resources Inc.,financial_data,ttm_ebitda_not_positive
+CRR.AX,CRR,Critical Resources Limited,market_cap,below_min_market_cap:11322068
+CRS.AX,CRS,Caprice Resources Limited,market_cap,below_min_market_cap:40588565
+CST.AX,CST,Castile Resources Limited,market_cap,below_min_market_cap:15145252
+CSX.AX,CSX,CleanSpace Holdings Limited,market_cap,below_min_market_cap:31338601
+CT1.AX,CT1,Constellation Technologies Limited,market_cap,below_min_market_cap:1958948
+CTE.AX,CTE,Cryosite Limited,market_cap,below_min_market_cap:39538833
+CTM.AX,CTM,Centaurus Metals Limited,financial_data,insufficient_annual_history:0
+CTN.AX,CTN,Catalina Resources Ltd,market_cap,below_min_market_cap:9241687
+CTO.AX,CTO,Citigold Corporation Limited,market_cap,below_min_market_cap:24993414
+CTP.AX,CTP,Central Petroleum Limited,market_cap,below_min_market_cap:22244500
+CTQ.AX,CTQ,Careteq Limited,market_cap,below_min_market_cap:3862586
+CTS.AX,CTS,Ceretas Limited,market_cap,below_min_market_cap:41600946
+CTT.AX,CTT,Cettire Limited,financial_data,ttm_ebitda_not_positive
+CU6.AX,CU6,Clarity Pharmaceuticals Ltd,financial_data,insufficient_annual_history:0
+CUE.AX,CUE,Cue Energy Resources Limited,market_cap,market_cap_unavailable
+CUF.AX,CUF,CuFe Ltd,financial_data,ttm_revenue_unavailable
+CUL.AX,CUL,Cullen Resources Limited,market_cap,below_min_market_cap:2739997
+CVB.AX,CVB,CurveBeam AI Limited,market_cap,below_min_market_cap:4337736
+CVC.AX,CVC,CVC Limited,identity,excluded_sector:Financial Services
+CVL.AX,CVL,Civmec Limited,expected_fcf,expected_fcf_not_positive
+CVN.AX,CVN,Carnarvon Energy Limited,financial_data,insufficient_annual_history:0
+CVR.AX,CVR,Cavalier Resources Ltd,market_cap,below_min_market_cap:9839382
+CVV.AX,CVV,Caravel Minerals Limited,financial_data,insufficient_annual_history:0
+CX8.AX,CX8,Capability X Limited,market_cap,below_min_market_cap:28303277
+CXL.AX,CXL,Calix Limited,market_cap,below_min_market_cap:28482110
+CXO.AX,CXO,Core Lithium Ltd,financial_data,ttm_ebitda_not_positive
+CXU.AX,CXU,Cauldron Energy Limited,financial_data,insufficient_annual_history:0
+CXZ.AX,CXZ,Connexion Mobility Ltd,market_cap,below_min_market_cap:11171361
+CYB.AX,CYB,AUCyber Limited,market_cap,below_min_market_cap:8035719
+CYC.AX,CYC,Cyclopharm Limited,market_cap,below_min_market_cap:34364903
+CYG.AX,CYG,Coventry Group Ltd,market_cap,below_min_market_cap:35261033
+CYM.AX,CYM,Cyprium Metals Limited,financial_data,insufficient_annual_history:0
+CYP.AX,CYP,Cynata Therapeutics Limited,market_cap,below_min_market_cap:3255562
+CYQ.AX,CYQ,Cycliq Group Limited,market_cap,below_min_market_cap:2103234
+CYV.AX,CYV,Ceryvyn Therapeutics Limited,market_cap,below_min_market_cap:9009340
+CZN.AX,CZN,Corazon Mining Limited,market_cap,below_min_market_cap:10074612
+CZR.AX,CZR,CZR Resources Ltd,market_cap,below_min_market_cap:27942822
+D3E.AX,D3E,D3 Energy Limited,market_cap,below_min_market_cap:21502296
+DAF.AX,DAF,Discovery Resources Limited,market_cap,below_min_market_cap:3776182
+DAI.AX,DAI,Decidr AI Industries Ltd,market_cap,below_min_market_cap:30386086
+DAL.AX,DAL,Dalaroo Metals Ltd,market_cap,below_min_market_cap:22586049
+DBF.AX,DBF,Duxton Farms Limited,market_cap,below_min_market_cap:21166279
+DBI.AX,DBI,Dalrymple Bay Infrastructure Limited,expected_fcf,expected_fcf_not_positive
+DBO.AX,DBO,Diablo Resources Limited,market_cap,below_min_market_cap:2138064
+DCC.AX,DCC,DigitalX Limited,market_cap,below_min_market_cap:20816971
+DEL.AX,DEL,Delorean Corporation Limited,market_cap,below_min_market_cap:10823514
+DEM.AX,DEM,De.mem Limited,market_cap,below_min_market_cap:23709331
+DES.AX,DES,DeSoto Resources Limited,market_cap,below_min_market_cap:20124086
+DEV.AX,DEV,DevEx Resources Limited,financial_data,insufficient_annual_history:0
+DGH.AX,DGH,Desane Group Holdings Limited,market_cap,below_min_market_cap:21554264
+DGL.AX,DGL,DGL Group Limited,market_cap,below_min_market_cap:46961481
+DGR.AX,DGR,DGR Global Limited,market_cap,below_min_market_cap:32993551
+DKM.AX,DKM,Duketon Mining Limited,market_cap,below_min_market_cap:7394307
+DLI.AX,DLI,Delta Lithium Limited,financial_data,insufficient_annual_history:0
+DLY.AX,DLY,Daly Resources Ltd,market_cap,below_min_market_cap:4794521
+DM1.AX,DM1,Desert Metals Limited,market_cap,below_min_market_cap:3524124
+DME.AX,DME,Dome Gold Mines Ltd,market_cap,below_min_market_cap:13826653
+DNL.AX,DNL,Dyno Nobel Limited,expected_fcf,expected_fcf_not_positive
+DOC.AX,DOC,Doctor Care Anywhere Group PLC,market_cap,below_min_market_cap:27802927
+DRE.AX,DRE,Dreadnought Resources Limited,market_cap,below_min_market_cap:41476028
+DRO.AX,DRO,DroneShield Limited,financial_data,ttm_ebitda_not_positive
+DRX.AX,DRX,Diatreme Resources Limited,market_cap,below_min_market_cap:42879126
+DSK.AX,DSK,Dusk Group Limited,market_cap,below_min_market_cap:27886030
+DSM.AX,DSM,Desert Minerals Limited,market_cap,below_min_market_cap:11095225
+DTM.AX,DTM,Dart Mining NL,market_cap,below_min_market_cap:1763550
+DTR.AX,DTR,Dateline Resources Limited,financial_data,ttm_ebitda_not_positive
+DTZ.AX,DTZ,Dotz Nano Limited,market_cap,below_min_market_cap:3673504
+DUB.AX,DUB,Dubber Corporation Limited,market_cap,below_min_market_cap:14392529
+DUN.AX,DUN,Dundas Minerals Limited,market_cap,below_min_market_cap:9994853
+DVL.AX,DVL,dorsaVi Ltd,market_cap,below_min_market_cap:15478276
+DVP.AX,DVP,Develop Global Limited,expected_fcf,expected_fcf_not_positive
+DWG.AX,DWG,DataWorks Group Limited,market_cap,below_min_market_cap:10934653
+DXB.AX,DXB,Dimerix Limited,financial_data,ttm_ebitda_not_positive
+DXN.AX,DXN,DXN Limited,market_cap,below_min_market_cap:46120148
+DXS.AX,DXS,DEXUS,identity,excluded_industry:reit
+DYL.AX,DYL,Deep Yellow Limited,expected_fcf,expected_fcf_not_positive
+DYM.AX,DYM,Dynamic Metals Limited,market_cap,below_min_market_cap:20736408
+E25.AX,E25,Element 25 Limited,market_cap,below_min_market_cap:45279668
+E79.AX,E79,E79 Gold Mines Limited,market_cap,below_min_market_cap:6783167
+EAU.AX,EAU,EAU Lithium Limited,market_cap,below_min_market_cap:11790738
+EAX.AX,EAX,Energy Action Limited,market_cap,below_min_market_cap:10765223
+EBR.AX,EBR,"EBR Systems, Inc.",financial_data,ttm_ebitda_not_positive
+ECH.AX,ECH,Echelon Resources Limited,market_cap,below_min_market_cap:45722313
+ECS.AX,ECS,ECS Botanics Holdings Ltd,market_cap,below_min_market_cap:4230900
+ECT.AX,ECT,Environmental Clean Technologies Limited,market_cap,below_min_market_cap:20095456
+EDE.AX,EDE,Eden Innovations Ltd,market_cap,below_min_market_cap:23304310
+EE1.AX,EE1,Earths Energy Limited,market_cap,below_min_market_cap:2470773
+EF2.AX,EF2,ENERGYFUEL CDI 1:1 [EF2],financial_data,ttm_ebitda_not_positive
+EFE.AX,EFE,Eastern Resources Limited,market_cap,below_min_market_cap:2049422
+EFR.AX,EFR,Everflow Resources Limited,market_cap,market_cap_unavailable
+EG1.AX,EG1,Evergold Minerals Limited,market_cap,below_min_market_cap:5235981
+EGA.AX,EGA,Eastern Gas Corporation Limited,market_cap,below_min_market_cap:6520021
+EGG.AX,EGG,Enero Group Limited,market_cap,below_min_market_cap:11951412
+EGL.AX,EGL,The Environmental Group Limited,market_cap,below_min_market_cap:17541390
+EGR.AX,EGR,EcoGraf Limited,financial_data,insufficient_annual_history:0
+EGY.AX,EGY,Energy Technologies Limited,market_cap,below_min_market_cap:10122828
+EIQ.AX,EIQ,Echo IQ Limited,financial_data,ttm_ebitda_not_positive
+EL8.AX,EL8,Elevate Uranium Ltd,financial_data,insufficient_annual_history:1
+ELK.AX,ELK,Elk Range Mining Limited,market_cap,below_min_market_cap:10904851
+ELT.AX,ELT,Elementos Limited,financial_data,insufficient_annual_history:0
+ELV.AX,ELV,Elevra Lithium Limited,expected_fcf,expected_fcf_not_positive
+EM2.AX,EM2,Eagle Mountain Mining Limited,market_cap,below_min_market_cap:6080451
+EM3.AX,EM3,EMC Gold Corporation,market_cap,below_min_market_cap:32545540
+EMA.AX,EMA,Eminence Minerals Limited,market_cap,below_min_market_cap:5613911
+EMB.AX,EMB,Embelton Limited,market_cap,below_min_market_cap:19824884
+EMC.AX,EMC,Everest Metals Corporation Ltd,market_cap,below_min_market_cap:13371329
+EMD.AX,EMD,Empax Group Ltd.,market_cap,below_min_market_cap:17803701
+EME.AX,EME,Energy Metals Limited,market_cap,below_min_market_cap:10633308
+EMH.AX,EMH,European Metals Holdings Limited,market_cap,below_min_market_cap:19629521
+EML.AX,EML,EML Payments Limited,financial_data,ttm_ebitda_not_positive
+EMN.AX,EMN,Euro Manganese Inc.,market_cap,below_min_market_cap:5648887
+EMP.AX,EMP,Emperor Energy Limited,market_cap,below_min_market_cap:46620654
+EMT.AX,EMT,eMetals Limited,market_cap,below_min_market_cap:1541097
+EMU.AX,EMU,Emu NL,market_cap,below_min_market_cap:1869391
+EMV.AX,EMV,EMVision Medical Devices Ltd,financial_data,insufficient_annual_history:0
+ENL.AX,ENL,"Enlitic, Inc.",market_cap,below_min_market_cap:10530536
+ENP.AX,ENP,Entropy Neurodynamics Limited,market_cap,below_min_market_cap:29059447
+ENR.AX,ENR,Encounter Resources Limited,financial_data,insufficient_annual_history:1
+ENT.AX,ENT,Enterprise Metals Limited,market_cap,below_min_market_cap:2525591
+ENV.AX,ENV,Enova Mining Limited,market_cap,below_min_market_cap:3437348
+EOS.AX,EOS,Electro Optic Systems Holdings Limited,financial_data,ttm_ebitda_not_positive
+EPI.AX,EPI,Epiminder Limited,market_cap,below_min_market_cap:35674336
+EPM.AX,EPM,Eclipse Metals Limited,market_cap,below_min_market_cap:23847355
+EPN.AX,EPN,Epsilon Healthcare Limited,market_cap,below_min_market_cap:5381444
+EPX.AX,EPX,EPX Limited,market_cap,below_min_market_cap:8145560
+EPY.AX,EPY,Earlypay Limited,identity,excluded_sector:Financial Services
+EQR.AX,EQR,EQ Resources Limited,expected_fcf,expected_fcf_not_positive
+EQT.AX,EQT,EQT Holdings Limited,identity,excluded_sector:Financial Services
+EQU.AX,EQU,Equus Energy Limited,financial_data,insufficient_annual_history:0
+EQX.AX,EQX,Equatorial Resources Limited,market_cap,below_min_market_cap:9089675
+ERA.AX,ERA,Energy Resources of Australia Ltd,financial_data,ttm_ebitda_not_positive
+ERD.AX,ERD,EROAD Limited,expected_fcf,expected_fcf_not_positive
+ERE.AX,ERE,European Resources Limited,market_cap,below_min_market_cap:6453378
+ERG.AX,ERG,Eneco Refresh Limited,market_cap,below_min_market_cap:2152463
+ERL.AX,ERL,Empire Resources Limited,market_cap,below_min_market_cap:8247398
+ESK.AX,ESK,Etherstack plc,financial_data,ttm_ebitda_not_positive
+ESR.AX,ESR,Estrella Resources Limited,market_cap,below_min_market_cap:32285279
+ETM.AX,ETM,Energy Transition Minerals Ltd,financial_data,insufficient_annual_history:0
+EUZ.AX,EUZ,EUROPAMET FPO [EUZ],market_cap,below_min_market_cap:841075
+EV1.AX,EV1,Evolution Energy Minerals Limited,market_cap,below_min_market_cap:3765211
+EV8.AX,EV8,Everlast Minerals Ltd,market_cap,below_min_market_cap:27674394
+EVE.AX,EVE,EVE Health Group Limited,market_cap,below_min_market_cap:2320380
+EVG.AX,EVG,Evion Group NL,market_cap,below_min_market_cap:9907976
+EVZ.AX,EVZ,EVZ Limited,market_cap,below_min_market_cap:29817677
+EWC.AX,EWC,Energy World Corporation Ltd,financial_data,ttm_ebitda_not_positive
+EXL.AX,EXL,Elixinol Wellness Limited,market_cap,below_min_market_cap:1495364
+EXP.AX,EXP,Experience Co Limited,market_cap,below_min_market_cap:38767160
+EXR.AX,EXR,Elixir Energy Limited,financial_data,insufficient_annual_history:0
+EXT.AX,EXT,Excite Technology Services Limited,market_cap,below_min_market_cap:7304387
+EYE.AX,EYE,Nova Eye Medical Limited,market_cap,below_min_market_cap:26271030
+EZL.AX,EZL,Euroz Hartleys Group Limited,identity,excluded_sector:Financial Services
+EZZ.AX,EZZ,EZZ Life Science Holdings Limited,market_cap,below_min_market_cap:8679594
+FAL.AX,FAL,Falcon Metals Limited,financial_data,insufficient_annual_history:0
+FAR.AX,FAR,FAR Limited,market_cap,below_min_market_cap:18648168
+FAU.AX,FAU,First Au Limited,market_cap,below_min_market_cap:21067981
+FBR.AX,FBR,FBR Limited,market_cap,below_min_market_cap:4864437
+FCL.AX,FCL,FINEOS Corporation Holdings plc,financial_data,ttm_ebitda_not_positive
+FCT.AX,FCT,FirstWave Cloud Technology Limited,market_cap,below_min_market_cap:9002244
+FDC.AX,FDC,FDC Consolidated Holdings Limited,financial_data,insufficient_annual_history:0
+FDR.AX,FDR,Finder Energy Holdings Limited,financial_data,insufficient_annual_history:0
+FDV.AX,FDV,Frontier Digital Ventures Limited,financial_data,ttm_ebitda_not_positive
+FEG.AX,FEG,Far East Gold Limited,market_cap,below_min_market_cap:27388072
+FEL.AX,FEL,Forte Energy Limited,market_cap,below_min_market_cap:2281359
+FFG.AX,FFG,Fatfish Group Limited,identity,excluded_sector:Financial Services
+FFI.AX,FFI,FFI Holdings Limited,market_cap,below_min_market_cap:43698807
+FFM.AX,FFM,FireFly Metals Ltd,financial_data,insufficient_annual_history:0
+FG1.AX,FG1,Flynn Gold Limited,market_cap,below_min_market_cap:6067254
+FGH.AX,FGH,Foresta Group Holding Limited,market_cap,below_min_market_cap:26352150
+FGR.AX,FGR,First Graphene Limited,market_cap,below_min_market_cap:18707837
+FHE.AX,FHE,Frontier Energy Limited,financial_data,insufficient_annual_history:0
+FHS.AX,FHS,Freehill Mining Limited,market_cap,below_min_market_cap:3073314
+FID.AX,FID,Fiducian Group Ltd,identity,excluded_sector:Financial Services
+FIN.AX,FIN,Fin Resources Limited,market_cap,below_min_market_cap:1253066
+FL1.AX,FL1,First Lithium Limited,market_cap,below_min_market_cap:12005968
+FLC.AX,FLC,Fluence Corporation Limited,market_cap,below_min_market_cap:40285651
+FLG.AX,FLG,Flagship Minerals Limited,market_cap,below_min_market_cap:34311233
+FLN.AX,FLN,Freelancer Limited,market_cap,below_min_market_cap:29696713
+FLX.AX,FLX,Felix Group Holdings Ltd,market_cap,below_min_market_cap:10568463
+FME.AX,FME,Future Metals NL,market_cap,below_min_market_cap:7190064
+FML.AX,FML,Focus Minerals Limited,expected_fcf,expected_fcf_not_positive
+FMN.AX,FMN,Famien Resources Limited,market_cap,below_min_market_cap:22782935
+FMR.AX,FMR,FMR Resources Limited,market_cap,below_min_market_cap:13779450
+FND.AX,FND,Findi Limited,market_cap,below_min_market_cap:26664576
+FNR.AX,FNR,Far Northern Resources Limited,market_cap,below_min_market_cap:7530152
+FNX.AX,FNX,Finexia Financial Group Limited,identity,excluded_sector:Financial Services
+FOS.AX,FOS,FOS Capital Limited,market_cap,below_min_market_cap:6269455
+FPR.AX,FPR,FleetPartners Group Limited,expected_fcf,expected_fcf_not_positive
+FRB.AX,FRB,Firebird Metals Limited,market_cap,below_min_market_cap:9848285
+FRE.AX,FRE,Firebrick Pharma Limited,market_cap,below_min_market_cap:5478705
+FRM.AX,FRM,Farm Pride Foods Limited,market_cap,below_min_market_cap:44032898
+FRS.AX,FRS,Forrestania Resources Limited,financial_data,insufficient_annual_history:1
+FRX.AX,FRX,FlexiRoam Limited,market_cap,below_min_market_cap:17980059
+FSA.AX,FSA,FSA Group Limited,identity,excluded_sector:Financial Services
+FUL.AX,FUL,Fulcrum Lithium Ltd,market_cap,below_min_market_cap:3532666
+FUN.AX,FUN,Fortuna Metals Limited,market_cap,below_min_market_cap:14719936
+FXG.AX,FXG,Felix Gold Limited,market_cap,below_min_market_cap:38558815
+FZR.AX,FZR,Fitzroy River Corporation Limited,market_cap,below_min_market_cap:19196291
+G11.AX,G11,G11 Resources Limited,market_cap,below_min_market_cap:17664473
+G1C.AX,G1C,Group One Capital Limited,market_cap,below_min_market_cap:12775071
+G50.AX,G50,G50 Corp Limited,market_cap,below_min_market_cap:42673933
+G6M.AX,G6M,Group 6 Metals Limited,financial_data,insufficient_annual_history:2
+G88.AX,G88,Golden Mile Resources Limited,market_cap,below_min_market_cap:3667222
+GA8.AX,GA8,GoldArc Resources Limited,market_cap,below_min_market_cap:20156003
+GAL.AX,GAL,Galileo Mining Ltd,market_cap,below_min_market_cap:13015341
+GAP.AX,GAP,Gale Pacific Limited,market_cap,below_min_market_cap:19683186
+GAS.AX,GAS,State Gas Limited,market_cap,below_min_market_cap:1561464
+GBE.AX,GBE,Globe Metals & Mining Limited,market_cap,below_min_market_cap:30379763
+GBL.AX,GBL,Great Bear Exploration Ltd,market_cap,below_min_market_cap:7362996
+GBM.AX,GBM,GBM Resources Limited,market_cap,below_min_market_cap:45256665
+GBR.AX,GBR,Great Boulder Resources Limited,financial_data,insufficient_annual_history:0
+GCM.AX,GCM,GCM Corporation Limited,market_cap,below_min_market_cap:5216135
+GCR.AX,GCR,Golden Cross Resources Limited,market_cap,below_min_market_cap:1445279
+GDF.AX,GDF,Garda Property Group,identity,excluded_industry:reit
+GDG.AX,GDG,Generation Development Group Limited,identity,excluded_sector:Financial Services
+GDM.AX,GDM,Great Divide Mining Ltd,market_cap,below_min_market_cap:8005349
+GDR.AX,GDR,Golden Dragon Mining Ltd,market_cap,below_min_market_cap:5098142
+GED.AX,GED,Golden Deeps Limited,market_cap,below_min_market_cap:3303580
+GEN.AX,GEN,Genmin Limited,market_cap,below_min_market_cap:9113636
+GES.AX,GES,Genesis Resources Limited,market_cap,below_min_market_cap:3608989
+GG1.AX,GG1,Green & Gold Minerals Limited,market_cap,below_min_market_cap:4128828
+GG8.AX,GG8,Gorilla Gold Mines Ltd,financial_data,insufficient_annual_history:0
+GGE.AX,GGE,Grand Gulf Energy Limited,market_cap,below_min_market_cap:2055074
+GGM.AX,GGM,Global Gold Mining Limited,market_cap,below_min_market_cap:45699595
+GGR.AX,GGR,Golden Globe Resources Ltd,market_cap,below_min_market_cap:10144009
+GHM.AX,GHM,Golden Horse Minerals Limited,financial_data,ttm_ebitda_not_positive
+GHY.AX,GHY,Gold Hydrogen Limited,financial_data,insufficient_annual_history:0
+GIB.AX,GIB,GIB Mining Limited,market_cap,below_min_market_cap:3955653
+GL1.AX,GL1,Global Lithium Resources Limited,financial_data,insufficient_annual_history:2
+GLE.AX,GLE,GLG Corp Ltd,market_cap,below_min_market_cap:6832192
+GLH.AX,GLH,Global Health Limited,market_cap,below_min_market_cap:1944301
+GLM.AX,GLM,Gilmore Metals Limited,market_cap,below_min_market_cap:16245553
+GLN.AX,GLN,Galan Lithium Limited,financial_data,insufficient_annual_history:0
+GMG.AX,GMG,Goodman Group,identity,excluded_industry:reit
+GML.AX,GML,Gateway Mining Limited,financial_data,insufficient_annual_history:0
+GMN.AX,GMN,Gold Mountain Limited,market_cap,below_min_market_cap:7221085
+GNC.AX,GNC,GrainCorp Limited,expected_fcf,expected_fcf_not_positive
+GNM.AX,GNM,Great Northern Minerals Limited,market_cap,below_min_market_cap:4878541
+GOW.AX,GOW,Gowing Bros. Limited,identity,excluded_sector:Financial Services
+GOZ.AX,GOZ,Growthpoint Properties Australia,identity,excluded_industry:reit
+GPR.AX,GPR,Geopacific Resources Limited,market_cap,below_min_market_cap:46759589
+GPT.AX,GPT,The GPT Group,identity,excluded_industry:reit
+GQG.AX,GQG,GQG Partners Inc.,identity,excluded_sector:Financial Services
+GR8.AX,GR8,Great Dirt Resources Ltd,market_cap,below_min_market_cap:17760196
+GRE.AX,GRE,GreenTech Metals Limited,market_cap,below_min_market_cap:6930833
+GRR.AX,GRR,Grange Resources Limited,expected_fcf,expected_fcf_not_positive
+GRS.AX,GRS,Gwardar Resources Limited,market_cap,below_min_market_cap:15865433
+GRV.AX,GRV,Greenvale Energy Ltd,market_cap,below_min_market_cap:9580775
+GRX.AX,GRX,GreenX Metals Limited,financial_data,ttm_ebitda_not_positive
+GSE.AX,GSE,Gulf Stream Energy Ltd,market_cap,below_min_market_cap:5057760
+GSM.AX,GSM,Golden State Mining Limited,market_cap,below_min_market_cap:2224221
+GSN.AX,GSN,Great Southern Mining Limited,market_cap,below_min_market_cap:16943568
+GSS.AX,GSS,Genetic Signatures Limited,market_cap,below_min_market_cap:8975454
+GT1.AX,GT1,Green Technology Metals Limited,market_cap,below_min_market_cap:8729782
+GT3.AX,GT3,Green360 Technologies LImited,market_cap,below_min_market_cap:22017148
+GTE.AX,GTE,Great Western Exploration Limited,market_cap,below_min_market_cap:4096898
+GTI.AX,GTI,Gratifii Limited,market_cap,below_min_market_cap:10906083
+GTN.AX,GTN,GTN Limited,market_cap,below_min_market_cap:21974809
+GUL.AX,GUL,Gullewa Limited,market_cap,below_min_market_cap:9482161
+GUM.AX,GUM,Gumtree Australia Markets Limited,market_cap,below_min_market_cap:20133948
+GW1.AX,GW1,Greenwing Resources Ltd,market_cap,below_min_market_cap:24993791
+GWR.AX,GWR,GWR Group Limited,market_cap,below_min_market_cap:14576478
+H2G.AX,H2G,H2G Limited,market_cap,below_min_market_cap:4737922
+H3E.AX,H3E,H3 Energy Limited,market_cap,below_min_market_cap:3532041
+HAL.AX,HAL,Halo Technologies Holdings Limited,market_cap,below_min_market_cap:2501346
+HAR.AX,HAR,Haranga Resources Limited,market_cap,below_min_market_cap:18200246
+HAS.AX,HAS,Hastings Technology Metals Limited,market_cap,below_min_market_cap:27961886
+HAV.AX,HAV,Havilah Resources Limited,financial_data,insufficient_annual_history:0
+HAW.AX,HAW,Hawthorn Resources Limited,market_cap,below_min_market_cap:13900148
+HCH.AX,HCH,Hot Chili Limited,financial_data,insufficient_annual_history:0
+HCL.AX,HCL,HighCom Limited,market_cap,below_min_market_cap:8116438
+HCT.AX,HCT,Holista Colltech Limited,market_cap,below_min_market_cap:7994293
+HE8.AX,HE8,Helios Energy Limited,market_cap,below_min_market_cap:5116313
+HFR.AX,HFR,Highfield Resources Limited,market_cap,below_min_market_cap:5932208
+HFY.AX,HFY,Hubify Limited,market_cap,below_min_market_cap:3405483
+HGH.AX,HGH,Heartland Group Holdings Limited,identity,excluded_sector:Financial Services
+HIO.AX,HIO,Hawsons Iron Limited,market_cap,below_min_market_cap:8168610
+HIQ.AX,HIQ,HITIQ Limited,market_cap,below_min_market_cap:3053039
+HIT.AX,HIT,HiTech Group Australia Limited,market_cap,below_min_market_cap:32932034
+HLI.AX,HLI,Helia Group Limited,identity,excluded_sector:Financial Services
+HLM.AX,HLM,Highland Metals Limited,market_cap,below_min_market_cap:1716633
+HLX.AX,HLX,Helix Resources Limited,market_cap,below_min_market_cap:5805032
+HMC.AX,HMC,HMC Capital Limited,identity,excluded_sector:Financial Services
+HMD.AX,HMD,HeraMED Limited,market_cap,below_min_market_cap:28233372
+HMG.AX,HMG,Hamelin Gold Limited,market_cap,below_min_market_cap:24685706
+HMY.AX,HMY,Harmoney Corp Limited,identity,excluded_sector:Financial Services
+HOR.AX,HOR,Horseshoe Metals Limited,market_cap,below_min_market_cap:8397099
+HPC.AX,HPC,The Hydration Pharmaceuticals Company Limited,market_cap,below_min_market_cap:1062938
+HPR.AX,HPR,High Peak Royalties Limited,market_cap,below_min_market_cap:14456843
+HRE.AX,HRE,Heavy Rare Earths Limited,market_cap,below_min_market_cap:5171939
+HRN.AX,HRN,Horizon Gold Limited,financial_data,insufficient_annual_history:0
+HT8.AX,HT8,Harris Technology Group Limited,market_cap,below_min_market_cap:3446850
+HUB.AX,HUB,HUB24 Limited,identity,excluded_sector:Financial Services
+HUM.AX,HUM,Humm Group Limited,identity,excluded_sector:Financial Services
+HVY.AX,HVY,Heavy Minerals Limited,market_cap,below_min_market_cap:15808273
+HWK.AX,HWK,Hawk Resources Limited,market_cap,below_min_market_cap:1817658
+HYD.AX,HYD,Hydrix Limited,market_cap,below_min_market_cap:1911155
+HYT.AX,HYT,Hyterra Ltd,market_cap,below_min_market_cap:6015075
+HZR.AX,HZR,Hazer Group Limited,market_cap,below_min_market_cap:40638617
+I88.AX,I88,Infini Resources Limited,market_cap,below_min_market_cap:10333277
+IAG.AX,IAG,Insurance Australia Group Limited,identity,excluded_sector:Financial Services
+IAM.AX,IAM,Income Asset Management Group Limited,identity,excluded_sector:Financial Services
+IBR.AX,IBR,Iron Bear Resources Ltd,market_cap,below_min_market_cap:12406096
+IBX.AX,IBX,Imagion Biosystems Limited,market_cap,below_min_market_cap:3174658
+ICE.AX,ICE,icetana Limited,market_cap,below_min_market_cap:20125784
+ICL.AX,ICL,Iceni Gold Limited,market_cap,below_min_market_cap:4088266
+ICR.AX,ICR,Intelicare Holdings Limited,market_cap,below_min_market_cap:8008572
+ICU.AX,ICU,Investor Centre Limited,identity,excluded_sector:Financial Services
+ID1.AX,ID1,IDENTIFAI FPO [ID1],financial_data,insufficient_annual_history:0
+ID8.AX,ID8,Identitii Limited,market_cap,below_min_market_cap:2278673
+IDA.AX,IDA,Indiana Resources Limited,market_cap,below_min_market_cap:6788541
+IDT.AX,IDT,IDT Australia Limited,market_cap,below_min_market_cap:13870536
+IEQ.AX,IEQ,International Equities Corporation Limited,identity,quote_type:MUTUALFUND
+IFG.AX,IFG,InFocus Group Holdings Limited,market_cap,below_min_market_cap:2419037
+IFN.AX,IFN,Infragreen Group Limited,financial_data,insufficient_annual_history:0
+IFT.AX,IFT,Infratil Limited,expected_fcf,expected_fcf_not_positive
+IG6.AX,IG6,IG6 Advanced Materials Limited,market_cap,below_min_market_cap:6461566
+IGN.AX,IGN,Ignite Limited,market_cap,below_min_market_cap:4901931
+IIQ.AX,IIQ,INOVIQ Ltd,market_cap,below_min_market_cap:12052692
+IKE.AX,IKE,ikeGPS Group Limited,financial_data,ttm_ebitda_not_positive
+ILA.AX,ILA,Island Pharmaceuticals Limited,financial_data,ttm_ebitda_not_positive
+ILT.AX,ILT,Iltani Resources Limited,market_cap,below_min_market_cap:20982247
+ILU.AX,ILU,Iluka Resources Limited,expected_fcf,expected_fcf_not_positive
+IMA.AX,IMA,Image Resources NL,market_cap,below_min_market_cap:13953558
+IMC.AX,IMC,Immuron Limited,market_cap,below_min_market_cap:9355451
+IME.AX,IME,ImExHS Limited,market_cap,below_min_market_cap:11105552
+IMI.AX,IMI,Infinity Mining Limited,market_cap,below_min_market_cap:2827836
+IMM.AX,IMM,Immutep Limited,market_cap,below_min_market_cap:22329120
+IMR.AX,IMR,"Imricor Medical Systems, Inc.",financial_data,ttm_ebitda_not_positive
+IMU.AX,IMU,Imugene Limited,market_cap,below_min_market_cap:10776068
+INA.AX,INA,Ingenia Communities Group,identity,excluded_industry:reit
+IND.AX,IND,Industrial Minerals Ltd,market_cap,below_min_market_cap:6964474
+INF.AX,INF,Infinity Metals Limited,market_cap,below_min_market_cap:2795563
+ING.AX,ING,Inghams Group Limited,financial_data,ttm_fcf_unavailable
+INN.AX,INN,INNOVAERO FPO [INN],financial_data,insufficient_annual_history:2
+INR.AX,INR,ioneer Ltd,financial_data,ttm_ebitda_not_positive
+INV.AX,INV,InvestSMART Group Limited,identity,excluded_sector:Financial Services
+IOD.AX,IOD,IODM Limited,market_cap,below_min_market_cap:25518354
+ION.AX,ION,Iondrive Limited,financial_data,insufficient_annual_history:0
+IOV.AX,IOV,Ion Video Ltd,financial_data,ttm_fcf_unavailable
+IPC.AX,IPC,Imperial Pacific Limited,identity,excluded_sector:Financial Services
+IPX.AX,IPX,IperionX Limited,financial_data,ttm_ebitda_not_positive
+IRD.AX,IRD,Iron Road Limited,market_cap,below_min_market_cap:3873386
+IRI.AX,IRI,Integrated Research Limited,market_cap,below_min_market_cap:27627368
+IS3.AX,IS3,I Synergy Group Limited,market_cap,below_min_market_cap:6424829
+ITM.AX,ITM,iTech Minerals Ltd,market_cap,below_min_market_cap:4882243
+ITS.AX,ITS,Infotrust Ltd,market_cap,below_min_market_cap:28026267
+IVG.AX,IVG,InVert Graphite Ltd,market_cap,below_min_market_cap:9177087
+IVR.AX,IVR,Investigator Silver Limited,financial_data,insufficient_annual_history:0
+IVX.AX,IVX,Invion Limited,market_cap,below_min_market_cap:2947988
+IVZ.AX,IVZ,Invictus Energy Limited,financial_data,insufficient_annual_history:0
+IXC.AX,IXC,Invex Therapeutics Ltd,market_cap,below_min_market_cap:4040222
+IXR.AX,IXR,Ionic Rare Earths Limited,financial_data,insufficient_annual_history:0
+JAL.AX,JAL,Jameson Resources Limited,market_cap,below_min_market_cap:25176591
+JAN.AX,JAN,Janison Education Group Limited,market_cap,below_min_market_cap:15235884
+JAT.AX,JAT,Jatcorp Limited,market_cap,below_min_market_cap:4439796
+JAV.AX,JAV,Javelin Minerals Limited,market_cap,below_min_market_cap:15606647
+JCS.AX,JCS,JCurve Solutions Limited,market_cap,below_min_market_cap:7000989
+JDO.AX,JDO,Judo Capital Holdings Limited,identity,excluded_sector:Financial Services
+JGH.AX,JGH,Jade Gas Holdings Limited,financial_data,insufficient_annual_history:1
+JLL.AX,JLL,Jindalee Lithium Limited,market_cap,below_min_market_cap:23278960
+JMS.AX,JMS,Jupiter Mines Limited,financial_data,insufficient_annual_history:0
+JNO.AX,JNO,Juno Minerals Limited,market_cap,below_min_market_cap:2893821
+JNS.AX,JNS,Janus Electric Holdings Limited,financial_data,insufficient_annual_history:2
+JPR.AX,JPR,Jupiter Energy Limited,market_cap,below_min_market_cap:10979328
+JRL.AX,JRL,Jacaranda Natural Resources Limited,market_cap,below_min_market_cap:3333178
+KAL.AX,KAL,Kalgoorlie Gold Mining Limited,market_cap,below_min_market_cap:6187164
+KAM.AX,KAM,K2 Asset Management Holdings Ltd,identity,excluded_sector:Financial Services
+KAN.AX,KAN,Kantra Copper Limited,financial_data,insufficient_annual_history:2
+KAO.AX,KAO,Kaoko Metals Limited,market_cap,below_min_market_cap:35676686
+KAR.AX,KAR,Karoon Energy Ltd,expected_fcf,expected_fcf_not_positive
+KAU.AX,KAU,Kaiser Reef Limited,expected_fcf,expected_fcf_not_positive
+KCC.AX,KCC,Kincora Copper Limited,market_cap,below_min_market_cap:24737829
+KEY.AX,KEY,Key Petroleum Limited,market_cap,below_min_market_cap:1894523
+KFM.AX,KFM,Kingfisher Mining Limited,market_cap,below_min_market_cap:4458385
+KGL.AX,KGL,KGL Resources Limited,financial_data,insufficient_annual_history:0
+KKO.AX,KKO,Kinetiko Energy Limited,market_cap,below_min_market_cap:27388712
+KLI.AX,KLI,Killi Resources Limited,market_cap,below_min_market_cap:49887403
+KLR.AX,KLR,Kaili Resources Limited,market_cap,below_min_market_cap:5533338
+KLV.AX,KLV,Klevo Group Limited,market_cap,below_min_market_cap:44647909
+KM1.AX,KM1,Kali Metals Limited,market_cap,below_min_market_cap:9458389
+KNG.AX,KNG,Kingsland Minerals Ltd,market_cap,below_min_market_cap:3282462
+KNI.AX,KNI,Kuniko Limited,market_cap,below_min_market_cap:2429772
+KNO.AX,KNO,Knosys Limited,market_cap,below_min_market_cap:2562234
+KOA.AX,KOA,The Koala Company Limited,financial_data,insufficient_annual_history:1
+KOB.AX,KOB,Koba Resources Limited,market_cap,below_min_market_cap:2633958
+KOV.AX,KOV,Korvest Ltd,expected_fcf,expected_fcf_not_positive
+KP2.AX,KP2,Kore Potash plc,financial_data,ttm_ebitda_not_positive
+KPO.AX,KPO,Kalina Power Limited,market_cap,below_min_market_cap:26208659
+KRM.AX,KRM,Kingsrose Mining Limited,market_cap,below_min_market_cap:8436481
+KRR.AX,KRR,King River Resources Limited,financial_data,insufficient_annual_history:0
+KSL.AX,KSL,Kina Securities Limited,identity,excluded_sector:Financial Services
+KSN.AX,KSN,Kingston Resources Limited,market_cap,below_min_market_cap:21583082
+KTA.AX,KTA,Krakatoa Resources Limited,market_cap,below_min_market_cap:3975753
+KTK.AX,KTK,KTEK Aerosystems Ltd,market_cap,below_min_market_cap:9715819
+KYN.AX,KYN,Kyron Capital Group,identity,excluded_sector:Financial Services
+KYP.AX,KYP,Kinatico Ltd,market_cap,below_min_market_cap:35944866
+KZR.AX,KZR,Kalamazoo Resources Limited,market_cap,below_min_market_cap:35921607
+L1G.AX,L1G,L1 Group Limited,identity,excluded_sector:Financial Services
+L1M.AX,L1M,Lightning Minerals Ltd,market_cap,below_min_market_cap:1856569
+LAC.AX,LAC,Lac Gold Limited,financial_data,insufficient_annual_history:1
+LAM.AX,LAM,Laramide Resources Ltd.,financial_data,ttm_ebitda_not_positive
+LAT.AX,LAT,Latitude 66 Limited,market_cap,below_min_market_cap:10550609
+LBL.AX,LBL,LaserBond Limited,market_cap,below_min_market_cap:38786860
+LCE.AX,LCE,London City Equities Limited,identity,excluded_sector:Financial Services
+LCL.AX,LCL,LCL Resources Limited,market_cap,below_min_market_cap:7145393
+LCY.AX,LCY,Legacy Iron Ore Limited,market_cap,below_min_market_cap:32145820
+LDR.AX,LDR,Lode Resources Ltd,market_cap,below_min_market_cap:8822064
+LDX.AX,LDX,Lumos Diagnostics Holdings Limited,market_cap,below_min_market_cap:44904816
+LEG.AX,LEG,Legend Mining Limited,market_cap,below_min_market_cap:15355519
+LEL.AX,LEL,LE Minerals Limited,market_cap,below_min_market_cap:18809536
+LEX.AX,LEX,Lefroy Exploration Limited,market_cap,below_min_market_cap:12962744
+LFG.AX,LFG,Liberty Financial Group Limited,identity,excluded_sector:Financial Services
+LFS.AX,LFS,Latitude Group Holdings Limited,identity,excluded_sector:Financial Services
+LFT.AX,LFT,Li-FT Power Ltd.,financial_data,ttm_ebitda_not_positive
+LGI.AX,LGI,LGI Limited,expected_fcf,expected_fcf_not_positive
+LGM.AX,LGM,Legacy Minerals Holdings Limited,market_cap,below_min_market_cap:13047555
+LGP.AX,LGP,Little Green Pharma Ltd,market_cap,below_min_market_cap:35989589
+LIN.AX,LIN,Lindian Resources Limited,financial_data,insufficient_annual_history:1
+LIO.AX,LIO,Lion Energy Limited,market_cap,below_min_market_cap:2977981
+LIS.AX,LIS,Li-S Energy Limited,financial_data,insufficient_annual_history:1
+LIT.AX,LIT,Livium Ltd,market_cap,below_min_market_cap:7547843
+LKE.AX,LKE,Lake Resources NL,market_cap,below_min_market_cap:40468349
+LKO.AX,LKO,Lakes Blue Energy NL,market_cap,below_min_market_cap:11195182
+LKY.AX,LKY,Locksley Resources Limited,market_cap,below_min_market_cap:12867322
+LLC.AX,LLC,Lendlease Group,expected_fcf,expected_fcf_not_positive
+LM1.AX,LM1,Leeuwin Metals Ltd,market_cap,below_min_market_cap:15582681
+LM8.AX,LM8,Lunnon Metals Limited,market_cap,below_min_market_cap:44932060
+LMG.AX,LMG,Latrobe Magnesium Limited,market_cap,below_min_market_cap:34088364
+LML.AX,LML,Lincoln Minerals Limited,market_cap,below_min_market_cap:17268828
+LMS.AX,LMS,Litchfield Minerals Limited,market_cap,below_min_market_cap:6550009
+LNQ.AX,LNQ,LinQ Minerals Limited,financial_data,insufficient_annual_history:1
+LOT.AX,LOT,Lotus Resources Limited,financial_data,insufficient_annual_history:0
+LPE.AX,LPE,Locality Planning Energy Holdings Limited,market_cap,below_min_market_cap:14432911
+LPM.AX,LPM,Lithium Plus Minerals Ltd,market_cap,below_min_market_cap:9867430
+LRD.AX,LRD,Lord Resources Limited,market_cap,below_min_market_cap:1517140
+LRK.AX,LRK,LARK Distilling Co. Ltd.,market_cap,below_min_market_cap:49566028
+LRM.AX,LRM,Lion Rock Minerals Ltd,market_cap,below_min_market_cap:26543130
+LRV.AX,LRV,Larvotto Resources Limited,financial_data,insufficient_annual_history:0
+LSA.AX,LSA,Lachlan Star Limited,market_cap,below_min_market_cap:19331512
+LSR.AX,LSR,Lodestar Minerals Limited,market_cap,below_min_market_cap:3924404
+LTP.AX,LTP,LTR Pharma Limited,market_cap,below_min_market_cap:41508441
+LTR.AX,LTR,Liontown Limited,financial_data,insufficient_annual_history:2
+LU7.AX,LU7,Lithium Universe Limited,market_cap,below_min_market_cap:2487726
+LUX.AX,LUX,Lux Copper Corp. Ltd,market_cap,below_min_market_cap:13935511
+LVE.AX,LVE,Love Group Global Ltd,market_cap,below_min_market_cap:3203438
+LYC.AX,LYC,Lynas Rare Earths Limited,expected_fcf,expected_fcf_not_positive
+M24.AX,M24,Mamba Exploration Limited,market_cap,below_min_market_cap:18171623
+M2M.AX,M2M,Mt Malcolm Mines NL,market_cap,below_min_market_cap:2612838
+M2R.AX,M2R,Miramar Resources Limited,market_cap,below_min_market_cap:3719541
+M3M.AX,M3M,M3 Mining Limited,market_cap,below_min_market_cap:2200267
+M4M.AX,M4M,Macro Metals Limited,market_cap,below_min_market_cap:14638891
+M79.AX,M79,Mammoth Minerals Limited,market_cap,below_min_market_cap:11431483
+M7T.AX,M7T,Mach7 Technologies Limited,market_cap,below_min_market_cap:37145896
+M96.AX,M96,Maverick Minerals Australia Ltd,market_cap,below_min_market_cap:9984958
+MAF.AX,MAF,MA Financial Group Limited,identity,excluded_sector:Financial Services
+MAG.AX,MAG,Magmatic Resources Limited,market_cap,below_min_market_cap:5292214
+MAM.AX,MAM,Microequities Asset Management Group Limited,identity,excluded_sector:Financial Services
+MAN.AX,MAN,Mandrake Resources Limited,market_cap,below_min_market_cap:6609694
+MAP.AX,MAP,Microba Life Sciences Limited,market_cap,below_min_market_cap:17609800
+MAQ.AX,MAQ,Macquarie Technology Group Limited,expected_fcf,expected_fcf_not_positive
+MAT.AX,MAT,Matsa Resources Limited,market_cap,below_min_market_cap:30061929
+MAY.AX,MAY,Melbana Energy Limited,market_cap,below_min_market_cap:7472278
+MBG.AX,MBG,MB Gold Limited,market_cap,below_min_market_cap:7289806
+MBH.AX,MBH,Maggie Beer Holdings Limited,market_cap,below_min_market_cap:16817288
+MBK.AX,MBK,Metal Bank Limited,market_cap,below_min_market_cap:4543234
+MC2.AX,MC2,Marimaca Copper Corp.,financial_data,ttm_ebitda_not_positive
+MCA.AX,MCA,Murray Cod Australia Limited,market_cap,below_min_market_cap:23670466
+MCM.AX,MCM,MC Mining Limited,financial_data,ttm_ebitda_not_positive
+MCO.AX,MCO,Myeco Group Ltd,market_cap,below_min_market_cap:5391626
+MCP.AX,MCP,McPherson's Limited,market_cap,below_min_market_cap:14220477
+MDI.AX,MDI,Middle Island Resources Limited,market_cap,below_min_market_cap:3925139
+MDX.AX,MDX,Mindax Limited,financial_data,insufficient_annual_history:0
+MEC.AX,MEC,Morphic Ethical Equities Fund Limited,identity,excluded_sector:Financial Services
+MEG.AX,MEG,Megado Minerals Limited,market_cap,below_min_market_cap:2877436
+MEI.AX,MEI,Meteoric Resources Limited,financial_data,insufficient_annual_history:0
+MEK.AX,MEK,Meeka Metals Limited,financial_data,insufficient_annual_history:0
+MEL.AX,MEL,Metgasco Limited,market_cap,below_min_market_cap:241980
+MEU.AX,MEU,Marmota Limited,financial_data,insufficient_annual_history:0
+MEX.AX,MEX,Minerals Exploration Limited,market_cap,below_min_market_cap:3666225
+MFD.AX,MFD,Mayfield Childcare Limited,market_cap,below_min_market_cap:10431476
+MGA.AX,MGA,MetalsGrove Mining Limited,market_cap,below_min_market_cap:7979627
+MGH.AX,MGH,MAAS Group Holdings Limited,expected_fcf,expected_fcf_not_positive
+MGL.AX,MGL,Magontec Limited,market_cap,below_min_market_cap:8203361
+MGR.AX,MGR,Mirvac Group,identity,excluded_industry:reit
+MGT.AX,MGT,Magnetite Mines Limited,market_cap,below_min_market_cap:1397486
+MGU.AX,MGU,Magnum Mining and Exploration Limited,market_cap,below_min_market_cap:10580338
+MGX.AX,MGX,MGX Resources Limited,market_cap,market_cap_unavailable
+MHC.AX,MHC,Manhattan Gold Corporation Limited,market_cap,below_min_market_cap:6441467
+MHK.AX,MHK,Metal Hawk Limited,market_cap,below_min_market_cap:12954982
+MHM.AX,MHM,Mount Hope Mining Limited,market_cap,below_min_market_cap:5131820
+MI6.AX,MI6,Minerals 260 Limited,financial_data,insufficient_annual_history:0
+MIO.AX,MIO,Macarthur Minerals Limited,market_cap,below_min_market_cap:5252777
+MKR.AX,MKR,Manuka Resources Limited,financial_data,ttm_revenue_unavailable
+ML8.AX,ML8,Moonlight Resources Limited,market_cap,below_min_market_cap:6383946
+MLS.AX,MLS,Metals Australia Ltd,market_cap,below_min_market_cap:7710427
+MM1.AX,MM1,Midas Minerals Limited,financial_data,insufficient_annual_history:0
+MM8.AX,MM8,Medallion Metals Limited,financial_data,ttm_ebitda_not_positive
+MMA.AX,MMA,Maronan Metals Limited,financial_data,insufficient_annual_history:0
+MME.AX,MME,MoneyMe Limited,identity,excluded_sector:Financial Services
+MML.AX,MML,McLaren Minerals Limited,market_cap,below_min_market_cap:1331562
+MMR.AX,MMR,MEC Resources Limited,market_cap,below_min_market_cap:2511841
+MMS.AX,MMS,McMillan Shakespeare Limited,expected_fcf,expected_fcf_not_positive
+MNB.AX,MNB,Minbos Resources Limited,market_cap,below_min_market_cap:19752096
+MNC.AX,MNC,Merino & Co. Limited,market_cap,below_min_market_cap:4446522
+MNE.AX,MNE,Macallum New Energy Limited,market_cap,below_min_market_cap:18532303
+MNO.AX,MNO,MANGO METALS LIMITED,identity,quote_type:NONE
+MNV.AX,MNV,Monvia Limited,financial_data,insufficient_annual_history:0
+MOH.AX,MOH,Moho Resources Limited,market_cap,below_min_market_cap:2089435
+MOM.AX,MOM,Moab Minerals Limited,market_cap,below_min_market_cap:1368679
+MOV.AX,MOV,MOVE Logistics Group Limited,market_cap,below_min_market_cap:12606760
+MP1.AX,MP1,Megaport Limited,expected_fcf,expected_fcf_not_positive
+MPK.AX,MPK,Many Peaks Minerals Limited,financial_data,insufficient_annual_history:1
+MPL.AX,MPL,Medibank Private Limited,identity,excluded_sector:Financial Services
+MPP.AX,MPP,Metro Performance Glass Limited,market_cap,below_min_market_cap:20406510
+MPR.AX,MPR,MPR Australia Limited,market_cap,below_min_market_cap:1131793
+MPW.AX,MPW,Metal Powder Works Limited,financial_data,ttm_ebitda_not_positive
+MPX.AX,MPX,Mustera Property Group Limited,market_cap,below_min_market_cap:10153905
+MQG.AX,MQG,Macquarie Group Limited,market_cap,market_cap_unavailable
+MQR.AX,MQR,Marquee Resources Limited,market_cap,below_min_market_cap:1496044
+MRD.AX,MRD,Mount Ridley Mines Limited,market_cap,below_min_market_cap:35839940
+MRQ.AX,MRQ,MRG Metals Ltd,market_cap,below_min_market_cap:2383585
+MRT.AX,MRT,Maritana Minerals Limited,expected_fcf,expected_fcf_not_positive
+MRZ.AX,MRZ,Mont Royal Resources Limited,market_cap,below_min_market_cap:6719003
+MSB.AX,MSB,Mesoblast Limited,financial_data,ttm_ebitda_not_positive
+MSG.AX,MSG,MCS Services Limited,market_cap,below_min_market_cap:521864
+MSI.AX,MSI,Multistack International Limited,market_cap,below_min_market_cap:269304
+MSX.AX,MSX,Miro Sciences Ltd,market_cap,below_min_market_cap:11549879
+MTH.AX,MTH,Mithril Silver and Gold Limited,market_cap,below_min_market_cap:17904191
+MTL.AX,MTL,Mantle Minerals Limited,market_cap,below_min_market_cap:4763643
+MTM.AX,MTM,Metallium Limited,financial_data,insufficient_annual_history:0
+MTS.AX,MTS,Metcash Limited,market_cap,market_cap_unavailable
+MVL.AX,MVL,Marvel Gold Limited,market_cap,below_min_market_cap:5729386
+MVP.AX,MVP,Medical Developments International Limited,market_cap,below_min_market_cap:31904031
+MX1.AX,MX1,Micro-X Limited,market_cap,below_min_market_cap:11404149
+MXO.AX,MXO,Motio Limited,market_cap,below_min_market_cap:12708989
+MYG.AX,MYG,Mayfield Group Holdings Limited,expected_fcf,expected_fcf_not_positive
+MYR.AX,MYR,Myer Holdings Limited,market_cap,market_cap_unavailable
+MYS.AX,MYS,MyState Limited,identity,excluded_sector:Financial Services
+MYX.AX,MYX,Mayne Pharma Group Limited,expected_fcf,expected_fcf_not_positive
+N1H.AX,N1H,N1 Holdings Limited,identity,excluded_sector:Financial Services
+NAB.AX,NAB,National Australia Bank Limited,identity,excluded_sector:Financial Services
+NAE.AX,NAE,New Age Exploration Limited,market_cap,below_min_market_cap:2287815
+NAG.AX,NAG,Nagambie Resources Limited,market_cap,below_min_market_cap:10149851
+NC1.AX,NC1,NICO Resources Limited,market_cap,below_min_market_cap:7207287
+NC6.AX,NC6,Nanollose Limited,market_cap,below_min_market_cap:17274054
+NDO.AX,NDO,Nido Education Limited,market_cap,below_min_market_cap:41846739
+NES.AX,NES,Nelson Resources Limited,market_cap,below_min_market_cap:3667926
+NFL.AX,NFL,Norfolk Metals Limited,market_cap,below_min_market_cap:7974431
+NFM.AX,NFM,New Frontier Minerals Limited,market_cap,below_min_market_cap:4579285
+NGI.AX,NGI,Navigator Global Investments Limited,identity,excluded_sector:Financial Services
+NGS.AX,NGS,Nutritional Growth Solutions Ltd.,market_cap,below_min_market_cap:12698796
+NGX.AX,NGX,NGX Limited,market_cap,below_min_market_cap:6713535
+NGY.AX,NGY,NuEnergy Gas Limited,market_cap,below_min_market_cap:36876639
+NH3.AX,NH3,NH3 Clean Energy Limited,market_cap,below_min_market_cap:43167379
+NHE.AX,NHE,Noble Helium Limited,market_cap,below_min_market_cap:22677529
+NHF.AX,NHF,nib holdings limited,identity,excluded_sector:Financial Services
+NHU.AX,NHU,Neu Horizon Uranium Limited,market_cap,below_min_market_cap:5899719
+NIM.AX,NIM,Nimy Resources Limited,market_cap,below_min_market_cap:6112331
+NL8.AX,NL8,NOL8 Ltd,financial_data,ttm_ebitda_not_positive
+NMD.AX,NMD,Normandy Minerals Limited,market_cap,below_min_market_cap:14421409
+NME.AX,NME,Nex Metals Explorations Limited,market_cap,below_min_market_cap:2250913
+NMG.AX,NMG,New Murchison Gold Limited,financial_data,insufficient_annual_history:1
+NMR.AX,NMR,Native Mineral Resources Holdings Limited,market_cap,below_min_market_cap:35943190
+NMT.AX,NMT,Neometals Ltd,market_cap,below_min_market_cap:10383399
+NNL.AX,NNL,Nordic Resources Limited,market_cap,below_min_market_cap:42701302
+NOL.AX,NOL,NobleOak Life Limited,identity,excluded_sector:Financial Services
+NOR.AX,NOR,Norwood Systems Limited,market_cap,below_min_market_cap:5346886
+NOV.AX,NOV,Novatti Group Limited,market_cap,below_min_market_cap:5836390
+NOX.AX,NOX,Noxopharm Limited,market_cap,below_min_market_cap:7508748
+NPM.AX,NPM,NewPeak Metals Limited,market_cap,below_min_market_cap:2410086
+NRL.AX,NRL,Northstone Resources Limited,market_cap,below_min_market_cap:10834748
+NRX.AX,NRX,Noronex Limited,market_cap,below_min_market_cap:5364419
+NRZ.AX,NRZ,NeuRizer Ltd.,market_cap,below_min_market_cap:2464935
+NS1.AX,NS1,Nodestream Ltd,market_cap,below_min_market_cap:3976917
+NSM.AX,NSM,North Stawell Minerals Limited,market_cap,below_min_market_cap:4350691
+NTD.AX,NTD,NTAW Holdings Limited,market_cap,below_min_market_cap:19913742
+NTI.AX,NTI,Neurotech International Limited,market_cap,below_min_market_cap:16242462
+NTM.AX,NTM,NT Minerals Limited,market_cap,below_min_market_cap:2751327
+NTU.AX,NTU,Northern Minerals Limited,financial_data,insufficient_annual_history:2
+NUC.AX,NUC,Nuchev Limited,market_cap,below_min_market_cap:5163948
+NUZ.AX,NUZ,Neurizon Therapeutics Limited,market_cap,below_min_market_cap:33800111
+NVA.AX,NVA,Nova Minerals Corp,financial_data,ttm_ebitda_not_positive
+NVO.AX,NVO,Novo Resources Corp.,market_cap,below_min_market_cap:16809504
+NVQ.AX,NVQ,NoviqTech Limited,market_cap,below_min_market_cap:10412740
+NVU.AX,NVU,Nanoveu Limited,market_cap,below_min_market_cap:30075883
+NVX.AX,NVX,NOVONIX Limited,financial_data,ttm_ebitda_not_positive
+NWL.AX,NWL,Netwealth Group Limited,identity,excluded_sector:Financial Services
+NWM.AX,NWM,Norwest Minerals Limited,market_cap,below_min_market_cap:3911498
+NX1.AX,NX1,Nexalis Therapeutics Limited,market_cap,below_min_market_cap:1333178
+NXD.AX,NXD,NextEd Group Limited,market_cap,below_min_market_cap:9572334
+NXG.AX,NXG,NexGen Energy Ltd.,financial_data,ttm_ebitda_not_positive
+NXM.AX,NXM,Nexus Minerals Limited,market_cap,below_min_market_cap:18589210
+NXN.AX,NXN,Nexsen Limited,market_cap,below_min_market_cap:17294194
+NXT.AX,NXT,NEXTDC Limited,expected_fcf,expected_fcf_not_positive
+NYM.AX,NYM,Narryer Metals Limited,market_cap,below_min_market_cap:6817364
+NYR.AX,NYR,Nyrada Inc.,financial_data,insufficient_annual_history:0
+OAK.AX,OAK,Oakridge International Limited,market_cap,below_min_market_cap:1538358
+OB1.AX,OB1,Orbminco Limited,market_cap,below_min_market_cap:3113822
+OBL.AX,OBL,Omni Bridgeway Limited,identity,excluded_sector:Financial Services
+OBT.AX,OBT,Orbit Resources Limited,market_cap,below_min_market_cap:6147526
+OCC.AX,OCC,Orthocell Limited,financial_data,ttm_ebitda_not_positive
+OCN.AX,OCN,Oceana Metals Limited,market_cap,below_min_market_cap:41315717
+OCT.AX,OCT,Octava Minerals Limited,market_cap,below_min_market_cap:1672622
+ODA.AX,ODA,Orcoda Limited,market_cap,below_min_market_cap:8891611
+ODE.AX,ODE,Odessa Minerals Limited,market_cap,below_min_market_cap:14807310
+ODY.AX,ODY,Odyssey Gold Limited,market_cap,below_min_market_cap:20470270
+OEC.AX,OEC,Orbital Corporation Limited,market_cap,below_min_market_cap:10270902
+OEL.AX,OEL,Otto Energy Limited,market_cap,below_min_market_cap:11684305
+OEQ.AX,OEQ,Orion Equities Limited,identity,excluded_sector:Financial Services
+OFX.AX,OFX,OFX Group Limited,identity,excluded_sector:Financial Services
+OIL.AX,OIL,Optiscan Imaging Limited,financial_data,ttm_ebitda_not_positive
+OKJ.AX,OKJ,Oakajee Corporation Limited,market_cap,below_min_market_cap:3011263
+OLI.AX,OLI,Oliver's Real Food Limited,market_cap,below_min_market_cap:2492837
+OLL.AX,OLL,OpenLearning Limited,market_cap,below_min_market_cap:5187208
+OLY.AX,OLY,Olympio Metals Limited,market_cap,below_min_market_cap:3334481
+OM1.AX,OM1,Omnia Metals Group Ltd,market_cap,below_min_market_cap:2679767
+OMA.AX,OMA,Omega Oil & Gas Limited,financial_data,insufficient_annual_history:2
+OMH.AX,OMH,OM Materials Holdings Limited,expected_fcf,expected_fcf_not_positive
+OMX.AX,OMX,Orange Minerals NL,market_cap,below_min_market_cap:6851038
+ONE.AX,ONE,Oneview Healthcare PLC,financial_data,ttm_ebitda_not_positive
+OR3.AX,OR3,Ore Resources Limited,market_cap,below_min_market_cap:17486386
+ORD.AX,ORD,Ordell Minerals Limited,market_cap,below_min_market_cap:24585319
+ORN.AX,ORN,Orion Minerals Limited,financial_data,insufficient_annual_history:0
+ORP.AX,ORP,Orpheus Uranium Limited,market_cap,below_min_market_cap:25277253
+ORT.AX,ORT,ORTMINLTD FPO [ORT],market_cap,below_min_market_cap:19447592
+OSL.AX,OSL,OncoSil Medical Limited,market_cap,below_min_market_cap:13295026
+OSM.AX,OSM,Osmond Resources Limited,financial_data,insufficient_annual_history:2
+OSS.AX,OSS,Ocean Sciences Ltd,market_cap,below_min_market_cap:2059834
+OSX.AX,OSX,Osteopore Limited,market_cap,below_min_market_cap:1370375
+OVT.AX,OVT,Ovanti Limited,market_cap,below_min_market_cap:1074485
+OWL.AX,OWL,Overwatch Technologies Limited,market_cap,below_min_market_cap:7561249
+OZM.AX,OZM,OzAurum Resources Limited,market_cap,below_min_market_cap:16231161
+OZZ.AX,OZZ,Ozz Resources Limited,market_cap,below_min_market_cap:3975584
+P1E.AX,P1E,Pure One Corporation Limited,market_cap,below_min_market_cap:8300144
+PAB.AX,PAB,Patrys Limited,market_cap,below_min_market_cap:5077846
+PAC.AX,PAC,Pacific Current Group Limited,identity,excluded_sector:Financial Services
+PAR.AX,PAR,Paradigm Biopharmaceuticals Limited,financial_data,ttm_ebitda_not_positive
+PAT.AX,PAT,Patriot Resources Limited,market_cap,below_min_market_cap:8956891
+PBH.AX,PBH,PointsBet Holdings Limited,financial_data,ttm_ebitda_not_positive
+PBL.AX,PBL,Parabellum Resources Limited,market_cap,below_min_market_cap:2092532
+PC2.AX,PC2,PC Gold Limited,financial_data,insufficient_annual_history:1
+PCG.AX,PCG,Pengana Capital Group Limited,identity,excluded_sector:Financial Services
+PCK.AX,PCK,PainChek Limited,market_cap,below_min_market_cap:8406359
+PCL.AX,PCL,Pancontinental Energy NL,market_cap,below_min_market_cap:32742677
+PCP.AX,PCP,Powerhouse Capital Partners Ltd,identity,excluded_sector:Financial Services
+PDI.AX,PDI,PDI Gold Limited,financial_data,insufficient_annual_history:0
+PDN.AX,PDN,Paladin Energy Ltd,expected_fcf,expected_fcf_not_positive
+PEB.AX,PEB,Pacific Edge Limited,financial_data,ttm_ebitda_not_positive
+PEC.AX,PEC,Perpetual Resources Limited,market_cap,below_min_market_cap:6424794
+PEN.AX,PEN,Peninsula Energy Limited,financial_data,ttm_ebitda_not_positive
+PER.AX,PER,Percheron Therapeutics Limited,market_cap,below_min_market_cap:3916785
+PET.AX,PET,Phoslock Environmental Technologies Limited,market_cap,below_min_market_cap:2467297
+PFE.AX,PFE,Pantera Minerals Limited,market_cap,below_min_market_cap:4650711
+PFG.AX,PFG,Prime Financial Group Limited,identity,excluded_sector:Financial Services
+PFM.AX,PFM,Platformo Ltd,market_cap,below_min_market_cap:687560
+PFT.AX,PFT,Pure Foods Tasmania Limited,market_cap,below_min_market_cap:3609532
+PGC.AX,PGC,Paragon Care Limited,expected_fcf,expected_fcf_not_positive
+PGD.AX,PGD,Peregrine Gold Limited,market_cap,below_min_market_cap:8731797
+PGL.AX,PGL,Pilbara Gold Limited,financial_data,insufficient_annual_history:0
+PGM.AX,PGM,Platina Resources Limited,market_cap,below_min_market_cap:8641041
+PGY.AX,PGY,Pilot Energy Limited,market_cap,below_min_market_cap:4447571
+PHO.AX,PHO,PhosCo Ltd,financial_data,insufficient_annual_history:0
+PHX.AX,PHX,Pharmx Technologies Limited,market_cap,below_min_market_cap:32145127
+PIL.AX,PIL,PEPPERMINT FPO [PIL],market_cap,market_cap_unavailable
+PIM.AX,PIM,Pinnacle Minerals Limited,market_cap,below_min_market_cap:4184353
+PIQ.AX,PIQ,Proteomics International Laboratories Ltd,market_cap,below_min_market_cap:7381181
+PKD.AX,PKD,PARKD Limited,market_cap,below_min_market_cap:4082904
+PKO.AX,PKO,Peako Limited,market_cap,below_min_market_cap:13753855
+PKP.AX,PKP,Peak Processing Limited,market_cap,below_min_market_cap:12347670
+PKY.AX,PKY,Pathkey.AI Ltd,market_cap,below_min_market_cap:12461816
+PL3.AX,PL3,Patagonia Lithium Limited,market_cap,below_min_market_cap:11439546
+PL9.AX,PL9,Prairie Lithium Limited,market_cap,below_min_market_cap:19034228
+PLA.AX,PLA,Pacific Lime and Cement Limited,financial_data,insufficient_annual_history:1
+PLC.AX,PLC,PLC Resources Limited,market_cap,below_min_market_cap:3934577
+PLG.AX,PLG,Pearl Gull Iron Limited,market_cap,below_min_market_cap:4175971
+PLT.AX,PLT,Plenti Group Limited,identity,excluded_sector:Financial Services
+PLY.AX,PLY,PlaySide Studios Limited,market_cap,below_min_market_cap:31383454
+PM1.AX,PM1,Palisade Metals Ltd,market_cap,below_min_market_cap:7406202
+PMM.AX,PMM,Pioneer Minerals Limited,market_cap,below_min_market_cap:8631984
+PMT.AX,PMT,PMET Resources Inc.,financial_data,ttm_ebitda_not_positive
+PNC.AX,PNC,Pioneer Credit Limited,identity,excluded_sector:Financial Services
+PNI.AX,PNI,Pinnacle Investment Management Group Limited,identity,excluded_sector:Financial Services
+PNN.AX,PNN,Power Minerals Limited,market_cap,below_min_market_cap:43858762
+PNT.AX,PNT,Panther Metals Ltd,market_cap,below_min_market_cap:1613696
+POD.AX,POD,Podium Minerals Limited,market_cap,below_min_market_cap:15418445
+POL.AX,POL,Polymetals Resources Ltd,financial_data,insufficient_annual_history:2
+POW.AX,POW,Powerhaus Uranium Limited,market_cap,below_min_market_cap:8420583
+PPE.AX,PPE,Peoplein Limited,market_cap,below_min_market_cap:27002374
+PPK.AX,PPK,PPK Group Limited,market_cap,below_min_market_cap:17643366
+PPL.AX,PPL,Pureprofile Ltd,market_cap,below_min_market_cap:28680975
+PPM.AX,PPM,Pepper Money Limited,identity,excluded_sector:Financial Services
+PPS.AX,PPS,Praemium Limited,identity,excluded_sector:Financial Services
+PPT.AX,PPT,Perpetual Limited,identity,excluded_sector:Financial Services
+PPY.AX,PPY,Papyrus Australia Limited,market_cap,below_min_market_cap:4405175
+PR1.AX,PR1,Pure Resources Limited,market_cap,below_min_market_cap:9661776
+PRB.AX,PRB,PARBO RES FPO [PRB],market_cap,below_min_market_cap:9132029
+PRG.AX,PRG,PRL Global Ltd.,expected_fcf,expected_fcf_not_positive
+PRM.AX,PRM,Prominence Energy Ltd,market_cap,below_min_market_cap:1783237
+PRO.AX,PRO,Prophecy International Holdings Limited,market_cap,below_min_market_cap:3515108
+PRX.AX,PRX,Prodigy Gold NL,market_cap,below_min_market_cap:15651398
+PSC.AX,PSC,Prospect Resources Limited,financial_data,insufficient_annual_history:0
+PSL.AX,PSL,Paterson Resources Ltd,market_cap,below_min_market_cap:14547978
+PTL.AX,PTL,Prestal Holdings Limited,market_cap,below_min_market_cap:2582039
+PTN.AX,PTN,Patronus Resources Limited,market_cap,below_min_market_cap:39943457
+PTR.AX,PTR,PTR Minerals Ltd,market_cap,below_min_market_cap:20565015
+PTX.AX,PTX,Prescient Therapeutics Limited,market_cap,below_min_market_cap:14313190
+PUR.AX,PUR,Pursuit Minerals Limited,market_cap,below_min_market_cap:14667382
+PV1.AX,PV1,Provaris Energy Ltd,market_cap,below_min_market_cap:3753919
+PVT.AX,PVT,Pivotal Metals Limited,market_cap,below_min_market_cap:7794955
+PXR.AX,PXR,Pacific Resources Limited,market_cap,below_min_market_cap:2371170
+PXX.AX,PXX,PolarX Limited,market_cap,below_min_market_cap:26004305
+PYC.AX,PYC,PYC Therapeutics Limited,financial_data,insufficient_annual_history:0
+QAL.AX,QAL,Qualitas Limited,identity,excluded_sector:Financial Services
+QBE.AX,QBE,QBE Insurance Group Limited,identity,excluded_sector:Financial Services
+QEM.AX,QEM,QEM Limited,market_cap,below_min_market_cap:2401527
+QFE.AX,QFE,QuickFee Limited,market_cap,below_min_market_cap:18065981
+QGL.AX,QGL,Quantum Graphite Limited,financial_data,insufficient_annual_history:0
+QML.AX,QML,QMines Limited,market_cap,below_min_market_cap:28875119
+QUE.AX,QUE,Queste Communications Ltd,identity,excluded_sector:Financial Services
+QXR.AX,QXR,QX Resources Limited,market_cap,below_min_market_cap:2848828
+RAC.AX,RAC,Racura Oncology Ltd,financial_data,insufficient_annual_history:0
+RAD.AX,RAD,Radiopharm Theranostics Limited,market_cap,below_min_market_cap:9307593
+RAG.AX,RAG,Ragnar Metals Limited,market_cap,below_min_market_cap:3860559
+RAN.AX,RAN,Range International Limited,market_cap,below_min_market_cap:1919538
+RAP.AX,RAP,Raptor Metals Limited,market_cap,below_min_market_cap:6346696
+RAS.AX,RAS,Ragusa Minerals Limited,market_cap,below_min_market_cap:1566376
+RAU.AX,RAU,Resouro Strategic Metals Inc.,market_cap,below_min_market_cap:14401838
+RB6.AX,RB6,Rubix Resources Limited,market_cap,below_min_market_cap:4047023
+RBR.AX,RBR,RBR Group Limited,market_cap,below_min_market_cap:2500715
+RBX.AX,RBX,Resource Base Limited,market_cap,below_min_market_cap:1833304
+RC1.AX,RC1,Redcastle Resources Limited,market_cap,below_min_market_cap:7104071
+RCE.AX,RCE,Recce Pharmaceuticals Ltd,financial_data,insufficient_annual_history:0
+RCL.AX,RCL,ReadCloud Limited,market_cap,below_min_market_cap:4755090
+RCM.AX,RCM,Rapid Critical Metals Limited,market_cap,below_min_market_cap:11227184
+RCR.AX,RCR,Rincon Resources Limited,market_cap,below_min_market_cap:4471139
+RDM.AX,RDM,Red Metal Limited,market_cap,below_min_market_cap:34006389
+RDN.AX,RDN,Raiden Resources Limited,market_cap,below_min_market_cap:6818147
+RDS.AX,RDS,Redstone Resources Limited,market_cap,below_min_market_cap:1718890
+REC.AX,REC,Hornet Minerals Ltd,market_cap,below_min_market_cap:22764832
+REE.AX,REE,RareX Limited,market_cap,below_min_market_cap:7210849
+REM.AX,REM,RemSense Technologies Limited,market_cap,below_min_market_cap:3209576
+REZ.AX,REZ,Resources & Energy Group Limited,market_cap,below_min_market_cap:4896087
+RFF.AX,RFF,Rural Funds Group,identity,excluded_industry:reit
+RFG.AX,RFG,Retail Food Group Limited,market_cap,below_min_market_cap:33537816
+RFT.AX,RFT,Rectifier Technologies Ltd,market_cap,below_min_market_cap:2732048
+RGL.AX,RGL,Riversgold Limited,market_cap,below_min_market_cap:9942779
+RGN.AX,RGN,Region Group,identity,excluded_industry:reit
+RGS.AX,RGS,RAMSAYSANT DEF SET [RGS],market_cap,market_cap_unavailable
+RGT.AX,RGT,Argent BioPharma Limited,market_cap,below_min_market_cap:1397176
+RHI.AX,RHI,Red Hill Minerals Limited,financial_data,insufficient_annual_history:0
+RHT.AX,RHT,Resonance Health Limited,market_cap,below_min_market_cap:28052205
+RHY.AX,RHY,Rhythm Biosciences Limited,market_cap,below_min_market_cap:13983147
+RIE.AX,RIE,Riedel Resources Limited,market_cap,below_min_market_cap:4358541
+RIM.AX,RIM,Rimfire Pacific Mining Limited,market_cap,below_min_market_cap:15801575
+RIO.AX,RIO,Rio Tinto Group,other,provider_ev_basis_unverifiable:ratio=4.38
+RIV.AX,RIV,Rivco Australia Ltd,financial_data,insufficient_annual_history:1
+RKB.AX,RKB,Rokeby Resources Limited,market_cap,below_min_market_cap:2510689
+RKN.AX,RKN,Reckon Limited,market_cap,below_min_market_cap:30965066
+RKT.AX,RKT,RocketDNA Ltd.,market_cap,below_min_market_cap:15874426
+RLC.AX,RLC,Reedy Lagoon Corporation Limited,market_cap,below_min_market_cap:5036631
+RLF.AX,RLF,RLF AgTech Ltd,market_cap,below_min_market_cap:8332162
+RLG.AX,RLG,RooLife Group Ltd,market_cap,below_min_market_cap:6378413
+RMC.AX,RMC,Resimac Group Limited,identity,excluded_sector:Financial Services
+RMI.AX,RMI,Resource Minerals International Ltd,financial_data,insufficient_annual_history:0
+RML.AX,RML,Resolution Minerals Ltd,market_cap,below_min_market_cap:49533662
+RMX.AX,RMX,Red Mountain Mining Limited,market_cap,below_min_market_cap:7964667
+RMY.AX,RMY,RMA Global Limited,market_cap,below_min_market_cap:5781816
+RNT.AX,RNT,Rent.com.au Limited,market_cap,below_min_market_cap:29964639
+RNU.AX,RNU,Renascor Resources Limited,financial_data,insufficient_annual_history:0
+RNV.AX,RNV,ReNerve Limited,market_cap,below_min_market_cap:7427431
+RNX.AX,RNX,Renegade Exploration Limited,market_cap,below_min_market_cap:1363143
+ROC.AX,ROC,RocketBoots Limited,market_cap,below_min_market_cap:23350746
+ROG.AX,ROG,Red Sky Energy Limited,market_cap,below_min_market_cap:6961526
+RON.AX,RON,Ronin Resources Ltd,market_cap,below_min_market_cap:4254480
+RPL.AX,RPL,Regal Partners Limited,identity,excluded_sector:Financial Services
+RPM.AX,RPM,RPM Automotive Group Limited,market_cap,below_min_market_cap:2152972
+RR1.AX,RR1,Reach Resources Limited,market_cap,below_min_market_cap:9593635
+RRE.AX,RRE,Right Resources Limited,market_cap,below_min_market_cap:6480163
+RRR.AX,RRR,Revolver Resources Holdings Ltd,market_cap,below_min_market_cap:11120873
+RTG.AX,RTG,RTG Mining Inc.,market_cap,below_min_market_cap:31607374
+RTH.AX,RTH,RAS Technology Holdings Limited,market_cap,below_min_market_cap:32640875
+RTR.AX,RTR,Rumble Resources Limited,market_cap,below_min_market_cap:15730302
+RVT.AX,RVT,Richmond Vanadium Technology Limited,market_cap,below_min_market_cap:9721491
+RWD.AX,RWD,Reward Minerals Ltd,market_cap,below_min_market_cap:5363387
+RWL.AX,RWL,Rubicon Water Limited,market_cap,below_min_market_cap:43447951
+RXL.AX,RXL,Rox Resources Limited,financial_data,insufficient_annual_history:0
+RZI.AX,RZI,Raiz Invest Limited,market_cap,below_min_market_cap:27763438
+S2R.AX,S2R,S2 Resources Ltd,market_cap,below_min_market_cap:22756265
+S66.AX,S66,Star Combo Pharma Limited,market_cap,below_min_market_cap:12454957
+SAN.AX,SAN,Sagalio Energy Limited,market_cap,below_min_market_cap:1550047
+SAU.AX,SAU,SIGMA LITHIUM CORPORATION,identity,quote_type:NONE
+SBK.AX,SBK,Silverback Minerals Limited,market_cap,below_min_market_cap:1679400
+SBM.AX,SBM,St Barbara Limited,financial_data,ttm_ebitda_not_positive
+SBR.AX,SBR,Sabre Resources Limited,market_cap,below_min_market_cap:3011268
+SBZ.AX,SBZ,Schoolblazer Limited,identity,excluded_sector:Financial Services
+SCG.AX,SCG,Scentre Group,identity,excluded_industry:reit
+SCN.AX,SCN,Scorpion Minerals Limited,market_cap,below_min_market_cap:6067768
+SCP.AX,SCP,Scalare Partners Holdings Limited,market_cap,below_min_market_cap:5538014
+SCX.AX,SCX,SCX.ai Holdings Limited,market_cap,below_min_market_cap:25532985
+SDF.AX,SDF,Steadfast Group Limited,identity,excluded_sector:Financial Services
+SDR.AX,SDR,SiteMinder Limited,financial_data,ttm_ebitda_not_positive
+SDV.AX,SDV,SciDev Limited,market_cap,below_min_market_cap:18778509
+SEA.AX,SEA,Sea Forest Limited,financial_data,ttm_ebitda_not_positive
+SEN.AX,SEN,Senetas Corporation Limited,market_cap,below_min_market_cap:31988773
+SEQ.AX,SEQ,Sequoia Financial Group Limited,identity,excluded_sector:Financial Services
+SER.AX,SER,Strategic Energy Resources Limited,market_cap,below_min_market_cap:7077778
+SFG.AX,SFG,Seafarms Group Limited,market_cap,below_min_market_cap:6410366
+SFM.AX,SFM,Santa Fe Minerals Limited,market_cap,below_min_market_cap:25199168
+SFX.AX,SFX,Sheffield Resources Limited,market_cap,below_min_market_cap:11998059
+SGA.AX,SGA,Sarytogan Graphite Limited,market_cap,below_min_market_cap:9782359
+SGC.AX,SGC,Sinclair Gold Ltd,financial_data,insufficient_annual_history:0
+SGP.AX,SGP,Stockland,identity,excluded_industry:reit
+SGQ.AX,SGQ,St George Mining Limited,financial_data,insufficient_annual_history:0
+SGR.AX,SGR,The Star Entertainment Group Limited,financial_data,ttm_ebitda_not_positive
+SHE.AX,SHE,Stonehorse Energy Limited,market_cap,below_min_market_cap:4507773
+SHG.AX,SHG,Singular Health Group Ltd,market_cap,below_min_market_cap:33287772
+SHM.AX,SHM,Shriro Holdings Limited,market_cap,below_min_market_cap:31163883
+SHN.AX,SHN,Sunshine Metals Limited,financial_data,insufficient_annual_history:0
+SHO.AX,SHO,SportsHero Limited,market_cap,below_min_market_cap:24050672
+SIO.AX,SIO,Simonds Group Limited,market_cap,below_min_market_cap:34369360
+SIS.AX,SIS,Simble Solutions Limited,market_cap,below_min_market_cap:4858604
+SIV.AX,SIV,SIV Capital Limited,market_cap,below_min_market_cap:4677902
+SIX.AX,SIX,Sprintex Limited,market_cap,below_min_market_cap:23876151
+SKC.AX,SKC,SkyCity Entertainment Group Limited,expected_fcf,expected_fcf_not_positive
+SKG.AX,SKG,Storage King Group,identity,excluded_industry:reit
+SKK.AX,SKK,Stakk Limited,financial_data,ttm_ebitda_not_positive
+SKM.AX,SKM,Skylark Minerals Limited,market_cap,below_min_market_cap:37400011
+SKN.AX,SKN,Skin Elements Limited,market_cap,below_min_market_cap:5066658
+SKO.AX,SKO,Serko Limited,financial_data,ttm_ebitda_not_positive
+SKY.AX,SKY,Sky Metals Limited,financial_data,insufficient_annual_history:0
+SLA.AX,SLA,Solara Minerals Ltd,market_cap,below_min_market_cap:5266531
+SLB.AX,SLB,Stelar Metals Limited,market_cap,below_min_market_cap:16141926
+SLD.AX,SLD,"Saluda Medical, Inc.",market_cap,below_min_market_cap:38013406
+SLM.AX,SLM,Solis Minerals Ltd.,market_cap,below_min_market_cap:3152299
+SLS.AX,SLS,Solstice Minerals Limited,financial_data,insufficient_annual_history:0
+SLZ.AX,SLZ,Sultan Resources Limited,market_cap,below_min_market_cap:3372081
+SM1.AX,SM1,Synlait Milk Limited,financial_data,ttm_ebitda_not_positive
+SMI.AX,SMI,Santana Minerals Limited,financial_data,insufficient_annual_history:0
+SMM.AX,SMM,Somerset Minerals Limited,market_cap,below_min_market_cap:5810804
+SMN.AX,SMN,Structural Monitoring Systems Plc,market_cap,below_min_market_cap:34667951
+SMS.AX,SMS,Star Minerals Limited,market_cap,below_min_market_cap:5347308
+SMX.AX,SMX,Strata Minerals Limited,market_cap,below_min_market_cap:3228592
+SNG.AX,SNG,Siren Gold Limited,market_cap,below_min_market_cap:6145526
+SNM.AX,SNM,Sentinel Metals Limited,market_cap,below_min_market_cap:21090123
+SNS.AX,SNS,SenSen Networks Limited,market_cap,below_min_market_cap:17217106
+SNT.AX,SNT,Syntara Limited,market_cap,below_min_market_cap:18113323
+SNX.AX,SNX,Sierra Nevada Gold Inc.,market_cap,below_min_market_cap:29911249
+SOC.AX,SOC,SOCO Corporation Ltd,market_cap,below_min_market_cap:3212216
+SOL.AX,SOL,Washington H. Soul Pattinson and Company Limited,identity,excluded_sector:Financial Services
+SOM.AX,SOM,SomnoMed Limited,market_cap,below_min_market_cap:43421022
+SOP.AX,SOP,Synertec Corporation Limited,market_cap,below_min_market_cap:36257608
+SOR.AX,SOR,Strategic Elements Ltd,identity,excluded_sector:Financial Services
+SP3.AX,SP3,Spectur Limited,market_cap,below_min_market_cap:1643530
+SP8.AX,SP8,StreamPlay Studio Limited,market_cap,below_min_market_cap:4383740
+SPA.AX,SPA,Spacetalk Limited,market_cap,below_min_market_cap:22544407
+SPD.AX,SPD,Southern Palladium Limited,financial_data,insufficient_annual_history:0
+SPG.AX,SPG,SPC Global Holdings Ltd,expected_fcf,expected_fcf_not_positive
+SPL.AX,SPL,Starpharma Holdings Limited,financial_data,ttm_ebitda_not_positive
+SPN.AX,SPN,Sparc Technologies Limited,market_cap,below_min_market_cap:10599395
+SPQ.AX,SPQ,Superior Resources Limited,market_cap,below_min_market_cap:5217343
+SPX.AX,SPX,Spenda Limited,market_cap,below_min_market_cap:1631850
+SQX.AX,SQX,SQX Resources Limited,market_cap,below_min_market_cap:3555552
+SRH.AX,SRH,Saferoads Holdings Limited,market_cap,below_min_market_cap:3282957
+SRJ.AX,SRJ,SRJ Technologies Group Plc,market_cap,below_min_market_cap:3439807
+SRK.AX,SRK,Strike Resources Limited,market_cap,below_min_market_cap:2616241
+SRL.AX,SRL,Sunrise Energy Metals Limited,financial_data,insufficient_annual_history:0
+SRN.AX,SRN,Surefire Resources NL,market_cap,below_min_market_cap:2577872
+SRR.AX,SRR,Sarama Resources Ltd,market_cap,below_min_market_cap:8329947
+SRZ.AX,SRZ,Stellar Resources Limited,financial_data,insufficient_annual_history:0
+SS1.AX,SS1,Sun Silver Limited,financial_data,insufficient_annual_history:0
+SSH.AX,SSH,SSH Group Limited,market_cap,below_min_market_cap:9437356
+SSL.AX,SSL,Sietel Limited,market_cap,below_min_market_cap:45353220
+SST.AX,SST,Steamships Trading Company Limited,market_cap,fx_rate_unavailable:PGK
+STH.AX,STH,StepChange Holdings Limited,market_cap,below_min_market_cap:12990595
+STK.AX,STK,Strickland Metals Limited,financial_data,insufficient_annual_history:0
+STM.AX,STM,Sunstone Metals Limited,market_cap,below_min_market_cap:34606101
+STN.AX,STN,Saturn Metals Limited,financial_data,insufficient_annual_history:0
+STO.AX,STO,Santos Limited,market_cap,market_cap_unavailable
+STP.AX,STP,Step One Clothing Limited,market_cap,below_min_market_cap:15017670
+STV.AX,STV,Swift TV Ltd,market_cap,below_min_market_cap:3820694
+STX.AX,STX,Strike Energy Limited,expected_fcf,expected_fcf_not_positive
+SUH.AX,SUH,Southern Hemisphere Mining Limited,market_cap,below_min_market_cap:16970760
+SUN.AX,SUN,Suncorp Group Limited,identity,excluded_sector:Financial Services
+SVA.AX,SVA,SAVA RESOURCES NL,identity,quote_type:NONE
+SVG.AX,SVG,Savannah Goldfields Limited,market_cap,below_min_market_cap:8857654
+SVL.AX,SVL,Silver Mines Limited,financial_data,ttm_ebitda_not_positive
+SVM.AX,SVM,Sovereign Metals Limited,financial_data,insufficient_annual_history:0
+SVR.AX,SVR,Solvar Limited,identity,excluded_sector:Financial Services
+SVY.AX,SVY,Stavely Minerals Limited,market_cap,below_min_market_cap:8160794
+SWP.AX,SWP,Swoop Holdings Limited,market_cap,below_min_market_cap:13725700
+SX2.AX,SX2,Southern Cross Gold Consolidated Ltd.,financial_data,ttm_ebitda_not_positive
+SYR.AX,SYR,Syrah Resources Limited,market_cap,market_cap_unavailable
+SZH.AX,SZH,Sozohealth Holdings Limited,market_cap,below_min_market_cap:7243149
+T3D.AX,T3D,333D Limited,market_cap,below_min_market_cap:2919817
+T88.AX,T88,Taiton Resources Limited,market_cap,below_min_market_cap:3996700
+T92.AX,T92,Terra Critical Minerals Limited,market_cap,below_min_market_cap:2696942
+TAL.AX,TAL,Talius Group Limited,market_cap,below_min_market_cap:11579199
+TAM.AX,TAM,Tanami Gold NL,financial_data,insufficient_annual_history:0
+TAR.AX,TAR,Taruga Minerals Limited,market_cap,below_min_market_cap:13371832
+TAS.AX,TAS,Tasman Resources Ltd,market_cap,below_min_market_cap:9318872
+TAT.AX,TAT,Tartana Minerals Limited,market_cap,below_min_market_cap:2576041
+TBN.AX,TBN,Tamboran Resources Corporation,financial_data,ttm_ebitda_not_positive
+TCG.AX,TCG,Turaco Gold Limited,financial_data,insufficient_annual_history:0
+TCO.AX,TCO,Transmetro Corporation Limited,market_cap,below_min_market_cap:22915714
+TD1.AX,TD1,TALi Digital Limited,market_cap,below_min_market_cap:6299823
+TDO.AX,TDO,3D Energi Limited,market_cap,below_min_market_cap:27619958
+TEE.AX,TEE,Top End Energy Limited,market_cap,below_min_market_cap:6815501
+TEM.AX,TEM,Tempest Minerals Limited,market_cap,below_min_market_cap:2177048
+TER.AX,TER,TerraCom Limited,market_cap,below_min_market_cap:31207590
+TET.AX,TET,Tetragon Energy Limited,market_cap,below_min_market_cap:6013629
+TFL.AX,TFL,TasFoods Limited,market_cap,below_min_market_cap:1276312
+TG1.AX,TG1,TechGen Metals Ltd,market_cap,below_min_market_cap:2872491
+TG6.AX,TG6,TG Metals Limited,market_cap,below_min_market_cap:14347241
+TGH.AX,TGH,Terragen Holdings Limited,market_cap,below_min_market_cap:7047937
+TGM.AX,TGM,Theta Gold Mines Limited,financial_data,insufficient_annual_history:0
+TGN.AX,TGN,Tungsten Mining NL,financial_data,insufficient_annual_history:0
+THR.AX,THR,Thor Energy Plc,market_cap,below_min_market_cap:4748754
+TIA.AX,TIA,Tian An Australia Limited,market_cap,below_min_market_cap:8841128
+TIO.AX,TIO,Temas Resources Corp.,market_cap,below_min_market_cap:1497275
+TIP.AX,TIP,Teaminvest Private Group Limited,identity,excluded_sector:Financial Services
+TKM.AX,TKM,Trek Metals Limited,market_cap,below_min_market_cap:13036095
+TLG.AX,TLG,Talga Group Ltd,financial_data,ttm_ebitda_not_positive
+TLM.AX,TLM,Talisman Mining Limited,market_cap,below_min_market_cap:9918666
+TLX.AX,TLX,Telix Pharmaceuticals Limited,expected_fcf,expected_fcf_not_positive
+TM1.AX,TM1,Terra Metals Limited,financial_data,insufficient_annual_history:0
+TMB.AX,TMB,Tambourah Metals Limited,market_cap,below_min_market_cap:5600353
+TMK.AX,TMK,TMK Energy Limited,market_cap,below_min_market_cap:17231116
+TML.AX,TML,Timah Resources Limited,market_cap,below_min_market_cap:2922806
+TMS.AX,TMS,Tennant Minerals Limited,market_cap,below_min_market_cap:4928410
+TMX.AX,TMX,Terrain Minerals Limited,market_cap,below_min_market_cap:8152073
+TNC.AX,TNC,True North Copper Limited,market_cap,below_min_market_cap:23069689
+TNM.AX,TNM,Terranova Metals Ltd,market_cap,below_min_market_cap:10806675
+TNY.AX,TNY,Tinybeans Group Limited,market_cap,below_min_market_cap:4253195
+TOK.AX,TOK,Tolu Minerals Limited,financial_data,insufficient_annual_history:0
+TON.AX,TON,Triton Minerals Limited,market_cap,below_min_market_cap:5164609
+TOR.AX,TOR,Torque Metals Limited,financial_data,insufficient_annual_history:0
+TOU.AX,TOU,Tlou Energy Limited,market_cap,below_min_market_cap:2565696
+TPC.AX,TPC,TPC Consolidated Limited,market_cap,below_min_market_cap:32410243
+TR2.AX,TR2,Tali Resources Ltd,market_cap,below_min_market_cap:11029174
+TR8.AX,TR8,Tarrina Resources Limited,market_cap,below_min_market_cap:1683678
+TRA.AX,TRA,Turners Automotive Group Limited,expected_fcf,expected_fcf_not_positive
+TRE.AX,TRE,Toubani Resources Limited,financial_data,insufficient_annual_history:2
+TRI.AX,TRI,TrivarX Limited,market_cap,below_min_market_cap:5318660
+TRJ.AX,TRJ,Trajan Group Holdings Limited,market_cap,below_min_market_cap:25675406
+TRM.AX,TRM,Truscott Mining Corporation Limited,market_cap,below_min_market_cap:5929354
+TRP.AX,TRP,Tissue Repair Ltd,market_cap,below_min_market_cap:4209646
+TRU.AX,TRU,TruScreen Group Limited,market_cap,below_min_market_cap:4830105
+TSK.AX,TSK,Tusker Minerals Ltd,market_cap,below_min_market_cap:3680171
+TSL.AX,TSL,Titanium Sands Limited,market_cap,below_min_market_cap:11097688
+TSO.AX,TSO,Tesoro Gold Ltd,financial_data,insufficient_annual_history:0
+TSR.AX,TSR,Turnstone Resources Ltd,market_cap,below_min_market_cap:2812418
+TTM.AX,TTM,Titan Minerals Limited,financial_data,insufficient_annual_history:0
+TTX.AX,TTX,Tetratherix Limited,financial_data,insufficient_annual_history:1
+TVL.AX,TVL,Touch Ventures Limited,identity,excluded_sector:Financial Services
+TVN.AX,TVN,Tivan Limited,financial_data,insufficient_annual_history:0
+TWE.AX,TWE,Treasury Wine Estates Limited,financial_data,ttm_ebitda_not_positive
+TWL.AX,TWL,Trade Window Holdings Limited,market_cap,below_min_market_cap:10774847
+TWR.AX,TWR,Tower Limited,identity,excluded_sector:Financial Services
+TXR.AX,TXR,TalonX Resources Limited,market_cap,below_min_market_cap:2972694
+TYR.AX,TYR,Tyro Payments Limited,expected_fcf,expected_fcf_not_positive
+TYX.AX,TYX,Tyranna Resources Limited,market_cap,below_min_market_cap:5197774
+TZL.AX,TZL,TZ Limited,market_cap,below_min_market_cap:4286718
+TZN.AX,TZN,Terramin Australia Limited,market_cap,below_min_market_cap:44553789
+UBN.AX,UBN,Urbanise.com Limited,market_cap,below_min_market_cap:32389423
+UCM.AX,UCM,Uscom Limited,market_cap,below_min_market_cap:2055957
+UM1.AX,UM1,Unity Metals Limited,market_cap,below_min_market_cap:11196556
+UNT.AX,UNT,Unith Ltd,market_cap,below_min_market_cap:7292586
+USC.AX,USC,US1 Critical Minerals Limited,market_cap,below_min_market_cap:12686597
+USL.AX,USL,Unico Silver Limited,financial_data,insufficient_annual_history:0
+USM.AX,USM,Union Star Metals Ltd,market_cap,below_min_market_cap:1895038
+VAL.AX,VAL,Valiant Gold Limited,financial_data,insufficient_annual_history:0
+VAN.AX,VAN,Vantage Metals Limited,market_cap,below_min_market_cap:3979932
+VBC.AX,VBC,Verbrec Limited,market_cap,below_min_market_cap:37341317
+VBS.AX,VBS,Vectus Biosystems Limited,market_cap,below_min_market_cap:2375275
+VBX.AX,VBX,VBX Limited,market_cap,below_min_market_cap:24813720
+VCX.AX,VCX,Vicinity Centres,identity,excluded_industry:reit
+VEE.AX,VEE,VEEM Ltd,market_cap,below_min_market_cap:44457793
+VEN.AX,VEN,Vintage Energy Limited,market_cap,below_min_market_cap:1607176
+VFX.AX,VFX,Visionflex Group Limited,market_cap,below_min_market_cap:2001158
+VFY.AX,VFY,Vitrafy Life Sciences Limited,financial_data,ttm_ebitda_not_positive
+VHM.AX,VHM,VHM Limited,market_cap,below_min_market_cap:41065846
+VIG.AX,VIG,Victor Group Holdings Limited,market_cap,below_min_market_cap:20253219
+VIT.AX,VIT,Vitura Health Limited,market_cap,below_min_market_cap:8729476
+VKA.AX,VKA,Viking Mines Limited,market_cap,below_min_market_cap:15269551
+VMC.AX,VMC,Venus Metals Corporation Limited,market_cap,below_min_market_cap:11597438
+VML.AX,VML,Vital Metals Limited,market_cap,below_min_market_cap:13876298
+VMM.AX,VMM,Viridis Mining and Minerals Limited,financial_data,insufficient_annual_history:0
+VMS.AX,VMS,Venari Minerals NL,market_cap,below_min_market_cap:9631172
+VMT.AX,VMT,Vmoto Limited,market_cap,below_min_market_cap:21231745
+VNL.AX,VNL,Vinyl Group Ltd,market_cap,below_min_market_cap:34188069
+VPR.AX,VPR,Volt Group Limited,market_cap,below_min_market_cap:10739310
+VR1.AX,VR1,Vection Technologies Limited,market_cap,below_min_market_cap:16153354
+VR8.AX,VR8,Vanadium Resources Limited,market_cap,below_min_market_cap:11541207
+VRC.AX,VRC,Volt Resources Limited,market_cap,below_min_market_cap:10787304
+VRL.AX,VRL,Verity Resources Limited,market_cap,below_min_market_cap:1940053
+VRS.AX,VRS,Veris Limited,market_cap,below_min_market_cap:15676205
+VSR.AX,VSR,Voltaic Strategic Resources Limited,market_cap,below_min_market_cap:6148311
+VTA.AX,VTA,Vita Resources NL,market_cap,below_min_market_cap:1129316
+VTM.AX,VTM,Victory Metals Limited,financial_data,insufficient_annual_history:0
+VTX.AX,VTX,Vertex Minerals Limited,market_cap,below_min_market_cap:16329567
+VUL.AX,VUL,Vulcan Energy Resources Limited,financial_data,ttm_ebitda_not_positive
+VYS.AX,VYS,Vysarn Limited,expected_fcf,expected_fcf_not_positive
+W2V.AX,W2V,Way 2 Vat Ltd,market_cap,below_min_market_cap:5790983
+WA1.AX,WA1,WA1 Resources Ltd,financial_data,insufficient_annual_history:1
+WAG.AX,WAG,The Australian Wealth Advisors Group Limited,identity,excluded_sector:Financial Services
+WAU.AX,WAU,WA Gold Limited,market_cap,below_min_market_cap:10073776
+WBC.AX,WBC,Westpac Banking Corporation,identity,excluded_sector:Financial Services
+WBT.AX,WBT,Weebit Nano Limited,financial_data,ttm_ebitda_not_positive
+WC1.AX,WC1,West Cobar Metals Limited,market_cap,below_min_market_cap:3581531
+WC8.AX,WC8,Wildcat Resources Limited,financial_data,insufficient_annual_history:0
+WCE.AX,WCE,West Coast Silver Limited,market_cap,below_min_market_cap:16394792
+WCN.AX,WCN,White Cliff Minerals Limited,financial_data,insufficient_annual_history:0
+WDS.AX,WDS,Woodside Energy Group Ltd,expected_fcf,expected_fcf_not_positive
+WEC.AX,WEC,White Energy Company Limited,financial_data,insufficient_annual_history:1
+WEL.AX,WEL,Winchester Energy Limited,market_cap,below_min_market_cap:1128174
+WGR.AX,WGR,Western Gold Resources Limited,market_cap,below_min_market_cap:15662260
+WHK.AX,WHK,WhiteHawk Limited,market_cap,below_min_market_cap:1845357
+WIA.AX,WIA,WIA Gold Limited,financial_data,insufficient_annual_history:0
+WIN.AX,WIN,WIN Metals Ltd,market_cap,below_min_market_cap:9618204
+WJL.AX,WJL,Webjet Group Limited,financial_data,insufficient_annual_history:2
+WLC.AX,WLC,WhiteRock Lithium Corp.,financial_data,insufficient_annual_history:0
+WMC.AX,WMC,Wiluna Mining Corporation Limited,financial_data,insufficient_annual_history:0
+WMG.AX,WMG,Western Mines Group Ltd,market_cap,below_min_market_cap:9874029
+WNR.AX,WNR,Wingara AG Limited,market_cap,below_min_market_cap:1096771
+WNX.AX,WNX,Wellnex Life Limited,market_cap,below_min_market_cap:2741391
+WOA.AX,WOA,Wide Open Agriculture Limited,market_cap,below_min_market_cap:4419073
+WOW.AX,WOW,Woolworths Group Limited,market_cap,market_cap_unavailable
+WRK.AX,WRK,Wrkr Ltd,financial_data,ttm_ebitda_not_positive
+WRX.AX,WRX,Western Ridge Resources Limited,market_cap,below_min_market_cap:6572815
+WSI.AX,WSI,WestStar Industrial Limited,market_cap,below_min_market_cap:7402518
+WSR.AX,WSR,Westar Resources Limited,market_cap,below_min_market_cap:2128562
+WTL.AX,WTL,WT Financial Group Limited,identity,excluded_sector:Financial Services
+WTM.AX,WTM,Waratah Minerals Limited,financial_data,insufficient_annual_history:1
+WWG.AX,WWG,Wiseway Group Limited,market_cap,below_min_market_cap:22120063
+WWI.AX,WWI,West Wits Mining Limited,financial_data,insufficient_annual_history:1
+WYX.AX,WYX,Western Yilgarn NL,market_cap,below_min_market_cap:3398361
+X2M.AX,X2M,X2M Connect Limited,market_cap,below_min_market_cap:6018778
+XEN.AX,XEN,Xenitra Limited,market_cap,below_min_market_cap:6183956
+XF1.AX,XF1,Xref Limited,market_cap,below_min_market_cap:6377733
+XGL.AX,XGL,Xamble Group Limited,market_cap,below_min_market_cap:3038397
+XPD.AX,XPD,Xpedra Resources Limited,market_cap,below_min_market_cap:11453103
+XPN.AX,XPN,XPON Technologies Group Limited,market_cap,below_min_market_cap:4329535
+XRA.AX,XRA,Xenora Minerals Limited,market_cap,below_min_market_cap:9394393
+XRG.AX,XRG,xReality Group Limited,market_cap,below_min_market_cap:29225351
+XST.AX,XST,Xstate Resources Limited,market_cap,below_min_market_cap:2844465
+YAR.AX,YAR,Yari Resources Ltd,market_cap,below_min_market_cap:2915524
+YOJ.AX,YOJ,Yojee Limited,financial_data,ttm_ebitda_not_positive
+YOW.AX,YOW,Yowie Group Limited,market_cap,below_min_market_cap:2114825
+YRL.AX,YRL,Yandal Resources Limited,market_cap,below_min_market_cap:23555364
+YUG.AX,YUG,Yugo Metals Limited,market_cap,below_min_market_cap:9937118
+ZAG.AX,ZAG,Zuleika Gold Limited,market_cap,below_min_market_cap:13012632
+ZEO.AX,ZEO,Zeotech Limited,financial_data,insufficient_annual_history:0
+ZEU.AX,ZEU,Zeus Resources Limited,market_cap,below_min_market_cap:8170368
+ZGL.AX,ZGL,Zicom Group Limited,market_cap,below_min_market_cap:18457191
+ZIP.AX,ZIP,Zip Co Limited,identity,excluded_sector:Financial Services
+ZLD.AX,ZLD,Zelira Therapeutics Limited,market_cap,below_min_market_cap:4329279
+ZMI.AX,ZMI,Zinc of Ireland Limited,market_cap,below_min_market_cap:14472577
+ZMM.AX,ZMM,Zimi Limited,market_cap,below_min_market_cap:2271807
+ZNC.AX,ZNC,Zenith Minerals Limited,market_cap,below_min_market_cap:17724710
+ZNO.AX,ZNO,Zoono Group Limited,market_cap,below_min_market_cap:10326420

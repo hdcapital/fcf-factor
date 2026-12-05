@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-10-13",
-  "excluded_count": 114,
-  "fetched_at": "2026-10-13T22:25:28.529280+00:00",
+  "as_of": "2026-12-04",
+  "excluded_count": 122,
+  "fetched_at": "2026-12-05T15:25:00.210722+00:00",
   "market": "AU",
-  "path": "2026-10-13.csv",
-  "size": 1712,
+  "path": "2026-12-04.csv",
+  "size": 1708,
   "sources": [
     "https://asx.api.markitdigital.com/asx-research/1.0/companies/directory/file?access_token=83ff96335c2d45a094df02a206a39ff4"
   ],

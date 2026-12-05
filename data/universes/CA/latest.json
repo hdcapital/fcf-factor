@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-10-13",
-  "excluded_count": 2239,
-  "fetched_at": "2026-10-13T23:38:25.336061+00:00",
+  "as_of": "2026-12-04",
+  "excluded_count": 2263,
+  "fetched_at": "2026-12-05T15:25:03.923213+00:00",
   "market": "CA",
-  "path": "2026-10-13.csv",
-  "size": 3606,
+  "path": "2026-12-04.csv",
+  "size": 3679,
   "sources": [
     "https://www.tsx.com/json/company-directory/search/tsx/A-Z",
     "https://www.tsx.com/json/company-directory/search/tsxv/A-Z"

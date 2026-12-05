@@ -4,216 +4,252 @@ _Signal generated after market close. Forward-test execution occurs at the next 
 
 - Methodology version: `1.1.3`
 - Configuration hash: `4b3c6ad7e1b16be340e583aeccabb258e994e03ef840d298a3702373c8e73aa6`
-- Latest signal: **2026-10-13** (2026 Q4)
-- Signal generated at: `2026-10-13T23:38:28+00:00`
+- Latest signal: **2026-12-04** (2026 Q4)
+- Signal generated at: `2026-12-05T15:25:00+00:00`
 - Data provider: `yahoo`
 
 ## Universe and coverage
 
 | Stage | Count |
 |---|---|
-| Raw universe | 5658 |
-| Provider metadata resolved | 4577 |
-| Passed security-type / sector filters | 3579 |
-| Above US$50,000,000 market cap | 2701 |
-| Fully eligible (financial data complete) | 1431 |
-| FCF-yield shortlist | 269 |
-| Selected | 180 |
+| Raw universe | 5619 |
+| Provider metadata resolved | 5619 |
+| Passed security-type / sector filters | 4423 |
+| Above US$50,000,000 market cap | 3243 |
+| Fully eligible (financial data complete) | 1723 |
+| FCF-yield shortlist | 324 |
+| Selected | 216 |
 
-Metadata coverage: 80.89% - financial-data coverage of market-cap-qualified names: 52.98%
+Metadata coverage: 100.00% - financial-data coverage of market-cap-qualified names: 53.13%
 
 ## Latest picks
 
 | Ticker | Company | Sector | Mkt cap (USD) | FCF yield | Growth score | Weight |
 |---|---|---|---|---|---|---|
-| PDD | PDD Holdings Inc. | Consumer Cyclical | 116,661.6m | 18.03% | 0.882 | 2.69% |
-| CMCSA | Comcast Corporation | Communication Services | 74,095.5m | 10.66% | -0.101 | 1.87% |
-| ADBE | Adobe Inc. | Technology | 91,960.2m | 11.50% | 0.020 | 1.75% |
-| INTU | Intuit Inc. | Technology | 80,558.3m | 10.38% | 0.256 | 1.47% |
-| ACN | Accenture plc | Technology | 130,686.3m | 9.13% | -0.236 | 1.43% |
-| CI | The Cigna Group | Healthcare | 74,655.9m | 9.45% | -0.047 | 1.37% |
-| TCOM | Trip.com Group Limited | Consumer Cyclical | 24,401.1m | 14.14% | 0.997 | 1.37% |
-| EXPE | Expedia Group, Inc. | Consumer Cyclical | 32,818.8m | 12.08% | 0.034 | 1.30% |
-| BKNG | Booking Holdings Inc. | Consumer Cyclical | 118,349.9m | 8.39% | 0.256 | 1.25% |
-| KGC | Kinross Gold Corporation | Basic Materials | 27,805.5m | 12.25% | 1.108 | 1.24% |
-| CTVA | Corteva, Inc. | Basic Materials | 8,913.7m | 16.53% | 0.076 | 1.23% |
-| NTES | NetEase, Inc. | Communication Services | 79,887.6m | 9.25% | 0.020 | 1.23% |
-| LYFT | Lyft, Inc. | Technology | 6,200.5m | 17.77% | 1.671 | 1.07% |
-| GFI | Gold Fields Limited | Basic Materials | 32,375.2m | 10.02% | 1.204 | 1.03% |
-| LULU | lululemon athletica inc. | Consumer Cyclical | 10,927.0m | 12.80% | 0.038 | 1.01% |
-| TTD | The Trade Desk, Inc. | Communication Services | 5,753.9m | 18.18% | 0.619 | 1.00% |
-| TALO | Talos Energy Inc. | Energy | 2,931.9m | 22.56% | -0.301 | 0.96% |
-| ADT | ADT Inc. | Industrials | 4,829.0m | 11.88% | -0.147 | 0.93% |
-| INFY | Infosys Limited | Technology | 46,173.9m | 8.62% | -0.200 | 0.93% |
-| BULL | Webull Corporation | Technology | 3,405.5m | 24.11% | -0.178 | 0.90% |
-| ERIC | Telefonaktiebolaget LM Ericsson (publ) | Technology | 31,514.2m | 9.00% | -0.127 | 0.87% |
-| PAYP | PayPay Corporation | Technology | 10,343.4m | 11.39% | 1.643 | 0.87% |
-| GDDY | GoDaddy Inc. | Technology | 13,048.5m | 10.57% | 0.129 | 0.86% |
-| FISV | Fiserv, Inc. |  | 24,812.2m | 7.81% | -0.066 | 0.86% |
-| CTSH | Cognizant Technology Solutions Corporati | Technology | 27,625.7m | 8.94% | -0.274 | 0.84% |
-| DECK | Deckers Outdoor Corporation | Consumer Cyclical | 11,442.0m | 11.50% | 0.298 | 0.84% |
-| AU | AngloGold Ashanti plc | Basic Materials | 46,353.8m | 7.82% | 1.303 | 0.82% |
-| WB | Weibo Corporation | Communication Services | 1,611.6m | 26.59% | -0.219 | 0.81% |
-| BILI | Bilibili Inc. | Communication Services | 6,170.7m | 12.18% | 1.582 | 0.79% |
-| FSM | Fortuna Mining Corp. | Basic Materials | 3,131.2m | 15.08% | 0.971 | 0.77% |
-| PINS | Pinterest, Inc. | Communication Services | 12,668.4m | 10.02% | 1.010 | 0.76% |
-| HRMY | Harmony Biosciences Holdings, Inc. | Healthcare | 2,156.5m | 22.69% | 0.461 | 0.76% |
-| GIB | CGI Inc. | Technology | 14,934.3m | 9.25% | -0.158 | 0.75% |
-| COLL | Collegium Pharmaceutical, Inc. | Healthcare | 700.9m | 21.93% | 0.359 | 0.74% |
-| HRB | H&R Block, Inc. | Consumer Cyclical | 5,368.9m | 11.72% | -0.236 | 0.74% |
-| EEFT | Euronet Worldwide, Inc. | Technology | 2,398.3m | 14.16% | -0.194 | 0.73% |
-| CAAP | Corporación América Airports S.A. | Industrials | 3,999.3m | 12.84% | 0.121 | 0.73% |
-| BTG | B2Gold Corp. | Basic Materials | 6,896.0m | 11.39% | 0.183 | 0.73% |
-| SYM | Symbotic Inc. | Industrials | 24,753.4m | 13.25% | 1.366 | 0.71% |
-| AERO | Grupo Aeromexico, S.A.B. de C.V | Industrials | 2,316.9m | 11.98% | 0.374 | 0.71% |
-| INCY | Incyte Corporation | Healthcare | 22,017.0m | 8.82% | 0.382 | 0.71% |
-| DLO | DLocal Limited | Technology | 4,419.9m | 13.03% | 0.589 | 0.70% |
-| IAG | IAMGOLD Corporation | Basic Materials | 10,432.2m | 9.85% | 1.702 | 0.68% |
-| CRMD | CorMedix Inc. | Healthcare | 576.0m | 62.00% | 2.259 | 0.68% |
-| IT | Gartner, Inc. | Technology | 12,437.8m | 9.09% | -0.211 | 0.68% |
-| CART | Maplebear Inc. | Consumer Cyclical | 11,783.6m | 9.66% | 0.498 | 0.68% |
-| FORTY | Formula Systems (1985) Ltd. | Technology | 1,709.8m | 18.29% | -0.307 | 0.67% |
-| GIII | G-III Apparel Group, Ltd. | Consumer Cyclical | 1,177.0m | 26.66% | 0.045 | 0.66% |
-| DOCU | DocuSign, Inc. | Technology | 13,514.9m | 9.05% | 0.540 | 0.66% |
-| CRUS | Cirrus Logic, Inc. | Technology | 5,412.2m | 11.60% | 0.004 | 0.65% |
-| IHS | IHS Holding Limited | Real Estate | 2,848.8m | 11.22% | 0.029 | 0.65% |
-| MNDY | monday.com Ltd. | Technology | 3,580.2m | 12.95% | 1.550 | 0.65% |
-| GEN | Gen Digital Inc. | Technology | 14,252.4m | 7.78% | 0.148 | 0.64% |
-| GNTX | Gentex Corporation | Consumer Cyclical | 4,397.0m | 11.74% | 0.032 | 0.64% |
-| EPAM | EPAM Systems, Inc. | Technology | 5,958.3m | 10.95% | -0.224 | 0.63% |
-| BWLP | BW LPG Limited | Energy | 3,913.8m | 11.37% | 0.028 | 0.63% |
-| SENEA | Seneca Foods Corporation | Consumer Defensive | 1,239.5m | 16.26% | 0.576 | 0.63% |
-| SENEB | Seneca Foods Corporation | Consumer Defensive | 1,233.2m | 16.33% | 0.576 | 0.63% |
-| PTON | Peloton Interactive, Inc. | Consumer Cyclical | 2,290.9m | 12.78% | 0.899 | 0.62% |
-| VLRS | Controladora Vuela Compañía de Aviación, | Industrials | 692.0m | 11.72% | -0.031 | 0.61% |
-| JAZZ | Jazz Pharmaceuticals plc | Healthcare | 13,657.4m | 8.09% | -0.264 | 0.61% |
-| INVA | Innoviva, Inc. | Healthcare | 1,498.4m | 17.09% | -0.183 | 0.61% |
-| SFD | Smithfield Foods, Inc. | Consumer Defensive | 7,174.4m | 9.54% | -0.126 | 0.60% |
-| TBLA | Taboola.com Ltd. | Communication Services | 934.7m | 20.02% | 0.550 | 0.59% |
-| PVH | PVH Corp. | Consumer Cyclical | 3,817.9m | 9.79% | -0.165 | 0.59% |
-| CENTA | Central Garden & Pet Company | Consumer Defensive | 2,223.9m | 12.44% | -0.065 | 0.59% |
-| DBX | Dropbox, Inc. | Technology | 7,741.0m | 8.75% | -0.061 | 0.59% |
-| HHH | Howard Hughes Holdings Inc. | Real Estate | 4,329.1m | 9.61% | -0.075 | 0.58% |
-| GAP | The Gap, Inc. | Consumer Cyclical | 8,019.5m | 8.45% | 0.170 | 0.58% |
-| MTCH | Match Group, Inc. | Communication Services | 9,881.2m | 8.25% | -0.026 | 0.58% |
-| CRTO | Criteo S.A. | Communication Services | 738.4m | 27.34% | -0.148 | 0.57% |
-| BAH | Booz Allen Hamilton Holding Corporation | Industrials | 8,697.8m | 8.20% | 0.179 | 0.57% |
-| LRN | Stride, Inc. | Consumer Defensive | 3,449.5m | 11.42% | 0.264 | 0.56% |
-| BZ | Kanzhun Limited | Communication Services | 7,039.5m | 9.37% | 1.049 | 0.55% |
-| LOGI | Logitech International S.A. | Technology | 14,715.5m | 7.89% | -0.098 | 0.55% |
-| CHKP | Check Point Software Technologies Ltd. | Technology | 13,782.6m | 7.59% | -0.220 | 0.55% |
-| DDI | DoubleDown Interactive Co., Ltd. | Communication Services | 676.4m | 57.65% | 0.742 | 0.55% |
-| LZ | LegalZoom.com, Inc. | Industrials | 1,036.2m | 16.62% | 0.518 | 0.54% |
-| BRBR | BellRing Brands, Inc. | Consumer Defensive | 989.5m | 12.43% | 0.472 | 0.54% |
-| TOL | Toll Brothers, Inc. | Consumer Cyclical | 12,223.3m | 7.66% | -0.263 | 0.54% |
-| AGX | Argan, Inc. | Industrials | 5,445.0m | 9.79% | 1.180 | 0.53% |
-| PXED | Phoenix Education Partners, Inc. | Consumer Defensive | 871.3m | 16.47% | 0.323 | 0.52% |
-| NRDS | NerdWallet, Inc. | Communication Services | 616.2m | 22.37% | 0.949 | 0.52% |
-| ATAT | Atour Lifestyle Holdings Limited | Consumer Cyclical | 4,524.2m | 10.06% | 1.310 | 0.52% |
-| SAM | The Boston Beer Company, Inc. | Consumer Defensive | 1,824.0m | 12.61% | -0.241 | 0.51% |
-| TPC | Tutor Perini Corporation | Industrials | 4,380.7m | 9.92% | 1.195 | 0.49% |
-| QNST | QuinStreet, Inc. | Communication Services | 901.8m | 14.40% | 1.868 | 0.49% |
-| EVER | EverQuote, Inc. | Communication Services | 726.3m | 20.11% | 1.708 | 0.49% |
-| NOV | NOV Inc. | Energy | 6,758.8m | 8.20% | 0.489 | 0.49% |
-| MLCO | Melco Resorts & Entertainment Limited | Consumer Cyclical | 1,612.2m | 8.70% | 1.617 | 0.49% |
-| PEGA | Pegasystems Inc. | Technology | 5,652.2m | 8.92% | 0.983 | 0.48% |
-| G | Genpact Limited | Technology | 5,889.7m | 8.45% | -0.015 | 0.48% |
-| ENS | EnerSys | Industrials | 6,398.0m | 8.38% | -0.102 | 0.48% |
-| MNSO | MINISO Group Holding Limited | Consumer Cyclical | 2,899.3m | 9.71% | 0.812 | 0.48% |
-| ANF | Abercrombie & Fitch Co. | Consumer Cyclical | 6,402.5m | 8.30% | 0.533 | 0.48% |
-| IMPP | Imperial Petroleum Inc. | Energy | 250.5m | 40.35% | 0.687 | 0.48% |
-| CARS | Cars.com Inc. | Communication Services | 524.6m | 13.69% | -0.245 | 0.47% |
-| FVRR | Fiverr International Ltd. | Communication Services | 309.2m | 57.38% | 0.884 | 0.47% |
-| GLOB | Globant S.A. | Technology | 1,605.0m | 11.09% | -0.001 | 0.46% |
-| NTCT | NetScout Systems, Inc. | Technology | 2,919.2m | 10.42% | -0.315 | 0.45% |
-| TAL | TAL Education Group | Consumer Defensive | 7,011.4m | 8.32% | 2.369 | 0.45% |
-| MMS | Maximus, Inc. | Industrials | 3,040.9m | 8.74% | 0.013 | 0.45% |
-| DUOL | Duolingo, Inc. | Technology | 6,527.7m | 8.42% | 1.721 | 0.45% |
-| FLO | Flowers Foods, Inc. | Consumer Defensive | 1,266.0m | 9.49% | -0.256 | 0.44% |
-| CRC | California Resources Corporation | Energy | 4,815.8m | 8.21% | -0.283 | 0.41% |
-| PGNY | Progyny, Inc. | Healthcare | 2,101.5m | 10.21% | 0.431 | 0.41% |
-| BILL | BILL Holdings, Inc. | Technology | 3,750.5m | 8.25% | 0.768 | 0.41% |
-| WFRD | Weatherford International plc | Energy | 5,521.4m | 7.69% | -0.124 | 0.41% |
-| BGSI | Boyd Group Services Inc. | Consumer Cyclical | 2,231.1m | 8.37% | -0.173 | 0.41% |
-| ANIP | ANI Pharmaceuticals, Inc. | Healthcare | 1,627.2m | 10.25% | 1.295 | 0.41% |
-| CVSA | Covista Inc. | Consumer Defensive | 4,372.7m | 8.02% | 0.216 | 0.40% |
-| TASK | TaskUs, Inc. | Technology | 750.0m | 11.51% | -0.176 | 0.40% |
-| PGY | Pagaya Technologies Ltd. | Technology | 1,486.6m | 9.74% | 1.953 | 0.40% |
-| RAMP | LiveRamp Holdings, Inc. | Technology | 2,289.5m | 9.94% | 0.967 | 0.40% |
-| KFY | Korn Ferry | Industrials | 4,023.4m | 8.39% | -0.241 | 0.39% |
-| CHA | Chagee Holdings Limited | Consumer Cyclical | 2,388.4m | 10.30% | 1.058 | 0.39% |
-| GASS | StealthGas Inc. | Industrials | 337.9m | 22.34% | -0.117 | 0.39% |
-| HMH | HMH Holding Inc. | Energy | 226.8m | 15.03% | 0.826 | 0.39% |
-| MLR | Miller Industries, Inc. | Consumer Cyclical | 604.5m | 13.38% | 0.567 | 0.39% |
-| AMPH | Amphastar Pharmaceuticals, Inc. | Healthcare | 1,108.1m | 10.27% | 0.087 | 0.38% |
-| MQ | Marqeta, Inc. | Technology | 1,932.1m | 10.72% | 0.841 | 0.38% |
-| TOYO | TOYO Co., Ltd. | Technology | 185.4m | 33.67% | 2.095 | 0.38% |
-| GCT | GigaCloud Technology Inc. | Technology | 2,036.6m | 9.16% | 0.876 | 0.37% |
-| STRT | Strattec Security Corporation | Consumer Cyclical | 253.3m | 26.25% | 1.189 | 0.35% |
-| TUYA | Tuya Inc. | Technology | 1,054.6m | 18.92% | 1.276 | 0.34% |
-| HDL | Super Hi International Holding Ltd. | Consumer Cyclical | 647.2m | 11.87% | 0.338 | 0.34% |
-| ESEA | Euroseas Ltd. | Industrials | 504.5m | 12.18% | -0.026 | 0.34% |
-| STRA | Strategic Education, Inc. | Consumer Defensive | 1,818.6m | 8.94% | 0.093 | 0.33% |
-| BLBD | Blue Bird Corporation | Industrials | 1,920.7m | 8.76% | 1.141 | 0.33% |
-| DV | DoubleVerify Holdings, Inc. | Communication Services | 2,117.8m | 8.53% | 0.328 | 0.33% |
-| MNTN | MNTN, Inc. | Technology | 732.3m | 12.06% | 1.925 | 0.32% |
-| VRRM | Verra Mobility Corporation | Technology | 457.5m | 9.06% | -0.251 | 0.32% |
-| CGEN | Compugen Ltd. | Healthcare | 187.6m | 15.91% | 2.164 | 0.32% |
-| HCSG | Healthcare Services Group, Inc. | Healthcare | 1,433.7m | 9.21% | 0.412 | 0.31% |
-| BZUN | Baozun Inc. | Consumer Cyclical | 201.8m | 12.91% | 0.535 | 0.31% |
-| IMMR | Immersion Corporation | Technology | 242.7m | 12.90% | 1.171 | 0.31% |
-| FLYW | Flywire Corporation | Technology | 2,221.7m | 8.23% | 1.352 | 0.31% |
-| INVX | Innovex International, Inc. | Energy | 2,007.2m | 8.27% | 0.652 | 0.30% |
-| CRNC | Cerence Inc. | Technology | 402.1m | 11.71% | 0.255 | 0.30% |
-| CCSI | Consensus Cloud Solutions, Inc. | Technology | 687.6m | 9.24% | -0.270 | 0.30% |
-| CXM | Sprinklr, Inc. | Technology | 1,307.1m | 9.25% | 0.957 | 0.30% |
-| HTLM | HomesToLife Ltd. | Consumer Cyclical | 157.0m | 17.12% | 0.790 | 0.30% |
-| PED | PEDEVCO Corp. | Energy | 176.1m | 13.43% | -0.138 | 0.30% |
-| MTRX | Matrix Service Company | Industrials | 298.8m | 23.31% | 0.389 | 0.29% |
-| FLXS | Flexsteel Industries, Inc. | Consumer Cyclical | 356.3m | 11.61% | 0.305 | 0.28% |
-| LOVE | The Lovesac Company | Consumer Cyclical | 210.3m | 11.97% | -0.190 | 0.28% |
-| GDRX | GoodRx Holdings, Inc. | Healthcare | 1,177.0m | 8.28% | -0.010 | 0.28% |
-| CCLD | CareCloud, Inc. | Healthcare | 82.9m | 15.07% | -0.215 | 0.27% |
-| EGAN | eGain Corporation | Technology | 143.4m | 25.39% | 0.411 | 0.27% |
-| SWBI | Smith & Wesson Brands, Inc. | Industrials | 637.6m | 9.69% | 0.191 | 0.27% |
-| CUVL | Clinuvel Pharmaceuticals Limited | Healthcare | 274.8m | 18.03% | -0.260 | 0.27% |
-| PD | PagerDuty, Inc. | Technology | 1,311.9m | 7.89% | 1.038 | 0.27% |
-| SBC | SBC Medical Group Holdings Incorporated | Industrials | 547.1m | 10.64% | 0.181 | 0.26% |
-| SGU | Star Group, L.P. | Energy | 429.8m | 9.19% | -0.237 | 0.25% |
-| MWC | Micware Co., Ltd. | Consumer Cyclical | 96.3m | 14.43% | 0.172 | 0.24% |
-| ITRN | Ituran Location and Control Ltd. | Technology | 1,013.4m | 8.37% | 0.026 | 0.24% |
-| PERF | Perfect Corp. | Technology | 197.6m | 18.05% | 1.365 | 0.24% |
-| LQDT | Liquidity Services, Inc. | Consumer Cyclical | 1,377.3m | 7.75% | 0.226 | 0.24% |
-| SGC | Superior Group of Companies, Inc. | Consumer Cyclical | 208.2m | 11.06% | 0.157 | 0.24% |
-| SPOK | Spok Holdings, Inc. | Healthcare | 226.5m | 11.75% | 0.053 | 0.24% |
-| FLX | BingEx Limited | Industrials | 109.7m | 45.69% | 1.277 | 0.24% |
-| MAKO | Mako Mining Corp. | Basic Materials | 789.3m | 8.34% | 1.184 | 0.23% |
-| SANG | Sangoma Technologies Corporation | Technology | 162.5m | 11.66% | 0.611 | 0.22% |
-| PAYS | Paysign, Inc. | Technology | 874.0m | 7.71% | 0.856 | 0.21% |
-| EGHT | 8x8, Inc. | Technology | 296.1m | 8.55% | -0.014 | 0.21% |
-| TBCH | Turtle Beach Corporation | Technology | 260.2m | 9.73% | 1.429 | 0.21% |
-| PHR | Phreesia, Inc. | Healthcare | 667.3m | 8.09% | 1.560 | 0.21% |
-| LMB | Limbach Holdings, Inc. | Industrials | 611.4m | 8.06% | 0.083 | 0.21% |
-| CLMB | Climb Global Solutions, Inc. | Technology | 629.8m | 8.32% | 0.521 | 0.21% |
-| FSTR | L.B. Foster Company | Industrials | 373.9m | 8.83% | 0.389 | 0.21% |
-| ERII | Energy Recovery, Inc. | Industrials | 349.7m | 9.68% | -0.251 | 0.20% |
-| CMCL | Caledonia Mining Corporation Plc | Basic Materials | 458.8m | 8.89% | 1.274 | 0.20% |
-| PBYI | Puma Biotechnology, Inc. | Healthcare | 522.4m | 8.26% | 0.396 | 0.19% |
-| TCMD | Tactile Systems Technology, Inc. | Healthcare | 505.4m | 8.24% | 0.576 | 0.19% |
-| KEQU | Kewaunee Scientific Corporation | Consumer Cyclical | 93.2m | 11.51% | 0.478 | 0.19% |
-| CWCO | Consolidated Water Co. Ltd. | Utilities | 484.9m | 8.47% | 0.102 | 0.18% |
-| RDCM | RADCOM Ltd. | Communication Services | 171.1m | 9.02% | 1.165 | 0.15% |
-| TZOO | Travelzoo | Communication Services | 54.2m | 11.50% | 0.282 | 0.14% |
-| FTLF | FitLife Brands, Inc. | Consumer Defensive | 85.2m | 9.19% | 0.658 | 0.14% |
-| LFVN | LifeVantage Corporation | Consumer Defensive | 74.9m | 9.57% | -0.222 | 0.12% |
+| PDD | PDD Holdings Inc. | Consumer Cyclical | 119,479.9m | 19.79% | 0.905 | 2.26% |
+| MELI | MercadoLibre, Inc. | Consumer Cyclical | 75,007.9m | 16.51% | 0.999 | 2.03% |
+| WSE | Wise Group plc | Technology | 11,347.9m | 875.52% | 0.522 | 1.68% |
+| ADBE | Adobe Inc. | Technology | 85,079.1m | 12.40% | 0.023 | 1.53% |
+| INTU | Intuit Inc. | Technology | 72,888.8m | 11.80% | 0.259 | 1.37% |
+| CMCSA | Comcast Corporation | Communication Services | 86,822.1m | 9.68% | -0.110 | 1.36% |
+| CRM | Salesforce, Inc. | Technology | 143,463.1m | 8.87% | 0.221 | 1.23% |
+| OSCR | Oscar Health, Inc. | Healthcare | 7,981.5m | 78.25% | 1.008 | 1.21% |
+| SE | Sea Limited | Consumer Cyclical | 42,273.7m | 12.36% | 1.431 | 1.20% |
+| NTES | NetEase, Inc. | Communication Services | 66,769.5m | 10.57% | 0.015 | 1.12% |
+| TCOM | Trip.com Group Limited | Consumer Cyclical | 25,037.1m | 13.73% | 1.012 | 1.08% |
+| CI | The Cigna Group | Healthcare | 72,152.3m | 9.28% | -0.035 | 1.07% |
+| CTVA | Corteva, Inc. | Basic Materials | 5,452.0m | 21.04% | 0.060 | 1.03% |
+| BKNG | Booking Holdings Inc. | Consumer Cyclical | 111,927.0m | 8.54% | 0.260 | 1.02% |
+| KGC | Kinross Gold Corporation | Basic Materials | 23,855.3m | 12.84% | 1.108 | 1.01% |
+| EXPE | Expedia Group, Inc. | Consumer Cyclical | 30,619.4m | 11.33% | 0.033 | 0.96% |
+| PAYP | PayPay Corporation | Technology | 8,832.6m | 14.23% | 1.626 | 0.91% |
+| LYFT | Lyft, Inc. | Technology | 6,360.0m | 18.09% | 1.649 | 0.87% |
+| BTG | B2Gold Corp. | Basic Materials | 6,638.8m | 15.63% | 0.195 | 0.85% |
+| TALO | Talos Energy Inc. | Energy | 2,392.4m | 29.36% | -0.299 | 0.83% |
+| MGA | Magna International Inc. | Consumer Cyclical | 16,642.5m | 10.98% | 0.185 | 0.81% |
+| BILI | Bilibili Inc. | Communication Services | 4,633.1m | 15.74% | 1.555 | 0.78% |
+| LTM | LATAM Airlines Group S.A. | Industrials | 13,905.1m | 10.79% | 0.374 | 0.78% |
+| TTD | The Trade Desk, Inc. | Communication Services | 7,079.1m | 14.30% | 0.625 | 0.77% |
+| DXC | DXC Technology Company | Technology | 2,450.2m | 17.21% | -0.360 | 0.77% |
+| GDDY | GoDaddy Inc. | Technology | 12,202.7m | 11.37% | 0.124 | 0.75% |
+| LULU | lululemon athletica inc. | Consumer Cyclical | 11,879.1m | 11.84% | 0.040 | 0.75% |
+| OGC | OceanaGold Corporation | Basic Materials | 5,952.6m | 14.66% | 1.108 | 0.75% |
+| BULL | Webull Corporation | Technology | 2,097.8m | 47.86% | -0.169 | 0.74% |
+| AU | AngloGold Ashanti plc | Basic Materials | 41,942.7m | 8.58% | 1.306 | 0.72% |
+| TAL | TAL Education Group | Consumer Defensive | 5,053.3m | 15.81% | 2.359 | 0.69% |
+| DLO | DLocal Limited | Technology | 3,505.0m | 21.05% | 0.609 | 0.68% |
+| DECK | Deckers Outdoor Corporation | Consumer Cyclical | 10,719.8m | 11.38% | 0.300 | 0.66% |
+| PINS | Pinterest, Inc. | Communication Services | 11,951.9m | 10.74% | 1.000 | 0.66% |
+| WB | Weibo Corporation | Communication Services | 1,198.9m | 26.76% | -0.227 | 0.65% |
+| ADT | ADT Inc. | Industrials | 7,263.4m | 10.04% | -0.149 | 0.64% |
+| EEFT | Euronet Worldwide, Inc. | Technology | 2,575.3m | 14.79% | -0.190 | 0.63% |
+| FSM | Fortuna Mining Corp. | Basic Materials | 2,554.1m | 17.87% | 0.950 | 0.62% |
+| IAG | IAMGOLD Corporation | Basic Materials | 10,466.9m | 10.80% | 1.713 | 0.62% |
+| HMY | Harmony Gold Mining Company Limited | Basic Materials | 9,330.3m | 10.99% | 1.354 | 0.62% |
+| IHS | IHS Holding Limited | Real Estate | 2,855.6m | 13.17% | 0.004 | 0.62% |
+| OMC | Omnicom Group Inc. | Communication Services | 25,503.1m | 7.95% | -0.302 | 0.61% |
+| HRMY | Harmony Biosciences Holdings, Inc. | Healthcare | 2,135.8m | 23.02% | 0.472 | 0.60% |
+| COLL | Collegium Pharmaceutical, Inc. | Healthcare | 753.0m | 22.01% | 0.364 | 0.60% |
+| MNDY | monday.com Ltd. | Technology | 2,921.1m | 15.91% | 1.549 | 0.59% |
+| CTSH | Cognizant Technology Solutions Corporati | Technology | 29,512.9m | 7.94% | -0.276 | 0.59% |
+| NICE | NICE Ltd. | Technology | 4,876.8m | 12.61% | 0.141 | 0.59% |
+| IT | Gartner, Inc. | Technology | 11,969.1m | 9.54% | -0.211 | 0.58% |
+| BWLP | BW LPG Limited | Energy | 3,394.0m | 12.84% | 0.051 | 0.57% |
+| BZ | Kanzhun Limited | Communication Services | 6,086.2m | 11.69% | 1.045 | 0.57% |
+| CRMD | CorMedix Inc. | Healthcare | 453.4m | 123.31% | 2.235 | 0.56% |
+| AGX | Argan, Inc. | Industrials | 4,351.7m | 12.46% | 1.180 | 0.55% |
+| PAAS | Pan American Silver Corp. | Basic Materials | 14,765.3m | 9.09% | 1.671 | 0.55% |
+| KSS | Kohl's Corporation | Consumer Cyclical | 2,969.4m | 10.27% | 0.057 | 0.55% |
+| YELP | Yelp Inc. | Communication Services | 1,053.9m | 27.38% | 0.108 | 0.55% |
+| FORTY | Formula Systems (1985) Ltd. | Technology | 1,981.7m | 15.51% | -0.312 | 0.54% |
+| HHH | Howard Hughes Holdings Inc. | Real Estate | 4,629.2m | 10.58% | -0.077 | 0.54% |
+| PTON | Peloton Interactive, Inc. | Consumer Cyclical | 2,643.9m | 13.20% | 1.503 | 0.54% |
+| YB | Yuanbao Inc. | Technology | 524.9m | 75.21% | 1.893 | 0.54% |
+| GIII | G-III Apparel Group, Ltd. | Consumer Cyclical | 1,285.4m | 24.02% | 0.029 | 0.53% |
+| AERO | Grupo Aeromexico, S.A.B. de C.V | Industrials | 2,580.9m | 11.19% | 0.252 | 0.53% |
+| TME | Tencent Music Entertainment Group | Communication Services | 15,971.7m | 8.64% | 0.119 | 0.53% |
+| CENTA | Central Garden & Pet Company | Consumer Defensive | 1,963.1m | 13.81% | -0.081 | 0.53% |
+| PRDO | Perdoceo Education Corporation | Consumer Defensive | 1,733.6m | 14.95% | 0.028 | 0.52% |
+| GIB | CGI Inc. | Technology | 17,498.3m | 7.96% | -0.182 | 0.52% |
+| SFD | Smithfield Foods, Inc. | Consumer Defensive | 7,600.4m | 9.63% | -0.139 | 0.51% |
+| CART | Maplebear Inc. | Consumer Cyclical | 13,305.7m | 8.82% | 0.496 | 0.51% |
+| HRB | H&R Block, Inc. | Consumer Cyclical | 5,965.8m | 9.88% | -0.237 | 0.50% |
+| GSL | Global Ship Lease, Inc. | Industrials | 1,488.5m | 14.17% | -0.149 | 0.49% |
+| VLRS | Controladora Vuela Compañía de Aviación, | Industrials | 915.0m | 11.55% | -0.040 | 0.49% |
+| KYIV | Kyivstar Group Ltd. | Communication Services | 2,551.3m | 12.70% | -0.293 | 0.49% |
+| INVA | Innoviva, Inc. | Healthcare | 1,357.7m | 19.20% | -0.179 | 0.49% |
+| MTCH | Match Group, Inc. | Communication Services | 9,547.1m | 8.53% | -0.033 | 0.48% |
+| GNTX | Gentex Corporation | Consumer Cyclical | 4,207.1m | 11.26% | 0.035 | 0.48% |
+| LRN | Stride, Inc. | Consumer Defensive | 3,514.4m | 11.58% | 0.263 | 0.48% |
+| CAAP | Corporación América Airports S.A. | Industrials | 3,775.3m | 11.01% | 0.126 | 0.48% |
+| MEOH | Methanex Corporation | Basic Materials | 5,154.8m | 9.60% | -0.359 | 0.47% |
+| TBLA | Taboola.com Ltd. | Communication Services | 527.2m | 32.07% | 0.543 | 0.47% |
+| PXED | Phoenix Education Partners, Inc. | Consumer Defensive | 732.4m | 26.55% | -0.059 | 0.46% |
+| CRUS | Cirrus Logic, Inc. | Technology | 5,584.1m | 10.30% | -0.006 | 0.46% |
+| ENS | EnerSys | Industrials | 4,882.1m | 10.06% | -0.112 | 0.46% |
+| KNOP | KNOT Offshore Partners LP | Energy | 327.2m | 14.84% | -0.062 | 0.46% |
+| ENIC | Enel Chile S.A. | Utilities | 5,796.2m | 8.99% | -0.194 | 0.45% |
+| UPWK | Upwork Inc. | Communication Services | 968.5m | 21.01% | 1.329 | 0.45% |
+| PVH | PVH Corp. | Consumer Cyclical | 4,274.3m | 9.19% | -0.177 | 0.45% |
+| DAVE | Dave Inc. | Technology | 2,906.2m | 11.62% | 2.055 | 0.45% |
+| BVN | Compañía de Minas Buenaventura S.A.A. | Basic Materials | 5,763.0m | 9.87% | 1.957 | 0.45% |
+| PRGS | Progress Software Corporation | Technology | 1,553.6m | 11.74% | 0.140 | 0.44% |
+| DBX | Dropbox, Inc. | Technology | 8,150.9m | 8.23% | -0.068 | 0.44% |
+| HUBS | HubSpot, Inc. | Technology | 9,307.7m | 8.70% | 1.123 | 0.44% |
+| DDI | DoubleDown Interactive Co., Ltd. | Communication Services | 775.5m | 39.57% | 0.722 | 0.43% |
+| YALA | Yalla Group Limited | Technology | 876.1m | 22.69% | -0.116 | 0.43% |
+| STRA | Strategic Education, Inc. | Consumer Defensive | 1,131.3m | 14.34% | 0.087 | 0.43% |
+| BWA | BorgWarner Inc. | Consumer Cyclical | 10,285.7m | 7.91% | -0.159 | 0.43% |
+| LZ | LegalZoom.com, Inc. | Industrials | 710.2m | 25.28% | 0.505 | 0.43% |
+| CRTO | Criteo S.A. | Communication Services | 978.9m | 16.23% | -0.159 | 0.43% |
+| PRG | PROG Holdings, Inc. | Industrials | 1,748.2m | 11.63% | -0.353 | 0.43% |
+| ZD | Ziff Davis, Inc. | Communication Services | 1,733.9m | 14.00% | -0.336 | 0.43% |
+| GAP | The Gap, Inc. | Consumer Cyclical | 7,568.1m | 7.91% | 0.154 | 0.42% |
+| FLO | Flowers Foods, Inc. | Consumer Defensive | 960.7m | 11.05% | -0.259 | 0.42% |
+| PEGA | Pegasystems Inc. | Technology | 4,787.2m | 9.81% | 0.964 | 0.42% |
+| MNR | Mach Natural Resources LP | Energy | 1,327.4m | 11.46% | -0.354 | 0.42% |
+| EVER | EverQuote, Inc. | Communication Services | 1,022.0m | 15.42% | 1.695 | 0.41% |
+| NRDS | NerdWallet, Inc. | Communication Services | 499.6m | 27.55% | 0.939 | 0.41% |
+| SSRM | SSR Mining Inc. | Basic Materials | 5,007.1m | 10.34% | 0.002 | 0.41% |
+| ANIP | ANI Pharmaceuticals, Inc. | Healthcare | 1,670.6m | 11.99% | 1.303 | 0.40% |
+| VRRM | Verra Mobility Corporation | Technology | 206.7m | 13.46% | -0.244 | 0.40% |
+| YMM | Full Truck Alliance Co. Ltd. | Technology | 9,507.2m | 8.20% | 1.119 | 0.40% |
+| OPRA | Opera Limited | Communication Services | 1,137.3m | 13.45% | 0.488 | 0.39% |
+| CENX | Century Aluminum Company | Basic Materials | 3,043.1m | 10.43% | 0.111 | 0.38% |
+| IMPP | Imperial Petroleum Inc. | Energy | 180.9m | 56.53% | 0.676 | 0.38% |
+| VGNT | Versigent PLC | Consumer Cyclical | 3,202.9m | 9.02% | -0.125 | 0.38% |
+| CHA | Chagee Holdings Limited | Consumer Cyclical | 2,527.6m | 11.58% | 1.061 | 0.38% |
+| LEA | Lear Corporation | Consumer Cyclical | 4,981.6m | 8.26% | -0.244 | 0.38% |
+| TPC | Tutor Perini Corporation | Industrials | 5,167.8m | 9.17% | 1.179 | 0.38% |
+| SENEA | Seneca Foods Corporation | Consumer Defensive | 1,240.6m | 12.20% | 0.555 | 0.38% |
+| SENEB | Seneca Foods Corporation | Consumer Defensive | 1,252.1m | 12.10% | 0.555 | 0.38% |
+| PBI | Pitney Bowes Inc. | Industrials | 2,040.1m | 9.46% | -0.142 | 0.37% |
+| BGSI | Boyd Group Services Inc. | Consumer Cyclical | 2,109.8m | 9.23% | -0.170 | 0.37% |
+| NTCT | NetScout Systems, Inc. | Technology | 2,615.3m | 10.59% | -0.325 | 0.36% |
+| NEXN | Nexxen International Ltd. | Communication Services | 521.1m | 20.22% | -0.091 | 0.36% |
+| RNG | RingCentral, Inc. | Technology | 6,241.1m | 7.88% | 0.974 | 0.36% |
+| PAYS | Paysign, Inc. | Technology | 718.6m | 14.10% | 0.866 | 0.36% |
+| FVRR | Fiverr International Ltd. | Communication Services | 264.5m | 57.05% | 0.868 | 0.36% |
+| WFRD | Weatherford International Corp | Energy | 5,671.5m | 8.10% | -0.127 | 0.36% |
+| BLBD | Blue Bird Corporation | Industrials | 1,463.3m | 11.50% | 1.134 | 0.35% |
+| ESEA | Euroseas Ltd. | Industrials | 436.1m | 16.13% | -0.026 | 0.35% |
+| MLR | Miller Industries, Inc. | Consumer Cyclical | 521.8m | 15.58% | 0.538 | 0.35% |
+| CARS | Cars.com Inc. | Communication Services | 678.0m | 12.26% | -0.247 | 0.34% |
+| QNST | QuinStreet, Inc. | Communication Services | 1,122.4m | 12.25% | 1.861 | 0.34% |
+| ATAT | Atour Lifestyle Holdings Limited | Consumer Cyclical | 5,509.5m | 8.17% | 1.335 | 0.34% |
+| SPB | Spectrum Brands Holdings, Inc. | Consumer Defensive | 1,758.6m | 10.08% | 0.588 | 0.34% |
+| HDL | Super Hi International Holding Ltd. | Consumer Cyclical | 570.1m | 14.12% | 0.339 | 0.33% |
+| PSIX | Power Solutions International, Inc. | Industrials | 848.6m | 12.50% | 0.438 | 0.33% |
+| LOPE | Grand Canyon Education, Inc. | Consumer Defensive | 2,877.3m | 9.18% | -0.082 | 0.33% |
+| MNTN | MNTN, Inc. | Technology | 420.6m | 36.31% | 1.911 | 0.33% |
+| PATH | UiPath, Inc. | Technology | 5,440.9m | 8.01% | 0.951 | 0.33% |
+| OPLN | OPENLANE, Inc. | Consumer Cyclical | 4,190.0m | 8.12% | 0.701 | 0.32% |
+| PGY | Pagaya Technologies Ltd. | Technology | 1,256.2m | 9.96% | 1.933 | 0.32% |
+| CVSA | Covista Inc. | Consumer Defensive | 3,925.1m | 8.15% | 0.214 | 0.32% |
+| KFY | Korn Ferry | Industrials | 3,974.6m | 8.50% | -0.247 | 0.32% |
+| RELY | Remitly Global, Inc. | Technology | 5,172.7m | 8.11% | 1.874 | 0.32% |
+| GDRX | GoodRx Holdings, Inc. | Healthcare | 750.7m | 11.84% | -0.019 | 0.32% |
+| GASS | StealthGas Inc. | Industrials | 261.6m | 32.77% | -0.119 | 0.31% |
+| OMSE | OMS Energy Technologies Inc. | Energy | 186.8m | 118.36% | 0.365 | 0.30% |
+| SAM | The Boston Beer Company, Inc. | Consumer Defensive | 2,208.2m | 9.56% | -0.252 | 0.30% |
+| EFXT | Enerflex Ltd. | Energy | 2,520.2m | 8.63% | 0.928 | 0.30% |
+| GLOB | Globant S.A. | Technology | 2,047.6m | 9.02% | 0.002 | 0.30% |
+| BLKB | Blackbaud, Inc. | Technology | 1,894.4m | 8.61% | -0.041 | 0.30% |
+| CAAS | China Automotive Systems, Inc. | Consumer Cyclical | 125.8m | 45.14% | 0.226 | 0.30% |
+| FRSH | Freshworks Inc. | Technology | 3,342.1m | 8.37% | 1.138 | 0.29% |
+| SGC | Superior Group of Companies, Inc. | Consumer Cyclical | 214.0m | 15.19% | 0.142 | 0.29% |
+| DMC | Del Monte Corporation | Consumer Defensive | 1,180.6m | 9.23% | -0.047 | 0.28% |
+| STRT | Strattec Security Corporation | Consumer Cyclical | 252.5m | 27.44% | 0.591 | 0.28% |
+| CGEN | Compugen Ltd. | Healthcare | 227.3m | 16.35% | 2.141 | 0.28% |
+| IMMR | Immersion Corporation | Technology | 217.2m | 13.94% | 1.171 | 0.27% |
+| SBC | SBC Medical Group Holdings Incorporated | Industrials | 679.1m | 12.23% | 0.165 | 0.27% |
+| CRNC | Cerence Inc. | Technology | 361.3m | 12.84% | 0.225 | 0.27% |
+| RAIL | FreightCar America, Inc. | Industrials | 168.6m | 14.77% | 0.397 | 0.26% |
+| COUR | Coursera, Inc. | Consumer Defensive | 987.9m | 14.72% | 0.857 | 0.26% |
+| OMCL | Omnicell, Inc. | Healthcare | 1,571.2m | 9.22% | -0.343 | 0.26% |
+| SND | Smart Sand, Inc. | Energy | 198.6m | 14.69% | 0.454 | 0.26% |
+| INVX | Innovex International, Inc. | Energy | 1,670.7m | 8.94% | 0.663 | 0.26% |
+| LOVE | The Lovesac Company | Consumer Cyclical | 179.0m | 13.21% | -0.199 | 0.25% |
+| RIGL | Rigel Pharmaceuticals, Inc. | Healthcare | 788.8m | 10.42% | 2.167 | 0.25% |
+| FLXS | Flexsteel Industries, Inc. | Consumer Cyclical | 278.3m | 12.84% | 0.295 | 0.25% |
+| TDOC | Teladoc Health, Inc. | Healthcare | 1,429.2m | 8.52% | 0.868 | 0.24% |
+| PED | PEDEVCO Corp. | Energy | 125.8m | 14.26% | -0.123 | 0.24% |
+| TASK | TaskUs, Inc. | Technology | 916.4m | 8.93% | -0.173 | 0.24% |
+| CUVL | Clinuvel Pharmaceuticals Limited | Healthcare | 253.7m | 26.57% | -0.313 | 0.24% |
+| MCRI | Monarch Casino & Resort, Inc. | Consumer Cyclical | 1,874.2m | 8.15% | -0.234 | 0.24% |
+| MQ | Marqeta, Inc. | Technology | 1,698.3m | 9.32% | 0.797 | 0.24% |
+| SMP | Standard Motor Products, Inc. | Consumer Cyclical | 999.1m | 8.45% | 0.078 | 0.23% |
+| ALG | Alamo Group Inc. | Industrials | 1,842.7m | 7.94% | 0.028 | 0.23% |
+| PD | PagerDuty, Inc. | Technology | 1,213.0m | 8.45% | 1.020 | 0.23% |
+| MAKO | Mako Mining Corp. | Basic Materials | 659.4m | 10.34% | 1.193 | 0.23% |
+| DRD | DRDGOLD Limited | Basic Materials | 1,954.7m | 7.88% | 0.711 | 0.23% |
+| PBYI | Puma Biotechnology, Inc. | Healthcare | 411.0m | 11.57% | 0.374 | 0.23% |
+| CCSI | Consensus Cloud Solutions, Inc. | Technology | 760.6m | 8.58% | -0.279 | 0.22% |
+| SCZM | Santacruz Silver Mining Ltd. | Basic Materials | 783.9m | 9.59% | 0.648 | 0.22% |
+| MTRX | Matrix Service Company | Industrials | 225.7m | 28.32% | 0.376 | 0.22% |
+| HMH | HMH Holding Inc. | Energy | 155.4m | 11.41% | 0.804 | 0.21% |
+| CXM | Sprinklr, Inc. | Technology | 1,497.0m | 7.91% | 0.941 | 0.21% |
+| SGU | Star Group, L.P. | Energy | 422.6m | 9.29% | -0.251 | 0.20% |
+| VIOT | Viomi Technology Co., Ltd | Consumer Cyclical | 82.4m | 160.74% | -0.209 | 0.20% |
+| HTLM | HomesToLife Ltd. | Consumer Cyclical | 99.1m | 14.96% | 0.829 | 0.20% |
+| ITRN | Ituran Location and Control Ltd. | Technology | 993.6m | 8.56% | 0.023 | 0.20% |
+| EGHT | 8x8, Inc. | Technology | 293.3m | 9.64% | -0.025 | 0.20% |
+| NATR | Nature's Sunshine Products, Inc. | Consumer Defensive | 179.2m | 14.32% | 0.190 | 0.20% |
+| REPX | Riley Exploration Permian, Inc. | Energy | 870.3m | 8.05% | 0.055 | 0.20% |
+| SPOK | Spok Holdings, Inc. | Healthcare | 217.7m | 12.16% | 0.041 | 0.20% |
+| INOD | Innodata Inc. | Technology | 1,079.0m | 8.23% | 2.072 | 0.19% |
+| FLX | BingEx Limited | Industrials | 107.5m | 50.21% | 1.238 | 0.19% |
+| EGAN | eGain Corporation | Technology | 150.3m | 14.82% | 0.387 | 0.19% |
+| CMCL | Caledonia Mining Corporation Plc | Basic Materials | 366.4m | 10.51% | 1.272 | 0.19% |
+| TBCH | Turtle Beach Corporation | Technology | 282.2m | 10.19% | 1.405 | 0.19% |
+| MWC | Micware Co., Ltd. | Consumer Cyclical | 98.0m | 15.14% | 0.486 | 0.19% |
+| GCO | Genesco Inc. | Consumer Cyclical | 312.5m | 8.13% | 0.141 | 0.18% |
+| CCLD | CareCloud, Inc. | Healthcare | 96.2m | 12.86% | -0.230 | 0.18% |
+| UFI | Unifi, Inc. | Consumer Cyclical | 102.2m | 11.88% | 0.666 | 0.18% |
+| OPRX | OptimizeRx Corporation | Healthcare | 135.4m | 12.77% | 0.922 | 0.18% |
+| LFVN | LifeVantage Corporation | Consumer Defensive | 50.1m | 17.51% | -0.235 | 0.17% |
+| VTEX | VTEX | Technology | 531.0m | 8.06% | 1.604 | 0.16% |
+| BBW | Build-A-Bear Workshop, Inc. | Consumer Cyclical | 235.7m | 8.65% | -0.269 | 0.15% |
+| FSTR | L.B. Foster Company | Industrials | 416.0m | 8.02% | 0.372 | 0.15% |
+| BZUN | Baozun Inc. | Consumer Cyclical | 170.8m | 8.68% | 0.511 | 0.14% |
+| KEQU | Kewaunee Scientific Corporation | Consumer Cyclical | 101.2m | 10.76% | 0.470 | 0.14% |
+| CHCI | Comstock Holding Companies, Inc. | Real Estate | 156.2m | 10.30% | -0.070 | 0.14% |
+| PNRG | PrimeEnergy Resources Corporation | Energy | 381.4m | 8.19% | 0.299 | 0.14% |
+| CRNT | Ceragon Networks Ltd. | Technology | 209.0m | 9.06% | 0.473 | 0.13% |
+| NAGE | Niagen Bioscience, Inc. | Consumer Defensive | 163.9m | 9.71% | 1.592 | 0.11% |
+| GMHS | Gamehaus Holdings Inc. | Communication Services | 57.5m | 11.33% | 0.493 | 0.11% |
+| FTLF | FitLife Brands, Inc. | Consumer Defensive | 59.7m | 8.13% | 0.678 | 0.09% |
+| TRAK | ReposiTrak, Inc. | Technology | 102.0m | 8.00% | -0.156 | 0.08% |
+| CODA | Coda Octopus Group, Inc. | Industrials | 95.2m | 8.03% | -0.204 | 0.08% |
+| SOTK | Sono-Tek Corporation | Technology | 73.9m | 8.13% | 0.500 | 0.07% |
 
 ## Changes versus the previous rebalance
 
-Previous signal: `none`
+Previous signal: `2026-10-13`
 
-- **Additions (180):** `ACN`, `ADBE`, `ADT`, `AERO`, `AGX`, `AMPH`, `ANF`, `ANIP`, `ATAT`, `AU`, `BAH`, `BGSI`, `BILI`, `BILL`, `BKNG`, `BLBD`, `BRBR`, `BTG`, `BULL`, `BWLP`, `BZ`, `BZUN`, `CAAP`, `CARS`, `CART`, `CCLD`, `CCSI`, `CENTA`, `CGEN`, `CHA`, `CHKP`, `CI`, `CLMB`, `CMCL`, `CMCSA`, `COLL`, `CRC`, `CRMD`, `CRNC`, `CRTO` ... (+140 more)
-- **Removals (0):** _none_
-- **Retained (0):** _none_
+- **Additions (82):** `ALG`, `BBW`, `BLKB`, `BVN`, `BWA`, `CAAS`, `CENX`, `CHCI`, `CODA`, `COUR`, `CRM`, `CRNT`, `DAVE`, `DMC`, `DRD`, `DXC`, `EFXT`, `ENIC`, `FRSH`, `GCO`, `GMHS`, `GSL`, `HMY`, `HUBS`, `INOD`, `KNOP`, `KSS`, `KYIV`, `LEA`, `LOPE`, `LTM`, `MCRI`, `MELI`, `MEOH`, `MGA`, `MNR`, `NAGE`, `NATR`, `NEXN`, `NICE` ... (+42 more)
+- **Removals (46):** `ACN`, `AMPH`, `ANF`, `BAH`, `BILL`, `BRBR`, `CHKP`, `CLMB`, `CRC`, `CWCO`, `DOCU`, `DUOL`, `DV`, `EPAM`, `ERIC`, `ERII`, `FISV`, `FLYW`, `G`, `GCT`, `GEN`, `GFI`, `HCSG`, `INCY`, `INFY`, `JAZZ`, `LMB`, `LOGI`, `LQDT`, `MLCO`, `MMS`, `MNSO`, `NOV`, `PERF`, `PGNY`, `PHR`, `RAMP`, `RDCM`, `SANG`, `SWBI` ... (+6 more)
+- **Retained (134):** `ADBE`, `ADT`, `AERO`, `AGX`, `ANIP`, `ATAT`, `AU`, `BGSI`, `BILI`, `BKNG`, `BLBD`, `BTG`, `BULL`, `BWLP`, `BZ`, `BZUN`, `CAAP`, `CARS`, `CART`, `CCLD`, `CCSI`, `CENTA`, `CGEN`, `CHA`, `CI`, `CMCL`, `CMCSA`, `COLL`, `CRMD`, `CRNC`, `CRTO`, `CRUS`, `CTSH`, `CTVA`, `CUVL`, `CVSA`, `CXM`, `DBX`, `DDI`, `DECK` ... (+94 more)
 
 ## Distributions (selected names)
 
@@ -221,98 +257,95 @@ Previous signal: `none`
 
 | Min | P25 | Median | P75 | Max |
 |---|---|---|---|---|
-| 7.59% | 8.83% | 10.50% | 13.29% | 62.00% |
+| 7.88% | 9.15% | 11.53% | 14.83% | 875.52% |
 
 | Bucket | Count |
 |---|---|
-| 0.0759 to 0.185 | 159 |
-| 0.185 to 0.294 | 15 |
-| 0.294 to 0.402 | 1 |
-| 0.402 to 0.511 | 2 |
-| 0.511 to 0.62 | 3 |
+| 0.0788 to 1.81 | 215 |
+| 1.81 to 3.55 | 0 |
+| 3.55 to 5.28 | 0 |
+| 5.28 to 7.02 | 0 |
+| 7.02 to 8.76 | 1 |
 
 ### Growth score
 
 | Min | P25 | Median | P75 | Max |
 |---|---|---|---|---|
-| -0.315 | -0.065 | 0.301 | 0.912 | 2.369 |
+| -0.360 | -0.084 | 0.256 | 0.931 | 2.359 |
 
 | Bucket | Count |
 |---|---|
-| -0.315 to 0.222 | 83 |
-| 0.222 to 0.759 | 42 |
-| 0.759 to 1.3 | 33 |
-| 1.3 to 1.83 | 15 |
-| 1.83 to 2.37 | 7 |
+| -0.36 to 0.184 | 100 |
+| 0.184 to 0.728 | 52 |
+| 0.728 to 1.27 | 34 |
+| 1.27 to 1.82 | 18 |
+| 1.82 to 2.36 | 12 |
 
 ### Sector weights
 
 | Sector | Weight |
 |---|---|
-| Technology | 29.08% |
-| Consumer Cyclical | 19.42% |
-| Communication Services | 12.37% |
-| Industrials | 9.89% |
-| Healthcare | 8.96% |
-| Basic Materials | 6.92% |
-| Consumer Defensive | 6.47% |
-| Energy | 4.61% |
-| Real Estate | 1.23% |
-| Unknown | 0.86% |
-| Utilities | 0.18% |
+| Technology | 25.35% |
+| Consumer Cyclical | 21.27% |
+| Communication Services | 13.52% |
+| Basic Materials | 9.35% |
+| Industrials | 9.10% |
+| Healthcare | 7.32% |
+| Consumer Defensive | 7.20% |
+| Energy | 5.13% |
+| Real Estate | 1.30% |
+| Utilities | 0.45% |
 
 ## Exclusion reasons
 
 | Reason | Count |
 |---|---|
-| symbol_unresolved | 1081 |
-| excluded_sector | 863 |
-| ttm_ebitda_not_positive | 763 |
-| below_min_market_cap | 710 |
-| expected_fcf_not_positive | 317 |
-| market_cap_unavailable | 142 |
-| excluded_industry | 131 |
-| insufficient_annual_history | 103 |
-| fx_rate_unavailable | 49 |
-| market_cap_inconsistent | 26 |
-| ttm_fcf_unavailable | 12 |
-| nci_present_share_unknown | 11 |
-| enterprise_value_unavailable | 4 |
-| normalized_fcf_margin_unavailable | 4 |
-| quote_type | 4 |
-| enterprise_value_not_positive | 3 |
-| forward_growth_unavailable | 2 |
-| ttm_revenue_unavailable | 2 |
+| excluded_sector | 1045 |
+| below_min_market_cap | 980 |
+| ttm_ebitda_not_positive | 819 |
+| expected_fcf_not_positive | 395 |
+| market_cap_unavailable | 168 |
+| excluded_industry | 149 |
+| insufficient_annual_history | 125 |
+| ttm_fcf_unavailable | 88 |
+| fx_rate_unavailable | 62 |
+| market_cap_inconsistent | 32 |
+| nci_present_share_unknown | 14 |
+| normalized_fcf_margin_unavailable | 9 |
+| enterprise_value_not_positive | 4 |
+| enterprise_value_unavailable | 2 |
+| provider_ev_basis_unverifiable | 2 |
+| quote_type | 2 |
 
 ## Data-quality flags raised
 
 | Flag | Count |
 |---|---|
-| preferred_stock_assumed_zero | 779 |
-| nci_adjusted | 613 |
-| fcf_ttm_from_provider_fcf_field | 329 |
-| lease_liabilities_not_reported | 258 |
-| reporting_currency_differs | 232 |
-| lease_inclusion_assumed | 228 |
-| ebitda_ttm_from_provider | 204 |
-| revenue_ttm_from_provider | 198 |
-| nci_loss_years_excluded | 193 |
-| growth_clamped_high | 170 |
-| nci_share_negative_floored | 117 |
-| annual_history_below_preferred | 97 |
-| capex_reported_positive | 80 |
-| market_cap_discrepancy | 74 |
-| fcf_ttm_from_latest_fy | 71 |
-| total_debt_unavailable | 49 |
-| ev_from_provider_fallback | 46 |
-| ttm_quarter_window_unusable | 45 |
-| growth_clamped_low | 31 |
-| cash_unavailable | 24 |
-| provider_ev_implausible | 23 |
-| nci_adjusted_from_book | 21 |
-| stale_statements | 21 |
-| statement_date_unknown | 21 |
-| provider_returned_no_statements | 18 |
+| preferred_stock_assumed_zero | 957 |
+| nci_adjusted | 733 |
+| fcf_ttm_from_latest_fy | 409 |
+| lease_liabilities_not_reported | 309 |
+| reporting_currency_differs | 282 |
+| lease_inclusion_assumed | 273 |
+| ebitda_ttm_from_provider | 245 |
+| revenue_ttm_from_provider | 233 |
+| nci_loss_years_excluded | 231 |
+| growth_clamped_high | 201 |
+| nci_share_negative_floored | 137 |
+| revenue_ttm_from_latest_fy | 105 |
+| market_cap_discrepancy | 97 |
+| annual_history_below_preferred | 91 |
+| capex_reported_positive | 88 |
+| ttm_revenue_provider_rejected | 88 |
+| ttm_revenue_quarterly_rejected | 87 |
+| fcf_provider_field_ignored | 80 |
+| ttm_quarter_window_unusable | 44 |
+| total_debt_unavailable | 39 |
+| ev_from_provider_fallback | 38 |
+| growth_clamped_low | 36 |
+| nci_adjusted_from_book | 28 |
+| provider_ev_implausible | 26 |
+| statement_date_unknown | 23 |
 
 ## Forward-test performance
 
@@ -512,4 +545,6 @@ Previous signal: `none`
 | VRRM | 0.32% | 0.14% | 3.0200 | 1.3600 |
 | FTLF | 0.14% | 0.10% | 8.8500 | 6.3600 |
 | LFVN | 0.12% | 0.08% | 5.9400 | 3.9500 |
+
+Pending signal awaiting execution: `2026-12-04`
 

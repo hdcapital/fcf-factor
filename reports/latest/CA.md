@@ -4,72 +4,73 @@ _Signal generated after market close. Forward-test execution occurs at the next 
 
 - Methodology version: `1.1.3`
 - Configuration hash: `4b3c6ad7e1b16be340e583aeccabb258e994e03ef840d298a3702373c8e73aa6`
-- Latest signal: **2026-10-13** (2026 Q4)
-- Signal generated at: `2026-10-13T23:38:32+00:00`
+- Latest signal: **2026-12-04** (2026 Q4)
+- Signal generated at: `2026-12-05T15:25:06+00:00`
 - Data provider: `yahoo`
 
 ## Universe and coverage
 
 | Stage | Count |
 |---|---|
-| Raw universe | 3606 |
-| Provider metadata resolved | 3281 |
-| Passed security-type / sector filters | 1645 |
-| Above US$50,000,000 market cap | 704 |
-| Fully eligible (financial data complete) | 262 |
-| FCF-yield shortlist | 50 |
-| Selected | 34 |
+| Raw universe | 3679 |
+| Provider metadata resolved | 3667 |
+| Passed security-type / sector filters | 1843 |
+| Above US$50,000,000 market cap | 721 |
+| Fully eligible (financial data complete) | 277 |
+| FCF-yield shortlist | 52 |
+| Selected | 35 |
 
-Metadata coverage: 90.99% - financial-data coverage of market-cap-qualified names: 37.22%
+Metadata coverage: 99.67% - financial-data coverage of market-cap-qualified names: 38.42%
 
-> Note: sector cap relaxed from 0.3500 to 0.4235: 9 sector(s) cannot fill 100% at the configured cap
+> Note: sector cap relaxed from 0.3500 to 0.5637: 6 sector(s) cannot fill 100% at the configured cap
 
 ## Latest picks
 
 | Ticker | Company | Sector | Mkt cap (USD) | FCF yield | Growth score | Weight |
 |---|---|---|---|---|---|---|
-| AFM.V | Alphamin Resources Corp. | Basic Materials | 1,331.4m | 19.94% | 0.226 | 3.00% |
-| BOS.TO | AirBoss of America Corp. | Basic Materials | 132.4m | 10.48% | 0.782 | 3.00% |
-| BTO.TO | B2Gold Corp. | Basic Materials | 6,885.1m | 11.41% | -0.057 | 3.00% |
-| CAS.TO | Cascades Inc. | Consumer Cyclical | 1,309.0m | 28.07% | 0.297 | 3.00% |
-| CPH.TO | Cipher Pharmaceuticals Inc. | Healthcare | 241.3m | 13.71% | 0.510 | 3.00% |
-| DOO.TO | BRP Inc. | Consumer Cyclical | 3,773.2m | 14.06% | -0.658 | 3.00% |
-| DPM.TO | DPM Metals Inc. | Basic Materials | 9,050.7m | 9.56% | 0.492 | 3.00% |
-| DTOL.TO | D2L Inc. | Technology | 401.8m | 12.82% | 1.074 | 3.00% |
-| ENGH.TO | Enghouse Systems Limited | Technology | 646.8m | 15.54% | -0.486 | 3.00% |
-| FVI.TO | Fortuna Mining Corp. | Basic Materials | 3,136.9m | 15.05% | 0.753 | 3.00% |
-| HLF.TO | High Liner Foods Incorporated | Consumer Defensive | 290.1m | 9.46% | -0.569 | 3.00% |
-| HLS.TO | HLS Therapeutics Inc. | Healthcare | 88.1m | 13.57% | -0.540 | 3.00% |
-| HME.V | Hemisphere Energy Corporation | Energy | 151.1m | 13.11% | -0.403 | 3.00% |
-| IMG.TO | IAMGOLD Corporation | Basic Materials | 10,437.8m | 9.85% | 1.344 | 3.00% |
-| K.TO | Kinross Gold Corporation | Basic Materials | 27,799.8m | 12.25% | 0.826 | 3.00% |
-| LAS-A.TO | Lassonde Industries Inc. | Consumer Defensive | 1,121.5m | 9.36% | -0.066 | 3.00% |
-| LNF.TO | Leon's Furniture Limited | Consumer Cyclical | 1,243.2m | 13.29% | -0.238 | 3.00% |
-| LNR.TO | Linamar Corporation | Consumer Cyclical | 3,878.5m | 15.68% | 0.312 | 3.00% |
-| MG.TO | Magna International Inc. | Consumer Cyclical | 17,462.9m | 10.63% | 0.009 | 3.00% |
-| MMY.V | Monument Mining Limited | Basic Materials | 185.2m | 24.15% | 2.487 | 3.00% |
-| MTY.TO | MTY Food Group Inc. | Consumer Cyclical | 507.2m | 9.31% | -0.149 | 3.00% |
-| OGC.TO | OceanaGold Corporation | Basic Materials | 6,026.7m | 12.78% | 0.825 | 3.00% |
-| PIF.TO | Polaris Renewable Energy Inc. | Utilities | 195.5m | 10.12% | -0.046 | 3.00% |
-| SBI.TO | Serabi Gold plc | Basic Materials | 232.4m | 22.17% | 1.394 | 3.00% |
-| SOIL.TO | Saturn Oil & Gas Inc. | Energy | 1,007.9m | 11.07% | 0.406 | 3.00% |
-| THX.V | Thor Explorations Ltd. | Basic Materials | 520.4m | 59.40% | 0.704 | 3.00% |
-| TVA-B.TO | TVA Group Inc. | Communication Services | 63.5m | 81.64% | 0.257 | 3.00% |
-| WGX.TO | Westgold Resources Limited | Basic Materials | 3,247.7m | 12.98% | 1.351 | 3.00% |
-| WJX.TO | Wajax Corporation | Industrials | 566.5m | 14.93% | -0.144 | 3.00% |
-| WRG.TO | Western Energy Services Corp. | Energy | 81.0m | 17.09% | -0.640 | 3.00% |
-| PSD.TO | Pulse Seismic Inc. | Energy | 112.4m | 12.05% | 0.768 | 2.87% |
-| MJS.V | Majestic Gold Corp. | Basic Materials | 90.0m | 12.68% | -0.347 | 2.81% |
-| CEMX.TO | CEMATRIX Corporation | Basic Materials | 51.1m | 12.57% | 0.969 | 2.23% |
-| HAI.TO | Haivision Systems Inc. | Technology | 74.9m | 10.35% | -0.048 | 2.09% |
+| AFM.V | Alphamin Resources Corp. | Basic Materials | 1,122.4m | 19.27% | 0.320 | 3.00% |
+| ALK.TO | Alkane Resources Ltd | Basic Materials | 1,650.9m | 11.58% | 2.030 | 3.00% |
+| APM.TO | Andean Precious Metals Corp. | Basic Materials | 480.8m | 23.63% | 1.866 | 3.00% |
+| ARG.TO | Amerigo Resources Ltd. | Basic Materials | 810.0m | 11.12% | 0.191 | 3.00% |
+| BTO.TO | B2Gold Corp. | Basic Materials | 6,635.1m | 15.64% | 0.111 | 3.00% |
+| DPM.TO | DPM Metals Inc. | Basic Materials | 7,318.6m | 12.21% | 0.600 | 3.00% |
+| ENGH.TO | Enghouse Systems Limited | Technology | 646.8m | 15.52% | -0.480 | 3.00% |
+| FVI.TO | Fortuna Mining Corp. | Basic Materials | 2,555.4m | 17.86% | 0.554 | 3.00% |
+| IMG.TO | IAMGOLD Corporation | Basic Materials | 10,454.9m | 10.82% | 1.422 | 3.00% |
+| K.TO | Kinross Gold Corporation | Basic Materials | 23,868.6m | 12.83% | 0.815 | 3.00% |
+| LNF.TO | Leon's Furniture Limited | Consumer Cyclical | 1,311.5m | 12.42% | -0.618 | 3.00% |
+| LNR.TO | Linamar Corporation | Consumer Cyclical | 3,797.8m | 14.99% | -0.194 | 3.00% |
+| MAI.TO | Mining Americas Inc. | Basic Materials | 244.2m | 13.88% | -0.639 | 3.00% |
+| MG.TO | Magna International Inc. | Consumer Cyclical | 16,611.4m | 11.00% | -0.351 | 3.00% |
+| MMY.V | Monument Mining Limited | Basic Materials | 187.4m | 52.65% | 2.961 | 3.00% |
+| OGC.TO | OceanaGold Corporation | Basic Materials | 5,952.3m | 14.66% | 0.741 | 3.00% |
+| ORE.TO | Orezone Gold Corporation | Basic Materials | 1,318.6m | 12.99% | 1.399 | 3.00% |
+| SBI.TO | Serabi Gold plc | Basic Materials | 160.8m | 38.38% | 1.460 | 3.00% |
+| SOIL.TO | Saturn Oil & Gas Inc. | Energy | 981.2m | 10.20% | 0.660 | 3.00% |
+| SSRM.TO | SSR Mining Inc. | Basic Materials | 4,998.2m | 10.36% | -0.280 | 3.00% |
+| STGO.TO | Steppe Gold Ltd. | Basic Materials | 218.5m | 44.71% | 0.969 | 3.00% |
+| TCL-A.TO | Transcontinental Inc. | Consumer Cyclical | 328.7m | 14.45% | -0.644 | 3.00% |
+| TCW.TO | Trican Well Service Ltd. | Energy | 921.7m | 13.64% | -0.304 | 3.00% |
+| THX.V | Thor Explorations Ltd. | Basic Materials | 482.3m | 76.94% | 0.848 | 3.00% |
+| TOT.TO | Total Energy Services Inc. | Energy | 927.0m | 10.74% | -0.123 | 3.00% |
+| TVA-B.TO | TVA Group Inc. | Communication Services | 97.1m | 93.09% | 0.056 | 3.00% |
+| VLE.TO | Valeura Energy Inc. | Energy | 1,004.3m | 22.22% | 1.151 | 3.00% |
+| MKO.V | Mako Mining Corp. | Basic Materials | 654.3m | 10.43% | 1.073 | 2.85% |
+| CPH.TO | Cipher Pharmaceuticals Inc. | Healthcare | 249.4m | 13.09% | 0.720 | 2.82% |
+| DTOL.TO | D2L Inc. | Technology | 454.5m | 10.94% | 1.191 | 2.55% |
+| HLS.TO | HLS Therapeutics Inc. | Healthcare | 78.9m | 14.42% | -0.741 | 2.48% |
+| HME.V | Hemisphere Energy Corporation | Energy | 149.8m | 13.23% | -0.418 | 2.41% |
+| MJS.V | Majestic Gold Corp. | Basic Materials | 64.9m | 18.34% | -0.029 | 2.24% |
+| SHLE.TO | Source Energy Services Ltd. | Energy | 76.8m | 10.38% | 0.005 | 2.17% |
+| HAI.TO | Haivision Systems Inc. | Technology | 71.5m | 10.84% | -0.224 | 1.47% |
 
 ## Changes versus the previous rebalance
 
-Previous signal: `none`
+Previous signal: `2026-10-13`
 
-- **Additions (34):** `AFM.V`, `BOS.TO`, `BTO.TO`, `CAS.TO`, `CEMX.TO`, `CPH.TO`, `DOO.TO`, `DPM.TO`, `DTOL.TO`, `ENGH.TO`, `FVI.TO`, `HAI.TO`, `HLF.TO`, `HLS.TO`, `HME.V`, `IMG.TO`, `K.TO`, `LAS-A.TO`, `LNF.TO`, `LNR.TO`, `MG.TO`, `MJS.V`, `MMY.V`, `MTY.TO`, `OGC.TO`, `PIF.TO`, `PSD.TO`, `SBI.TO`, `SOIL.TO`, `THX.V`, `TVA-B.TO`, `WGX.TO`, `WJX.TO`, `WRG.TO`
-- **Removals (0):** _none_
-- **Retained (0):** _none_
+- **Additions (13):** `ALK.TO`, `APM.TO`, `ARG.TO`, `MAI.TO`, `MKO.V`, `ORE.TO`, `SHLE.TO`, `SSRM.TO`, `STGO.TO`, `TCL-A.TO`, `TCW.TO`, `TOT.TO`, `VLE.TO`
+- **Removals (12):** `BOS.TO`, `CAS.TO`, `CEMX.TO`, `DOO.TO`, `HLF.TO`, `LAS-A.TO`, `MTY.TO`, `PIF.TO`, `PSD.TO`, `WGX.TO`, `WJX.TO`, `WRG.TO`
+- **Retained (22):** `AFM.V`, `BTO.TO`, `CPH.TO`, `DPM.TO`, `DTOL.TO`, `ENGH.TO`, `FVI.TO`, `HAI.TO`, `HLS.TO`, `HME.V`, `IMG.TO`, `K.TO`, `LNF.TO`, `LNR.TO`, `MG.TO`, `MJS.V`, `MMY.V`, `OGC.TO`, `SBI.TO`, `SOIL.TO`, `THX.V`, `TVA-B.TO`
 
 ## Distributions (selected names)
 
@@ -77,64 +78,59 @@ Previous signal: `none`
 
 | Min | P25 | Median | P75 | Max |
 |---|---|---|---|---|
-| 9.31% | 10.74% | 12.90% | 15.42% | 81.64% |
+| 10.20% | 11.06% | 13.64% | 18.10% | 93.09% |
 
 | Bucket | Count |
 |---|---|
-| 0.0931 to 0.238 | 30 |
-| 0.238 to 0.382 | 2 |
-| 0.382 to 0.527 | 0 |
-| 0.527 to 0.672 | 1 |
-| 0.672 to 0.816 | 1 |
+| 0.102 to 0.268 | 30 |
+| 0.268 to 0.434 | 1 |
+| 0.434 to 0.599 | 2 |
+| 0.599 to 0.765 | 0 |
+| 0.765 to 0.931 | 2 |
 
 ### Growth score
 
 | Min | P25 | Median | P75 | Max |
 |---|---|---|---|---|
-| -0.658 | -0.147 | 0.277 | 0.778 | 2.487 |
+| -0.741 | -0.252 | 0.320 | 1.021 | 2.961 |
 
 | Bucket | Count |
 |---|---|
-| -0.658 to -0.0286 | 14 |
-| -0.0286 to 0.6 | 8 |
-| 0.6 to 1.23 | 8 |
-| 1.23 to 1.86 | 3 |
-| 1.86 to 2.49 | 1 |
+| -0.741 to -0.000522 | 13 |
+| -0.000522 to 0.74 | 9 |
+| 0.74 to 1.48 | 10 |
+| 1.48 to 2.22 | 2 |
+| 2.22 to 2.96 | 1 |
 
 ### Sector weights
 
 | Sector | Weight |
 |---|---|
-| Basic Materials | 41.04% |
-| Consumer Cyclical | 18.00% |
-| Energy | 11.87% |
-| Technology | 8.09% |
-| Consumer Defensive | 6.00% |
-| Healthcare | 6.00% |
+| Basic Materials | 56.10% |
+| Energy | 16.58% |
+| Consumer Cyclical | 12.00% |
+| Technology | 7.03% |
+| Healthcare | 5.30% |
 | Communication Services | 3.00% |
-| Industrials | 3.00% |
-| Utilities | 3.00% |
 
 ## Exclusion reasons
 
 | Reason | Count |
 |---|---|
-| quote_type | 1400 |
-| below_min_market_cap | 884 |
-| symbol_unresolved | 325 |
-| ttm_ebitda_not_positive | 279 |
-| excluded_sector | 221 |
-| expected_fcf_not_positive | 80 |
-| market_cap_unavailable | 43 |
-| insufficient_annual_history | 36 |
-| market_cap_inconsistent | 13 |
-| normalized_fcf_margin_unavailable | 13 |
-| quote_type_missing | 13 |
-| ttm_fcf_unavailable | 12 |
-| forward_growth_unavailable | 9 |
-| enterprise_value_unavailable | 7 |
+| quote_type | 1593 |
+| below_min_market_cap | 1059 |
+| ttm_ebitda_not_positive | 233 |
+| excluded_sector | 229 |
+| expected_fcf_not_positive | 88 |
+| ttm_fcf_unavailable | 57 |
+| market_cap_unavailable | 50 |
+| insufficient_annual_history | 37 |
+| market_cap_inconsistent | 12 |
+| normalized_fcf_margin_unavailable | 12 |
+| symbol_unresolved | 12 |
+| forward_growth_unavailable | 8 |
+| enterprise_value_unavailable | 6 |
 | nci_present_share_unknown | 3 |
-| ttm_revenue_unavailable | 3 |
 | excluded_industry | 2 |
 | market_cap_non_positive | 1 |
 
@@ -142,31 +138,31 @@ Previous signal: `none`
 
 | Flag | Count |
 |---|---|
-| reporting_currency_differs | 255 |
-| preferred_stock_assumed_zero | 235 |
-| fcf_ttm_from_provider_fcf_field | 151 |
-| nci_adjusted | 100 |
-| growth_clamped_high | 73 |
-| ebitda_ttm_from_provider | 58 |
-| revenue_ttm_from_provider | 43 |
-| capex_reported_positive | 39 |
-| lease_liabilities_not_reported | 39 |
-| nci_loss_years_excluded | 39 |
-| lease_inclusion_assumed | 37 |
-| annual_history_below_preferred | 33 |
-| nci_share_negative_floored | 23 |
-| revenue_ttm_from_latest_fy | 16 |
-| market_cap_discrepancy | 15 |
-| stale_statements | 13 |
-| ev_from_provider_fallback | 12 |
-| cash_unavailable | 11 |
-| total_debt_unavailable | 10 |
-| growth_clamped_low | 9 |
-| growth_unavailable | 9 |
-| statement_date_unknown | 9 |
-| nci_adjusted_from_book | 8 |
-| growth_from_yoy_only | 7 |
-| fcf_ttm_from_latest_fy | 6 |
+| fcf_per_share_trend_unavailable | 277 |
+| reporting_currency_differs | 265 |
+| preferred_stock_assumed_zero | 254 |
+| nci_adjusted | 112 |
+| growth_clamped_high | 80 |
+| fcf_ttm_from_latest_fy | 69 |
+| fcf_provider_field_ignored | 45 |
+| lease_liabilities_not_reported | 44 |
+| nci_loss_years_excluded | 42 |
+| lease_inclusion_assumed | 38 |
+| capex_reported_positive | 32 |
+| nci_share_negative_floored | 29 |
+| revenue_ttm_from_latest_fy | 25 |
+| ebitda_ttm_from_provider | 21 |
+| annual_history_below_preferred | 20 |
+| market_cap_discrepancy | 18 |
+| revenue_ttm_from_provider | 16 |
+| ttm_revenue_quarterly_rejected | 16 |
+| ttm_quarter_window_unusable | 12 |
+| statement_date_unknown | 11 |
+| growth_from_yoy_only | 9 |
+| nci_adjusted_from_book | 9 |
+| ttm_revenue_provider_rejected | 9 |
+| growth_clamped_low | 8 |
+| growth_unavailable | 8 |
 
 ## Forward-test performance
 
@@ -220,4 +216,6 @@ Previous signal: `none`
 | MJS.V | 2.81% | 1.97% | 0.0900 | 0.0650 |
 | HAI.TO | 2.09% | 1.93% | 3.9800 | 3.8000 |
 | CEMX.TO | 2.23% | 1.91% | 0.4900 | 0.4325 |
+
+Pending signal awaiting execution: `2026-12-04`
 

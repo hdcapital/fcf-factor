@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-10-13",
+  "as_of": "2026-12-04",
   "excluded_count": 1,
-  "fetched_at": "2026-10-13T23:38:29.011147+00:00",
+  "fetched_at": "2026-12-05T15:24:59.205583+00:00",
   "market": "NZ",
-  "path": "2026-10-13.csv",
-  "size": 170,
+  "path": "2026-12-04.csv",
+  "size": 171,
   "sources": [
     "https://www.nzx.com/markets/NZSX"
   ],
