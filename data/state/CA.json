@@ -1,6 +1,6 @@
 {
-  "active_signal_date": "2026-10-13",
-  "cash": 0.30029752861395276,
+  "active_signal_date": "2026-12-04",
+  "cash": 6.217248937900877e-15,
   "currency": "CAD",
   "executions": [
     {
@@ -262,357 +262,648 @@
       "transaction_cost": 0.0,
       "transaction_cost_bps": 0.0,
       "turnover": 0.5
+    },
+    {
+      "awaiting_first_trade": [],
+      "bought": [
+        "ALK.TO",
+        "APM.TO",
+        "ARG.TO",
+        "MAI.TO",
+        "MKO.V",
+        "ORE.TO",
+        "SHLE.TO",
+        "SSRM.TO",
+        "STGO.TO",
+        "TCL-A.TO",
+        "TCW.TO",
+        "TOT.TO",
+        "VLE.TO"
+      ],
+      "cancelled_unfilled_purchases": [],
+      "execution_date": "2026-12-07",
+      "execution_methodology_version": "1.1.3",
+      "held_without_trade": [],
+      "nav_after": 102.54604772955516,
+      "nav_before": 102.54604772955516,
+      "positions": [
+        {
+          "execution_open_price": 1.220000029,
+          "shares": 2.5216240645317973,
+          "target_weight": 0.0299999999997,
+          "ticker": "AFM.V"
+        },
+        {
+          "execution_open_price": 1.700000048,
+          "shares": 1.809636085290211,
+          "target_weight": 0.0299999999997,
+          "ticker": "ALK.TO"
+        },
+        {
+          "execution_open_price": 4.5,
+          "shares": 0.6836403181901979,
+          "target_weight": 0.0299999999997,
+          "ticker": "APM.TO"
+        },
+        {
+          "execution_open_price": 7.059999943,
+          "shares": 0.43574808168463613,
+          "target_weight": 0.0299999999997,
+          "ticker": "ARG.TO"
+        },
+        {
+          "execution_open_price": 7.039999962,
+          "shares": 0.43698600120189757,
+          "target_weight": 0.0299999999997,
+          "ticker": "BTO.TO"
+        },
+        {
+          "execution_open_price": 14.06000042,
+          "shares": 0.20545279584494383,
+          "target_weight": 0.028169456159718304,
+          "ticker": "CPH.TO"
+        },
+        {
+          "execution_open_price": 47.49000168,
+          "shares": 0.06477956039221372,
+          "target_weight": 0.0299999999997,
+          "ticker": "DPM.TO"
+        },
+        {
+          "execution_open_price": 12.47999954,
+          "shares": 0.20989745601845572,
+          "target_weight": 0.02554481827974455,
+          "ticker": "DTOL.TO"
+        },
+        {
+          "execution_open_price": 17.09000015,
+          "shares": 0.18001061467842588,
+          "target_weight": 0.0299999999997,
+          "ticker": "ENGH.TO"
+        },
+        {
+          "execution_open_price": 12.06999969,
+          "shares": 0.2548783356145961,
+          "target_weight": 0.0299999999997,
+          "ticker": "FVI.TO"
+        },
+        {
+          "execution_open_price": 3.75,
+          "shares": 0.403119760597909,
+          "target_weight": 0.014741661289852583,
+          "ticker": "HAI.TO"
+        },
+        {
+          "execution_open_price": 3.730000019,
+          "shares": 0.6814923993157493,
+          "target_weight": 0.024788538599752115,
+          "ticker": "HLS.TO"
+        },
+        {
+          "execution_open_price": 2.25,
+          "shares": 1.0964645511782052,
+          "target_weight": 0.02405792611975942,
+          "ticker": "HME.V"
+        },
+        {
+          "execution_open_price": 25.87999916,
+          "shares": 0.11887100199797265,
+          "target_weight": 0.0299999999997,
+          "ticker": "IMG.TO"
+        },
+        {
+          "execution_open_price": 28.31999969,
+          "shares": 0.10862928903711053,
+          "target_weight": 0.0299999999997,
+          "ticker": "K.TO"
+        },
+        {
+          "execution_open_price": 27.11000061,
+          "shares": 0.11347773377478691,
+          "target_weight": 0.0299999999997,
+          "ticker": "LNF.TO"
+        },
+        {
+          "execution_open_price": 92.26000214,
+          "shares": 0.033344692830026536,
+          "target_weight": 0.0299999999997,
+          "ticker": "LNR.TO"
+        },
+        {
+          "execution_open_price": 3.049999952,
+          "shares": 1.0086496656626474,
+          "target_weight": 0.0299999999997,
+          "ticker": "MAI.TO"
+        },
+        {
+          "execution_open_price": 90.84999847,
+          "shares": 0.033862206754706296,
+          "target_weight": 0.0299999999997,
+          "ticker": "MG.TO"
+        },
+        {
+          "execution_open_price": 0.0700000003,
+          "shares": 32.8535079541187,
+          "target_weight": 0.022426467109775736,
+          "ticker": "MJS.V"
+        },
+        {
+          "execution_open_price": 10.64000034,
+          "shares": 0.27511940850387195,
+          "target_weight": 0.02854591341971454,
+          "ticker": "MKO.V"
+        },
+        {
+          "execution_open_price": 0.7599999905,
+          "shares": 4.04787035567192,
+          "target_weight": 0.0299999999997,
+          "ticker": "MMY.V"
+        },
+        {
+          "execution_open_price": 37.88999939,
+          "shares": 0.08119243814682707,
+          "target_weight": 0.0299999999997,
+          "ticker": "OGC.TO"
+        },
+        {
+          "execution_open_price": 2.529999971,
+          "shares": 1.2159610541971388,
+          "target_weight": 0.0299999999997,
+          "ticker": "ORE.TO"
+        },
+        {
+          "execution_open_price": 2.960000038,
+          "shares": 1.0393180379600693,
+          "target_weight": 0.0299999999997,
+          "ticker": "SBI.TO"
+        },
+        {
+          "execution_open_price": 8.460000038,
+          "shares": 0.26333751034944636,
+          "target_weight": 0.021725219029782746,
+          "ticker": "SHLE.TO"
+        },
+        {
+          "execution_open_price": 7.889999866,
+          "shares": 0.389908933346475,
+          "target_weight": 0.0299999999997,
+          "ticker": "SOIL.TO"
+        },
+        {
+          "execution_open_price": 34.81000137,
+          "shares": 0.08837636629647425,
+          "target_weight": 0.0299999999997,
+          "ticker": "SSRM.TO"
+        },
+        {
+          "execution_open_price": 1.220000029,
+          "shares": 2.5216240645317973,
+          "target_weight": 0.0299999999997,
+          "ticker": "STGO.TO"
+        },
+        {
+          "execution_open_price": 5.550000191,
+          "shares": 0.5543029416187439,
+          "target_weight": 0.0299999999997,
+          "ticker": "TCL-A.TO"
+        },
+        {
+          "execution_open_price": 6.489999771,
+          "shares": 0.4740187273353127,
+          "target_weight": 0.0299999999997,
+          "ticker": "TCW.TO"
+        },
+        {
+          "execution_open_price": 1.00999999,
+          "shares": 3.0459222399159533,
+          "target_weight": 0.0299999999997,
+          "ticker": "THX.V"
+        },
+        {
+          "execution_open_price": 36.16999817,
+          "shares": 0.08505340302747079,
+          "target_weight": 0.0299999999997,
+          "ticker": "TOT.TO"
+        },
+        {
+          "execution_open_price": 3.210000038,
+          "shares": 0.9583742664914855,
+          "target_weight": 0.0299999999997,
+          "ticker": "TVA-B.TO"
+        },
+        {
+          "execution_open_price": 13.43000031,
+          "shares": 0.2290678600778,
+          "target_weight": 0.0299999999997,
+          "ticker": "VLE.TO"
+        }
+      ],
+      "recorded_at": "2026-12-08T08:31:54+00:00",
+      "retained": [
+        "AFM.V",
+        "BTO.TO",
+        "CPH.TO",
+        "DPM.TO",
+        "DTOL.TO",
+        "ENGH.TO",
+        "FVI.TO",
+        "HAI.TO",
+        "HLS.TO",
+        "HME.V",
+        "IMG.TO",
+        "K.TO",
+        "LNF.TO",
+        "LNR.TO",
+        "MG.TO",
+        "MJS.V",
+        "MMY.V",
+        "OGC.TO",
+        "SBI.TO",
+        "SOIL.TO",
+        "THX.V",
+        "TVA-B.TO"
+      ],
+      "sale_awaiting_trade": [],
+      "signal_date": "2026-12-04",
+      "signal_timestamp": "2026-12-05T15:25:06+00:00",
+      "sold": [
+        "BOS.TO",
+        "CAS.TO",
+        "CEMX.TO",
+        "DOO.TO",
+        "HLF.TO",
+        "LAS-A.TO",
+        "MTY.TO",
+        "PIF.TO",
+        "PSD.TO",
+        "WGX.TO",
+        "WJX.TO",
+        "WRG.TO"
+      ],
+      "transaction_cost": 0.0,
+      "transaction_cost_bps": 0.0,
+      "turnover": 0.42146984810155436
     }
   ],
   "fills": [],
   "inception_date": "2026-10-14",
-  "last_processed_date": "2026-12-04",
+  "last_processed_date": "2026-12-07",
   "market": "CA",
   "methodology_version": "1.1.2",
-  "nav": 103.10503148610202,
+  "nav": 103.20377413422729,
   "positions": {
     "AFM.V": {
-      "drifted_weight": 0.024882560435349053,
+      "drifted_weight": 0.02883146755033493,
       "entry_date": "2026-10-14",
       "entry_price": 1.450000048,
-      "last_price": 1.24000001,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 1.450000048,
-      "shares": 2.068965448751489,
-      "target_weight": 0.03
+      "last_price": 1.179999948,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 1.220000029,
+      "shares": 2.5216240645317973,
+      "target_weight": 0.0299999999997
     },
-    "BOS.TO": {
-      "drifted_weight": 0.027291130637701985,
-      "entry_date": "2026-10-14",
-      "entry_price": 6.929999828,
-      "last_price": 6.5,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 6.929999828,
-      "shares": 0.4329004436448595,
-      "target_weight": 0.03
+    "ALK.TO": {
+      "drifted_weight": 0.030159498964934958,
+      "entry_date": "2026-12-07",
+      "entry_price": 1.700000048,
+      "last_price": 1.720000029,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 1.700000048,
+      "shares": 1.809636085290211,
+      "target_weight": 0.0299999999997
+    },
+    "APM.TO": {
+      "drifted_weight": 0.02914639014141537,
+      "entry_date": "2026-12-07",
+      "entry_price": 4.5,
+      "last_price": 4.400000095,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 4.5,
+      "shares": 0.6836403181901979,
+      "target_weight": 0.0299999999997
+    },
+    "ARG.TO": {
+      "drifted_weight": 0.03044213946496267,
+      "entry_date": "2026-12-07",
+      "entry_price": 7.059999943,
+      "last_price": 7.210000038,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 7.059999943,
+      "shares": 0.43574808168463613,
+      "target_weight": 0.0299999999997
     },
     "BTO.TO": {
-      "drifted_weight": 0.028815224221161066,
+      "drifted_weight": 0.03052862273402304,
       "entry_date": "2026-10-14",
       "entry_price": 7.239999771,
-      "last_price": 7.170000076,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 7.239999771,
-      "shares": 0.41436465399026323,
-      "target_weight": 0.03
-    },
-    "CAS.TO": {
-      "drifted_weight": 0.02593630490914432,
-      "entry_date": "2026-10-14",
-      "entry_price": 18.22999954,
-      "last_price": 16.25,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 18.22999954,
-      "shares": 0.1645639098024903,
-      "target_weight": 0.03
-    },
-    "CEMX.TO": {
-      "drifted_weight": 0.019083154297768565,
-      "entry_date": "2026-10-14",
-      "entry_price": 0.4900000095,
-      "last_price": 0.4325000048,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 0.4900000095,
-      "shares": 4.549292954656566,
-      "target_weight": 0.02229153591
+      "last_price": 7.210000038,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 7.039999962,
+      "shares": 0.43698600120189757,
+      "target_weight": 0.0299999999997
     },
     "CPH.TO": {
-      "drifted_weight": 0.03032506321671833,
+      "drifted_weight": 0.027651502361034145,
       "entry_date": "2026-10-14",
       "entry_price": 13.5,
-      "last_price": 14.06999969,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 13.5,
-      "shares": 0.2222222222222222,
-      "target_weight": 0.03
-    },
-    "DOO.TO": {
-      "drifted_weight": 0.032075568027313144,
-      "entry_date": "2026-10-14",
-      "entry_price": 75.5,
-      "last_price": 83.23000336,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 75.5,
-      "shares": 0.039735099337748346,
-      "target_weight": 0.03
+      "last_price": 13.89000034,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 14.06000042,
+      "shares": 0.20545279584494383,
+      "target_weight": 0.028169456159718304
     },
     "DPM.TO": {
-      "drifted_weight": 0.02442949303857169,
+      "drifted_weight": 0.030819379841750403,
       "entry_date": "2026-10-14",
       "entry_price": 57.16999817,
-      "last_price": 48.0,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 57.16999817,
-      "shares": 0.05247507601940509,
-      "target_weight": 0.03
+      "last_price": 49.09999847,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 47.49000168,
+      "shares": 0.06477956039221372,
+      "target_weight": 0.0299999999997
     },
     "DTOL.TO": {
-      "drifted_weight": 0.033191610793180816,
+      "drifted_weight": 0.02528032976763336,
       "entry_date": "2026-10-14",
       "entry_price": 10.80000019,
-      "last_price": 12.31999969,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 10.80000019,
-      "shares": 0.2777777728909466,
-      "target_weight": 0.03
+      "last_price": 12.43000031,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 12.47999954,
+      "shares": 0.20989745601845572,
+      "target_weight": 0.02554481827974455
     },
     "ENGH.TO": {
-      "drifted_weight": 0.029130654777737613,
+      "drifted_weight": 0.02966926958601378,
       "entry_date": "2026-10-14",
       "entry_price": 17.05999947,
-      "last_price": 17.07999992,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 17.05999947,
-      "shares": 0.17584994684645203,
-      "target_weight": 0.03
+      "last_price": 17.01000023,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 17.09000015,
+      "shares": 0.18001061467842588,
+      "target_weight": 0.0299999999997
     },
     "FVI.TO": {
-      "drifted_weight": 0.024459406096044252,
+      "drifted_weight": 0.030969548790482634,
       "entry_date": "2026-10-14",
       "entry_price": 14.61999989,
-      "last_price": 12.28999996,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 14.61999989,
-      "shares": 0.20519835995703278,
-      "target_weight": 0.03
+      "last_price": 12.53999996,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 12.06999969,
+      "shares": 0.2548783356145961,
+      "target_weight": 0.0299999999997
     },
     "HAI.TO": {
-      "drifted_weight": 0.019330874110349713,
+      "drifted_weight": 0.01464771143229739,
       "entry_date": "2026-10-14",
       "entry_price": 3.980000019,
-      "last_price": 3.799999952,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 3.980000019,
-      "shares": 0.5245027392046351,
-      "target_weight": 0.02087520912
-    },
-    "HLF.TO": {
-      "drifted_weight": 0.053446698211714175,
-      "entry_date": "2026-10-14",
-      "entry_price": 14.59000015,
-      "last_price": 26.79999924,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 14.59000015,
-      "shares": 0.2056202857544179,
-      "target_weight": 0.03
+      "last_price": 3.75,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 3.75,
+      "shares": 0.403119760597909,
+      "target_weight": 0.014741661289852583
     },
     "HLS.TO": {
-      "drifted_weight": 0.02676163344300808,
+      "drifted_weight": 0.025290895216595173,
       "entry_date": "2026-10-14",
       "entry_price": 4.050000191,
-      "last_price": 3.724999905,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 4.050000191,
-      "shares": 0.7407407058070433,
-      "target_weight": 0.03
+      "last_price": 3.829999924,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 3.730000019,
+      "shares": 0.6814923993157493,
+      "target_weight": 0.024788538599752115
     },
     "HME.V": {
-      "drifted_weight": 0.02896892688167505,
+      "drifted_weight": 0.0242233306471661,
       "entry_date": "2026-10-14",
       "entry_price": 2.279999971,
-      "last_price": 2.269999981,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 2.279999971,
-      "shares": 1.3157894904201295,
-      "target_weight": 0.03
+      "last_price": 2.279999971,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 2.25,
+      "shares": 1.0964645511782052,
+      "target_weight": 0.02405792611975942
     },
     "IMG.TO": {
-      "drifted_weight": 0.030380725326548296,
+      "drifted_weight": 0.030269532686515086,
       "entry_date": "2026-10-14",
       "entry_price": 25.14999962,
-      "last_price": 26.26000023,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 25.14999962,
-      "shares": 0.1192842960368999,
-      "target_weight": 0.03
+      "last_price": 26.28000069,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 25.87999916,
+      "shares": 0.11887100199797265,
+      "target_weight": 0.0299999999997
     },
     "K.TO": {
-      "drifted_weight": 0.02586758153253685,
+      "drifted_weight": 0.02986143721084472,
       "entry_date": "2026-10-14",
       "entry_price": 32.43999863,
-      "last_price": 28.84000015,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 32.43999863,
-      "shares": 0.0924784256071345,
-      "target_weight": 0.03
-    },
-    "LAS-A.TO": {
-      "drifted_weight": 0.02853396776723687,
-      "entry_date": "2026-10-14",
-      "entry_price": 233.0,
-      "last_price": 228.4949951,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 233.0,
-      "shares": 0.012875536480686695,
-      "target_weight": 0.03
+      "last_price": 28.37000084,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 28.31999969,
+      "shares": 0.10862928903711053,
+      "target_weight": 0.0299999999997
     },
     "LNF.TO": {
-      "drifted_weight": 0.03095134947269541,
+      "drifted_weight": 0.02956690506312218,
       "entry_date": "2026-10-14",
       "entry_price": 25.56999969,
-      "last_price": 27.20000076,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 25.56999969,
-      "shares": 0.11732499164531668,
-      "target_weight": 0.03
+      "last_price": 26.88999939,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 27.11000061,
+      "shares": 0.11347773377478691,
+      "target_weight": 0.0299999999997
     },
     "LNR.TO": {
-      "drifted_weight": 0.028806202024433288,
+      "drifted_weight": 0.029362933847299027,
       "entry_date": "2026-10-14",
       "entry_price": 93.19999695,
-      "last_price": 92.26999664,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 93.19999695,
-      "shares": 0.032188842255106966,
-      "target_weight": 0.03
+      "last_price": 90.87999725,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 92.26000214,
+      "shares": 0.033344692830026536,
+      "target_weight": 0.0299999999997
+    },
+    "MAI.TO": {
+      "drifted_weight": 0.029124671535071065,
+      "entry_date": "2026-12-07",
+      "entry_price": 3.049999952,
+      "last_price": 2.980000019,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 3.049999952,
+      "shares": 1.0086496656626474,
+      "target_weight": 0.0299999999997
     },
     "MG.TO": {
-      "drifted_weight": 0.028838131433595912,
+      "drifted_weight": 0.029615223665849098,
       "entry_date": "2026-10-14",
       "entry_price": 92.33000183,
-      "last_price": 91.51000214,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 92.33000183,
-      "shares": 0.03249214708696383,
-      "target_weight": 0.03
+      "last_price": 90.26000214,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 90.84999847,
+      "shares": 0.033862206754706296,
+      "target_weight": 0.0299999999997
     },
     "MJS.V": {
-      "drifted_weight": 0.019686110352367614,
+      "drifted_weight": 0.02228354133302627,
       "entry_date": "2026-10-14",
       "entry_price": 0.09000000358,
-      "last_price": 0.06499999762,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 0.09000000358,
-      "shares": 31.226724646759177,
-      "target_weight": 0.0281040533
+      "last_price": 0.0700000003,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 0.0700000003,
+      "shares": 32.8535079541187,
+      "target_weight": 0.022426467109775736
+    },
+    "MKO.V": {
+      "drifted_weight": 0.029243697828767515,
+      "entry_date": "2026-12-07",
+      "entry_price": 10.64000034,
+      "last_price": 10.97000027,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 10.64000034,
+      "shares": 0.27511940850387195,
+      "target_weight": 0.02854591341971454
     },
     "MMY.V": {
-      "drifted_weight": 0.02872351090902743,
+      "drifted_weight": 0.0305932490177012,
       "entry_date": "2026-10-14",
       "entry_price": 0.7799999714,
-      "last_price": 0.7699999809,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 0.7799999714,
-      "shares": 3.8461539871794925,
-      "target_weight": 0.03
-    },
-    "MTY.TO": {
-      "drifted_weight": 0.03393828185261762,
-      "entry_date": "2026-10-14",
-      "entry_price": 31.54999924,
-      "last_price": 36.79999924,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 31.54999924,
-      "shares": 0.09508716552349432,
-      "target_weight": 0.03
+      "last_price": 0.7799999714,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 0.7599999905,
+      "shares": 4.04787035567192,
+      "target_weight": 0.0299999999997
     },
     "OGC.TO": {
-      "drifted_weight": 0.030018259413757277,
+      "drifted_weight": 0.029856011713010118,
       "entry_date": "2026-10-14",
       "entry_price": 37.25,
-      "last_price": 38.43000031,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 37.25,
-      "shares": 0.08053691275167785,
-      "target_weight": 0.03
+      "last_price": 37.95000076,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 37.88999939,
+      "shares": 0.08119243814682707,
+      "target_weight": 0.0299999999997
     },
-    "PIF.TO": {
-      "drifted_weight": 0.03111743679156429,
-      "entry_date": "2026-10-14",
-      "entry_price": 13.39000034,
-      "last_price": 14.31999969,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 13.39000034,
-      "shares": 0.22404779117429058,
-      "target_weight": 0.03
-    },
-    "PSD.TO": {
-      "drifted_weight": 0.030014293088368994,
-      "entry_date": "2026-10-14",
-      "entry_price": 3.109999895,
-      "last_price": 3.349999905,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 3.109999895,
-      "shares": 0.9237685736320579,
-      "target_weight": 0.02872920167
+    "ORE.TO": {
+      "drifted_weight": 0.03063355630080351,
+      "entry_date": "2026-12-07",
+      "entry_price": 2.529999971,
+      "last_price": 2.599999905,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 2.529999971,
+      "shares": 1.2159610541971388,
+      "target_weight": 0.0299999999997
     },
     "SBI.TO": {
-      "drifted_weight": 0.02063584612937166,
+      "drifted_weight": 0.029405986121054908,
       "entry_date": "2026-10-14",
       "entry_price": 4.230000019,
-      "last_price": 3.0,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 4.230000019,
-      "shares": 0.7092198549704072,
-      "target_weight": 0.03
+      "last_price": 2.920000076,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 2.960000038,
+      "shares": 1.0393180379600693,
+      "target_weight": 0.0299999999997
+    },
+    "SHLE.TO": {
+      "drifted_weight": 0.020515078939351963,
+      "entry_date": "2026-12-07",
+      "entry_price": 8.460000038,
+      "last_price": 8.039999962,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 8.460000038,
+      "shares": 0.26333751034944636,
+      "target_weight": 0.021725219029782746
     },
     "SOIL.TO": {
-      "drifted_weight": 0.028306265769926876,
+      "drifted_weight": 0.02965768563606607,
       "entry_date": "2026-10-14",
       "entry_price": 8.100000381,
-      "last_price": 7.880000114,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 8.100000381,
-      "shares": 0.3703703529492464,
-      "target_weight": 0.03
+      "last_price": 7.849999905,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 7.889999866,
+      "shares": 0.389908933346475,
+      "target_weight": 0.0299999999997
+    },
+    "SSRM.TO": {
+      "drifted_weight": 0.031033357936028565,
+      "entry_date": "2026-12-07",
+      "entry_price": 34.81000137,
+      "last_price": 36.24000168,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 34.81000137,
+      "shares": 0.08837636629647425,
+      "target_weight": 0.0299999999997
+    },
+    "STGO.TO": {
+      "drifted_weight": 0.030297475954405708,
+      "entry_date": "2026-12-07",
+      "entry_price": 1.220000029,
+      "last_price": 1.24000001,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 1.220000029,
+      "shares": 2.5216240645317973,
+      "target_weight": 0.0299999999997
+    },
+    "TCL-A.TO": {
+      "drifted_weight": 0.03045332157153124,
+      "entry_date": "2026-12-07",
+      "entry_price": 5.550000191,
+      "last_price": 5.670000076,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 5.550000191,
+      "shares": 0.5543029416187439,
+      "target_weight": 0.0299999999997
+    },
+    "TCW.TO": {
+      "drifted_weight": 0.029716946807843626,
+      "entry_date": "2026-12-07",
+      "entry_price": 6.489999771,
+      "last_price": 6.46999979,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 6.489999771,
+      "shares": 0.4740187273353127,
+      "target_weight": 0.0299999999997
     },
     "THX.V": {
-      "drifted_weight": 0.02749489698822901,
+      "drifted_weight": 0.029513671040309178,
       "entry_date": "2026-10-14",
       "entry_price": 1.090000033,
-      "last_price": 1.029999971,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 1.090000033,
-      "shares": 2.752293494655335,
-      "target_weight": 0.03
+      "last_price": 1.0,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 1.00999999,
+      "shares": 3.0459222399159533,
+      "target_weight": 0.0299999999997
+    },
+    "TOT.TO": {
+      "drifted_weight": 0.03017966691613336,
+      "entry_date": "2026-12-07",
+      "entry_price": 36.16999817,
+      "last_price": 36.61999893,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 36.16999817,
+      "shares": 0.08505340302747079,
+      "target_weight": 0.0299999999997
     },
     "TVA-B.TO": {
-      "drifted_weight": 0.04632285572826239,
+      "drifted_weight": 0.03148032997136243,
       "entry_date": "2026-10-14",
       "entry_price": 2.00999999,
-      "last_price": 3.200000048,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 2.00999999,
-      "shares": 1.4925373208583947,
-      "target_weight": 0.03
+      "last_price": 3.390000105,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 3.210000038,
+      "shares": 0.9583742664914855,
+      "target_weight": 0.0299999999997
     },
-    "WGX.TO": {
-      "drifted_weight": 0.03530139742779593,
-      "entry_date": "2026-10-14",
-      "entry_price": 4.829999924,
-      "last_price": 5.860000134,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 4.829999924,
-      "shares": 0.6211180221956459,
-      "target_weight": 0.03
-    },
-    "WJX.TO": {
-      "drifted_weight": 0.029790818586176243,
-      "entry_date": "2026-10-14",
-      "entry_price": 36.88000107,
-      "last_price": 37.75999832,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 36.88000107,
-      "shares": 0.08134490002605632,
-      "target_weight": 0.03
-    },
-    "WRG.TO": {
-      "drifted_weight": 0.03423122630601895,
-      "entry_date": "2026-10-14",
-      "entry_price": 3.400000095,
-      "last_price": 4.0,
-      "last_price_date": "2026-12-04",
-      "rebalance_price": 3.400000095,
-      "shares": 0.8823529165224919,
-      "target_weight": 0.03
+    "VLE.TO": {
+      "drifted_weight": 0.02967563240525915,
+      "entry_date": "2026-12-07",
+      "entry_price": 13.43000031,
+      "last_price": 13.36999989,
+      "last_price_date": "2026-12-07",
+      "rebalance_price": 13.43000031,
+      "shares": 0.2290678600778,
+      "target_weight": 0.0299999999997
     }
   },
   "reserved_cash": {},
   "starting_nav": 100.0,
-  "updated_at": "2026-12-05T17:46:12+00:00"
+  "updated_at": "2026-12-08T08:31:54+00:00"
 }
