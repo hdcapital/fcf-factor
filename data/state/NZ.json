@@ -139,67 +139,67 @@
   ],
   "fills": [],
   "inception_date": "2026-10-14",
-  "last_processed_date": "2026-12-08",
+  "last_processed_date": "2026-12-09",
   "market": "NZ",
   "methodology_version": "1.1.2",
-  "nav": 96.51412933233517,
+  "nav": 97.67762277294787,
   "positions": {
     "CMO.NZ": {
-      "drifted_weight": 0.17006352650824982,
+      "drifted_weight": 0.1682782065480921,
       "entry_date": "2026-10-14",
       "entry_price": 7.380000114,
-      "last_price": 6.989999771,
-      "last_price_date": "2026-12-08",
+      "last_price": 7.0,
+      "last_price_date": "2026-12-09",
       "rebalance_price": 7.059999943,
       "shares": 2.3481450257303926,
       "target_weight": 0.16666666666666666
     },
     "MHJ.NZ": {
-      "drifted_weight": 0.16489594155970494,
+      "drifted_weight": 0.1629317726851784,
       "entry_date": "2026-10-14",
       "entry_price": 0.4300000072,
       "last_price": 0.3600000143,
-      "last_price_date": "2026-12-08",
+      "last_price_date": "2026-12-09",
       "rebalance_price": 0.375,
       "shares": 44.207743327499486,
       "target_weight": 0.16666666666666666
     },
     "NZK.NZ": {
-      "drifted_weight": 0.16858572024629118,
+      "drifted_weight": 0.1634346295863079,
       "entry_date": "2026-12-07",
       "entry_price": 0.2700000107,
-      "last_price": 0.2649999857,
-      "last_price_date": "2026-12-08",
+      "last_price": 0.2599999905,
+      "last_price_date": "2026-12-09",
       "rebalance_price": 0.2700000107,
       "shares": 61.39964107717091,
       "target_weight": 0.16666666666666666
     },
     "OCA.NZ": {
-      "drifted_weight": 0.16204397003521073,
+      "drifted_weight": 0.16651831739539463,
       "entry_date": "2026-12-07",
       "entry_price": 0.5299999714,
-      "last_price": 0.5,
-      "last_price_date": "2026-12-08",
+      "last_price": 0.5199999809,
+      "last_price_date": "2026-12-09",
       "rebalance_price": 0.5299999714,
       "shares": 31.279065363006747,
       "target_weight": 0.16666666666666666
     },
     "SKT.NZ": {
-      "drifted_weight": 0.17270265581981498,
+      "drifted_weight": 0.17064549675391685,
       "entry_date": "2026-12-07",
       "entry_price": 3.670000076,
       "last_price": 3.690000057,
-      "last_price_date": "2026-12-08",
+      "last_price_date": "2026-12-09",
       "rebalance_price": 3.670000076,
       "shares": 4.517139892236969,
       "target_weight": 0.16666666666666666
     },
     "WIN.NZ": {
-      "drifted_weight": 0.1617081858307282,
+      "drifted_weight": 0.16819157703111,
       "entry_date": "2026-10-14",
       "entry_price": 1.159999967,
-      "last_price": 1.044999957,
-      "last_price_date": "2026-12-08",
+      "last_price": 1.100000024,
+      "last_price_date": "2026-12-09",
       "rebalance_price": 1.110000014,
       "shares": 14.935048233082552,
       "target_weight": 0.16666666666666666
@@ -207,5 +207,5 @@
   },
   "reserved_cash": {},
   "starting_nav": 100.0,
-  "updated_at": "2026-12-08T08:31:54+00:00"
+  "updated_at": "2026-12-09T07:52:57+00:00"
 }
