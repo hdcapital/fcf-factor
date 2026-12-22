@@ -130,24 +130,24 @@ Previous signal: `2026-10-13`
 
 | Metric | Value |
 |---|---|
-| NAV | 102.9875 |
+| NAV | 102.1219 |
 | Inception date | 2026-10-14 |
-| As at | 2026-12-21 |
-| Since-inception return | 2.99% |
-| Return since last rebalance | 4.98% |
-| Latest daily return | 1.25% |
+| As at | 2026-12-22 |
+| Since-inception return | 2.12% |
+| Return since last rebalance | 4.10% |
+| Latest daily return | -0.84% |
 | Holdings | 6 |
 | Turnover at last rebalance | 53.32% |
-| Sessions recorded | 48 |
+| Sessions recorded | 49 |
 
 ### Current positions (drifted weights)
 
 | Ticker | Target weight | Drifted weight | Entry price | Last price |
 |---|---|---|---|---|
-| OCA.NZ | 16.67% | 20.05% | 0.5300 | 0.6600 |
-| SKT.NZ | 16.67% | 17.11% | 3.6700 | 3.9000 |
-| MHJ.NZ | 16.67% | 16.31% | 0.4300 | 0.3800 |
-| CMO.NZ | 16.67% | 16.19% | 7.3800 | 7.1000 |
-| WIN.NZ | 16.67% | 15.44% | 1.1600 | 1.0650 |
-| NZK.NZ | 16.67% | 14.90% | 0.2700 | 0.2500 |
+| OCA.NZ | 16.67% | 20.22% | 0.5300 | 0.6600 |
+| SKT.NZ | 16.67% | 17.43% | 3.6700 | 3.9400 |
+| MHJ.NZ | 16.67% | 16.23% | 0.4300 | 0.3750 |
+| CMO.NZ | 16.67% | 16.12% | 7.3800 | 7.0100 |
+| WIN.NZ | 16.67% | 15.58% | 1.1600 | 1.0650 |
+| NZK.NZ | 16.67% | 14.43% | 0.2700 | 0.2400 |
 
